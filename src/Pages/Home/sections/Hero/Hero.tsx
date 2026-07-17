@@ -77,9 +77,9 @@ const Hero = () => {
                 <Grid container spacing={1} mt={1}>
                   <Grid item xs={12} md="auto" display="flex" justifyContent="flex-start">
                     <StyledButton onClick={() => {
-                      document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+                      document.getElementById("about")?.scrollIntoView({ behavior: "smooth" });
                     }}>
-                      <Typography>View Projects</Typography>
+                      <Typography>About Me</Typography>
                     </StyledButton>
                   </Grid>
                   <Grid item xs={12} md="auto" display="flex" justifyContent="flex-start">

@@ -1,50 +1,59 @@
-# React + TypeScript + Vite
+# dmoura.tech
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal site and portfolio of **Daniel Moura** — Data Scientist and Biostatistician.
+Single-page React application deployed to GitHub Pages at <https://www.dmoura.tech>.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+| | |
+|---|---|
+| Framework | React 18 + TypeScript |
+| Build | Vite 5 |
+| UI | MUI v6 (`@mui/material`, Emotion) |
+| Hosting | GitHub Pages (custom domain via `public/CNAME`) |
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
-
-- Configure the top-level `parserOptions` property like this:
-
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+npm install
+npm run dev      # dev server with HMR
+npm run lint     # ESLint
+npm run build    # type-check + production build to dist/
+npm run preview  # serve the production build locally
+npm run deploy   # build and publish dist/ to the gh-pages branch
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## Project layout
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
 ```
+public/                 static assets served as-is (CNAME, favicon, CV, og-image, robots, sitemap)
+src/
+  main.tsx              entry point: theme provider, CssBaseline, font import
+  theme.ts              MUI theme + shared font stacks (fontHeading / fontBody)
+  assets/
+    Fonts/              self-hosted Nexa + @font-face declarations
+    imagens/            portrait and hero background
+  components/           reusable UI (NaviBar, StyledButton, SectionHeading)
+  Pages/Home/
+    Home.tsx            section order and anchor ids
+    sections/           Hero, About, Skills, Projects, Contact
+```
+
+## Conventions
+
+- **Fonts** — Nexa is self-hosted and declared in `src/assets/Fonts/fonts.css`, which is
+  imported from `main.tsx`. Never hard-code a font name in a component: import
+  `fontHeading` / `fontBody` from `src/theme.ts` so every stack keeps its fallbacks.
+- **Styled components** — define `styled(...)` at module scope, never inside a component
+  body, otherwise the component identity changes on every render and React remounts the node.
+- **Grid** — use `Grid2` (MUI v6). The legacy `Grid` with `item xs={...}` is deprecated.
+- **Images** — icons are WebP sized at 2× their display size; run new assets through the same
+  treatment before committing. `dist/` is not versioned.
+- **Content** — projects live in the `PROJECTS` array in `sections/Projects/Projects.tsx` and
+  services in the `SERVICES` array in `sections/Contact/Contact.tsx`; both render from data,
+  so adding an entry means adding an object.
+
+## Deploying
+
+`npm run deploy` builds and pushes `dist/` to the `gh-pages` branch. `public/CNAME` keeps the
+custom domain bound on each deploy — do not delete it.

@@ -1,171 +1,176 @@
-import { Box, Button, Chip, Container, Grid2, Stack, Typography } from "@mui/material";
+import { Box, Container, Grid2, Typography, Button } from "@mui/material";
 import { styled } from "@mui/system";
-import SectionHeading from "../../../../components/SectionHeading/SectionHeading";
-import { fontHeading } from "../../../../theme";
-
-const StyledProjects = styled("section")({
-  backgroundColor: "#000",
-  paddingTop: "96px",
-  paddingBottom: "96px",
-});
-
-const ProjectCard = styled(Box)(({ theme }) => ({
-  backgroundColor: theme.palette.primary.main,
-  color: theme.palette.primary.contrastText,
-  padding: "28px",
-  borderRadius: "12px",
-  height: "100%",
-  display: "flex",
-  flexDirection: "column",
-  border: "1px solid rgba(255,255,255,0.06)",
-  boxShadow: "0px 4px 12px rgba(0, 0, 0, 0.4)",
-  transition: "box-shadow 0.3s ease, border-color 0.3s ease",
-  "&:hover": {
-    borderColor: theme.palette.secondary.main,
-    boxShadow: "0px 8px 20px rgba(0, 0, 0, 0.7)",
-  },
-}));
-
-interface Project {
-  title: string;
-  partner: string;
-  status: "Published" | "In progress";
-  description: string;
-  stack: string;
-  links: { label: string; href: string }[];
-}
-
-const PROJECTS: Project[] = [
-  {
-    title: "Environmental Risk in the Capibaribe River",
-    partner: "Federal Rural University of Pernambuco (UFRPE)",
-    status: "In progress",
-    description:
-      "Multivariate risk assessment of physical, chemical, and biological factors along the Capibaribe River. " +
-      "Combines water sampling with sediment transport and deposition modelling to map how sediment characteristics " +
-      "drive pollutant accumulation and shape microbial communities, identifying stretches of high environmental " +
-      "and public health risk to inform management strategies.",
-    stack: "R · tidyverse · vegan · FactoMineR · sf · Python · pandas · geopandas · Earth Engine · scipy",
-    links: [],
-  },
-  {
-    title: "Sediment Transport in the Brazilian Semi-Arid",
-    partner: "Federal Rural University of Pernambuco (UFRPE)",
-    status: "Published",
-    description:
-      "Simulated rainfall experiments quantifying hydraulic resistance and vegetal drag coefficients produced by soil, " +
-      "litter, and semi-arid vegetation — including Caatinga shrubs and agroforestry crops — under inter-rill erosion " +
-      "and low-Reynolds laminar flow. The results show how vegetation cover reduces flow velocity and sediment " +
-      "detachment, yielding resistance parameters for erosion modelling and soil conservation in drylands.",
-    stack: "R · tidyverse · ggplot2 · statistical modelling",
-    links: [
-      { label: "Catena (2026)", href: "https://doi.org/10.1016/j.catena.2026.109862" },
-      { label: "Environ. Process. (2026)", href: "https://doi.org/10.1007/s40710-026-00859-6" },
-    ],
-  },
-  {
-    title: "Sleep, Mood and Light Exposure under COVID-19 Isolation",
-    partner: "Federal University of Pernambuco (UFPE)",
-    status: "Published",
-    description:
-      "Two-phase comparative study of how college students' sleep patterns changed during pandemic isolation, and how " +
-      "those shifts related to mood, physical activity, and daily sunlight exposure. Sleep habits became measurably " +
-      "more morning-oriented by the second year, with schedule shifts tracking variations in mood and light exposure.",
-    stack: "R · tidyverse · vegan · FactoMineR",
-    links: [
-      { label: "Psychol. Health Med. (2022)", href: "https://www.tandfonline.com/doi/full/10.1080/13548506.2022.2159457" },
-      { label: "Biol. Rhythm Res. (2023)", href: "https://www.tandfonline.com/doi/abs/10.1080/09291016.2023.2206125" },
-    ],
-  },
-  {
-    title: "Sarcopenia and Inflammatory Biomarkers",
-    partner: "Jundiaí Medical School (FMJ)",
-    status: "In progress",
-    description:
-      "Statistical modelling of the correlation between sarcopenia and systemic imbalance of inflammatory mediators. " +
-      "The work examines how elevated pro-inflammatory cytokines combined with depleted anti-inflammatory markers " +
-      "contribute to muscle mass loss, mapping inflammatory pathways to build a quantitative basis for future " +
-      "therapeutic strategies.",
-    stack: "R · Python · tidyverse · glmnet · randomForest · xgboost · scikit-learn",
-    links: [],
-  },
-];
 
 const Projects = () => {
+  // Estilo principal da seção de Projects
+  const StyledProjects = styled("div")({
+    backgroundColor: "#000", // Fundo preto
+    minHeight: "100vh",
+    display: "flex",
+    alignItems: "center",
+    paddingTop: "100px",
+    paddingBottom: "100px",
+  });
+
+  // Estilo dos cartões de projetos
+  const ProjectCard = styled(Box)(({ theme }) => ({
+    backgroundColor: theme.palette.primary.main, // Cor principal do tema
+    color: theme.palette.primary.contrastText,
+    padding: "20px",
+    borderRadius: "12px", // Bordas arredondadas
+    boxShadow: "0px 4px 12px rgba(0, 0, 0, 0.4)", // Sombra para criar profundidade
+    transition: "box-shadow 0.3s ease", // Removida a transformação de escala
+    "&:hover": {
+      // transform: "scale(1.05)", // Linha removida para desativar o zoom
+      boxShadow: "0px 8px 20px rgba(0, 0, 0, 0.7)", // Sombra mais intensa
+    },
+  }));
+
+  const ProjectTitle = styled(Typography)({
+    fontFamily: 'Nexa',
+    fontSize: "22px",
+    fontWeight: "bold",
+    marginBottom: "10px",
+  });
+
+  const ProjectDescription = styled(Typography)({
+    fontFamily: 'Avenir Next',
+    fontSize: "16px",
+    marginBottom: "15px",
+  });
+
+  const ProjectStack = styled(Typography)({
+    fontFamily: 'Avenir Next',
+    fontSize: "13px",
+    color: "rgba(255, 255, 255, 0.55)",
+    marginTop: "12px",
+    letterSpacing: "0.03em",
+  });
+
   return (
     <StyledProjects>
       <Container maxWidth="lg">
-        <SectionHeading
-          title="Projects"
-          subtitle="Applied statistics and bioinformatics across environmental, clinical, and behavioural research — in partnership with universities in Brazil and abroad."
-        />
+        <Typography
+          variant="h2"
+          color="primary.contrastText"
+          sx={{ fontFamily: 'Nexa', textAlign: 'center', marginBottom: '40px' }}
+        >
+          Recent Projects
+        </Typography>
 
         <Grid2 container spacing={4}>
-          {PROJECTS.map((project) => (
-            <Grid2 key={project.title} size={{ xs: 12, md: 6 }}>
-              <ProjectCard>
-                <Stack direction="row" spacing={1} sx={{ mb: 2 }}>
-                  <Chip
-                    label={project.status}
-                    size="small"
-                    variant={project.status === "Published" ? "filled" : "outlined"}
-                    color="secondary"
-                    sx={{ fontWeight: 600 }}
-                  />
-                </Stack>
+          {/* Cartão de Projeto 1 */}
+          <Grid2 size={{ xs: 12, md: 6 }}>
+            <ProjectCard>
+              <ProjectTitle>Main Project: Risk Assessment of Physical, Chemical, and Biological Factors in the Flow of the Capibaribe River Through Multivariate Analyses</ProjectTitle>
+              <ProjectDescription>
+              This study aims to assess the risk associated with physical, chemical, and biological factors in the flow of the Capibaribe River
+              using multivariate analyses. By examining water samples and modeling sediment transport and deposition along different points of the
+              river, the research investigates pollutant accumulation, sediment dynamics, and microbial communities. The focus is on understanding 
+              how sediment characteristics influence the distribution of contaminants and their ecological impacts. The goal is to identify areas with
+              high environmental and human health risks, providing insights for better management and conservation strategies, particularly
+              in regions affected by industrial pollution and seasonal changes in sediment flow. Research conducted in partnership with the Federal Rural 
+              University of Pernambuco (UFRPE).
+              </ProjectDescription>
+              <ProjectStack>R · tidyverse · vegan · FactoMineR · sf · Python · pandas · geopandas · Earth Engine · scipy · spaCy</ProjectStack>
+              <Button
+                variant="outlined"
+                disabled
+                sx={{ marginTop: "10px", borderColor: "#2e7d32", color: "#4caf50", opacity: 0.5, cursor: "default", "&.Mui-disabled": { borderColor: "#2e7d32", color: "#4caf50" } }}
+              >
+                In Progress
+              </Button>
+            </ProjectCard>            
+          </Grid2>
 
-                <Typography
-                  component="h3"
-                  sx={{ fontFamily: fontHeading, fontSize: "22px", fontWeight: "bold", mb: 1 }}
-                >
-                  {project.title}
-                </Typography>
+          {/* Cartão de Projeto 2 */}
+          <Grid2 size={{ xs: 12, md: 6 }}>
+            <ProjectCard>
+              <ProjectTitle>
+                Side Project: Impact of Sleep Patterns, Mood, Light Exposure, and Physical Activity during the COVID-19 Pandemic Isolation
+              </ProjectTitle>
+              <ProjectDescription>
+                This project investigates the changes in sleep patterns among college students during the isolation period of the COVID-19 pandemic,
+                focusing on the relationship between sleep, mood, physical activity, and light exposure. Through a comparative analysis of two phases
+                of the pandemic, the study explores how students' sleep habits evolved, becoming more morning-oriented by the second year. The research
+                also examines how shifts in sleep schedules are associated with mood variations, daily sunlight exposure, and exercise levels. 
+                By understanding these dynamics, the study aims to offer insights into the broader impacts of lifestyle changes prompted by the pandemic’s 
+                isolation on students' well-being. Research conducted in partnership with the Federal University of Pernambuco (UFPE).
+              </ProjectDescription>
+              <ProjectStack>R  · vegan · FactoMineR · sf  · tidyverse</ProjectStack>
+              <Button
+                variant="contained"
+                color="secondary"
+                sx={{ marginTop: "10px", marginRight: "10px" }}
+                onClick={() => window.open("https://www.tandfonline.com/doi/full/10.1080/13548506.2022.2159457", "_blank")}
+              >
+                Paper 1
+              </Button>
+              <Button
+                variant="contained"
+                color="secondary"
+                sx={{ marginTop: "10px" }}
+                onClick={() => window.open("https://www.tandfonline.com/doi/abs/10.1080/09291016.2023.2206125", "_blank")}
+              >
+                Paper 2
+              </Button>
+            </ProjectCard>
+          </Grid2>
 
-                <Typography
-                  variant="caption"
-                  sx={{ display: "block", color: "secondary.main", mb: 2, letterSpacing: "0.02em" }}
-                >
-                  {project.partner}
-                </Typography>
+          {/* Cartão de Projeto 3 */}
+          <Grid2 size={{ xs: 12, md: 6 }}>
+            <ProjectCard>
+              <ProjectTitle>Side Project: Sediment Transport Dynamics and Overland Flow Hydraulics in the Brazilian Semi-Arid Environment</ProjectTitle>
+              <ProjectDescription>
+              This project investigates sediment transport dynamics and overland flow hydraulics in the Brazilian semi-arid region. Through simulated
+              rainfall experiments, the research quantifies the hydraulic resistance and vegetal drag coefficients generated by soil, litter, and
+              semi-arid vegetation — including Caatinga shrubs and agroforestry crops — under inter-rill erosion and laminar flows with low Reynolds
+              numbers. The results show how vegetation cover reduces flow velocity and sediment detachment, providing environmental resistance
+              parameters for erosion modeling and soil conservation strategies in dryland environments. Research conducted in partnership with the
+              Federal Rural University of Pernambuco (UFRPE).
+              </ProjectDescription>
+              <ProjectStack>R · tidyverse · ggplot2 · statistical modeling</ProjectStack>
+              <Button
+                variant="contained"
+                color="secondary"
+                sx={{ marginTop: "10px", marginRight: "10px" }}
+                onClick={() => window.open("https://doi.org/10.1016/j.catena.2026.109862", "_blank")}
+              >
+                Paper 1
+              </Button>
+              <Button
+                variant="contained"
+                color="secondary"
+                sx={{ marginTop: "10px" }}
+                onClick={() => window.open("https://doi.org/10.1007/s40710-026-00859-6", "_blank")}
+              >
+                Paper 2
+              </Button>
+            </ProjectCard>
+          </Grid2>
 
-                <Typography variant="body2" sx={{ fontSize: "15px", lineHeight: 1.65, opacity: 0.9 }}>
-                  {project.description}
-                </Typography>
-
-                <Typography
-                  variant="caption"
-                  sx={{
-                    display: "block",
-                    mt: 2,
-                    color: "rgba(255,255,255,0.55)",
-                    letterSpacing: "0.03em",
-                    lineHeight: 1.7,
-                  }}
-                >
-                  {project.stack}
-                </Typography>
-
-                {project.links.length > 0 && (
-                  <Stack direction="row" spacing={1.5} sx={{ mt: "auto", pt: 3, flexWrap: "wrap", gap: 1.5 }}>
-                    {project.links.map(({ label, href }) => (
-                      <Button
-                        key={href}
-                        variant="contained"
-                        color="secondary"
-                        size="small"
-                        href={href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        sx={{ textTransform: "none" }}
-                      >
-                        {label}
-                      </Button>
-                    ))}
-                  </Stack>
-                )}
-              </ProjectCard>
-            </Grid2>
-          ))}
+          {/* Cartão de Projeto 4 */}
+          <Grid2 size={{ xs: 12, md: 6 }}>
+            <ProjectCard>
+              <ProjectTitle>Side Project: Correlation Between Sarcopenia and Inflammatory Mediators in Patients:
+                 Exploring Pro- and Anti-Inflammatory Biomarkers
+              </ProjectTitle>
+              <ProjectDescription>
+              This study analyzes the correlation between sarcopenia and the systemic imbalance of inflammatory mediators in patients, 
+              in partnership with Jundiaí Medical School (FMJ). The research investigates how the synergy between elevated pro-inflammatory 
+              cytokines and depleted anti-inflammatory markers contributes to muscle mass loss. By applying statistical modeling to these biomarkers,
+              the project aims to map inflammatory pathways and provide a quantitative basis for future therapeutic strategies in sarcopenia management.
+              </ProjectDescription>
+              <ProjectStack>R · Python · tidyverse · glmnet · randomForest · xgboost · sklearn</ProjectStack>
+              <Button
+                variant="outlined"
+                disabled
+                sx={{ marginTop: "10px", borderColor: "#2e7d32", color: "#4caf50", opacity: 0.5, cursor: "default", "&.Mui-disabled": { borderColor: "#2e7d32", color: "#4caf50" } }}
+              >
+                In Progress
+              </Button>
+            </ProjectCard>
+          </Grid2>
         </Grid2>
       </Container>
     </StyledProjects>

@@ -1,29 +1,31 @@
 import { Box, Container, Grid, styled, Typography, IconButton } from "@mui/material";
 import Avatar from "../../../../assets/imagens/photo.jpg";
-import StyledButton from "../../../../compoents/StyledButton/StyledButton";
+import StyledButton from "../../../../components/StyledButton/StyledButton";
 import { Instagram, LinkedIn, GitHub } from "@mui/icons-material";
-import OrcidIcon from './icon/orcid.png';
-import MediumIcon from './icon/medium.png';
+import OrcidIcon from './icon/orcid.webp';
+import MediumIcon from './icon/medium.webp';
 
 
+
+// styled() no escopo do módulo (antes ficava dentro do componente, sendo
+// recriado a cada render). Estilos inalterados.
+const StyledAboutMe = styled("div")(() => ({
+  backgroundColor: "#000", // Fundo preto
+  minHeight: "100vh",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center", // Centraliza verticalmente
+  paddingTop: "100px",
+  paddingBottom: "100px",
+}));
+
+const StyledImg = styled("img")(({ theme }) => ({
+  width: "80%",
+  borderRadius: "50%",
+  border: `5px solid ${theme.palette.primary.main}`, // Mantendo o uso do theme aqui
+}));
 
 const AboutMe = () => {
-  const StyledAboutMe = styled("div")(() => ({
-    backgroundColor: "#000", // Fundo preto
-    minHeight: "100vh",
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "center", // Centraliza verticalmente
-    paddingTop: "100px",
-    paddingBottom: "100px",
-  }));
-
-  const StyledImg = styled("img")(({ theme }) => ({
-    width: "80%",
-    borderRadius: "50%",
-    border: `5px solid ${theme.palette.primary.main}`, // Mantendo o uso do theme aqui
-  }));
-
   return (
     <StyledAboutMe>
       <Box
@@ -85,7 +87,7 @@ const AboutMe = () => {
                     <StyledButton
                       onClick={() => window.open("https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4447453D6", "_blank")}
                     >
-                      <Typography>Curriculo Lattes</Typography>
+                      <Typography component="span" fontSize="inherit">Curriculo Lattes</Typography>
                     </StyledButton>
                   </Box>
                 </Grid>
@@ -94,7 +96,7 @@ const AboutMe = () => {
                     <StyledButton
                       onClick={() => window.open("https://scholar.google.com/citations?user=WBGFXcUAAAAJ&hl=pt-BR", "_blank")}
                     >
-                      <Typography>Google Scholar</Typography>
+                      <Typography component="span" fontSize="inherit">Google Scholar</Typography>
                     </StyledButton>
                   </Box>
                 </Grid>
@@ -103,7 +105,7 @@ const AboutMe = () => {
                     <StyledButton
                       onClick={() => window.open("https://www.webofscience.com/wos/author/record/P-2744-2018", "_blank")}
                     >
-                      <Typography>Web of Science</Typography>
+                      <Typography component="span" fontSize="inherit">Web of Science</Typography>
                     </StyledButton>
                   </Box>
                 </Grid>

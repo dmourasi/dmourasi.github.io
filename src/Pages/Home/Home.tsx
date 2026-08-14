@@ -1,4 +1,4 @@
-import NaviBar from "../../compoents/NaviBar/NaviBar";
+import NaviBar from "../../components/NaviBar/NaviBar";
 import Hero from "./sections/Hero/Hero";
 import About from "./sections/About/About";
 import Skills from "./sections/Skills/Skills";

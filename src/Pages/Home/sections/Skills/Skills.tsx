@@ -4,53 +4,59 @@ import { styled } from "@mui/system";
 // Importando os ícones diretamente
 import pythonIcon from './technical/python.webp';
 import rIcon from './technical/r_project.webp';
-import perlIcon from './technical/perl.png';
-import sqlIcon from './technical/sql.png';
-import scrumIcon from './technical/scrum.png';
-import machineIcon from './technical/machine.png';
+import perlIcon from './technical/perl.webp';
+import sqlIcon from './technical/sql.webp';
+import scrumIcon from './technical/scrum.webp';
+import machineIcon from './technical/machine.webp';
+import qgisIcon from './technical/qgis.webp';
+import earthEngineIcon from './technical/earth_engine.webp';
 
 // Ícones de Expertise Topics
-import biostatsIcon from './expertise/biostats.png';
-import computIcon from './expertise/comput.png';
-import enviIcon from './expertise/envi.png';
-import forensicIcon from './expertise/forensic.png';
-import microIcon from './expertise/micro.png';
-import physioIcon from './expertise/physio.png';
+import biostatsIcon from './expertise/biostats.webp';
+import computIcon from './expertise/comput.webp';
+import enviIcon from './expertise/envi.webp';
+import forensicIcon from './expertise/forensic.webp';
+import microIcon from './expertise/micro.webp';
+import physioIcon from './expertise/physio.webp';
+import geoprocessingIcon from './expertise/geoprocessing.webp';
+import remoteSensingIcon from './expertise/remote_sensing.webp';
+
+// styled() no escopo do módulo (antes ficava dentro do componente, sendo
+// recriado a cada render). Estilos inalterados.
+const StyledSkills = styled("div")({
+  backgroundColor: "#000",
+  minHeight: "100vh",
+  display: "flex",
+  alignItems: "center",
+  paddingTop: "100px",
+  paddingBottom: "100px",
+});
+
+const SkillBox = styled(Box)(({ theme }) => ({
+  backgroundColor: theme.palette.primary.main,
+  color: theme.palette.primary.contrastText,
+  padding: "20px 10px", // Reduzir o padding
+  borderRadius: "12px",
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
+  justifyContent: "center",
+  textAlign: "center",
+  fontFamily: 'Nexa',
+  fontSize: "16px", // Reduzir o tamanho da fonte
+  fontWeight: "bold",
+  boxShadow: "0px 4px 12px rgba(0, 0, 0, 0.4)",
+  cursor: "pointer",
+  height: "120px", // Definir altura fixa para todos os SkillBox
+  "& img": {
+    marginBottom: "8px", // Reduzir o espaçamento da imagem
+  },
+  "& span": {
+    fontSize: "18px", // Reduzir o tamanho da fonte do span
+  },
+}));
 
 const Skills = () => {
-  const StyledSkills = styled("div")({
-    backgroundColor: "#000",
-    minHeight: "100vh",
-    display: "flex",
-    alignItems: "center",
-    paddingTop: "100px",
-    paddingBottom: "100px",
-  });
-
-  const SkillBox = styled(Box)(({ theme }) => ({
-    backgroundColor: theme.palette.primary.main,
-    color: theme.palette.primary.contrastText,
-    padding: "20px 10px", // Reduzir o padding
-    borderRadius: "12px",
-    display: "flex",
-    flexDirection: "column",
-    alignItems: "center",
-    justifyContent: "center",
-    textAlign: "center",
-    fontFamily: 'Nexa',
-    fontSize: "16px", // Reduzir o tamanho da fonte
-    fontWeight: "bold",
-    boxShadow: "0px 4px 12px rgba(0, 0, 0, 0.4)",
-    cursor: "pointer",
-    height: "120px", // Definir altura fixa para todos os SkillBox
-    "& img": {
-      marginBottom: "8px", // Reduzir o espaçamento da imagem
-    },
-    "& span": {
-      fontSize: "18px", // Reduzir o tamanho da fonte do span
-    },
-  }));
-
   return (
     <StyledSkills>
       <Container maxWidth="lg">
@@ -105,6 +111,18 @@ const Skills = () => {
                   <span>Machine Learning</span>
                 </SkillBox>
               </Grid>
+              <Grid item xs={6} sm={4} md={6}>
+                <SkillBox>
+                  <img src={qgisIcon} alt="QGIS" width="50" height="50" />
+                  <span>QGIS</span>
+                </SkillBox>
+              </Grid>
+              <Grid item xs={6} sm={4} md={6}>
+                <SkillBox>
+                  <img src={earthEngineIcon} alt="Google Earth Engine" width="50" height="50" />
+                  <span>Earth Engine</span>
+                </SkillBox>
+              </Grid>
             </Grid>
           </Grid>
 
@@ -148,6 +166,18 @@ const Skills = () => {
                 <SkillBox>
                   <img src={forensicIcon} alt="Forensic Biology" width="50" height="50" />
                   <span>Forensic Biology</span>
+                </SkillBox>
+              </Grid>
+              <Grid item xs={6} sm={4} md={6}>
+                <SkillBox>
+                  <img src={geoprocessingIcon} alt="Geoprocessing" width="50" height="50" />
+                  <span>Geoprocessing</span>
+                </SkillBox>
+              </Grid>
+              <Grid item xs={6} sm={4} md={6}>
+                <SkillBox>
+                  <img src={remoteSensingIcon} alt="Remote Sensing" width="50" height="50" />
+                  <span>Remote Sensing</span>
                 </SkillBox>
               </Grid>
             </Grid>

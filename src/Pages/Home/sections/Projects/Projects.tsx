@@ -1,52 +1,55 @@
 import { Box, Container, Grid2, Typography, Button } from "@mui/material";
 import { styled } from "@mui/system";
 
+// styled() no escopo do módulo (antes ficava dentro do componente, sendo
+// recriado a cada render). Estilos inalterados.
+
+// Estilo principal da seção de Projects
+const StyledProjects = styled("div")({
+  backgroundColor: "#000", // Fundo preto
+  minHeight: "100vh",
+  display: "flex",
+  alignItems: "center",
+  paddingTop: "100px",
+  paddingBottom: "100px",
+});
+
+// Estilo dos cartões de projetos
+const ProjectCard = styled(Box)(({ theme }) => ({
+  backgroundColor: theme.palette.primary.main, // Cor principal do tema
+  color: theme.palette.primary.contrastText,
+  padding: "20px",
+  borderRadius: "12px", // Bordas arredondadas
+  boxShadow: "0px 4px 12px rgba(0, 0, 0, 0.4)", // Sombra para criar profundidade
+  transition: "box-shadow 0.3s ease", // Removida a transformação de escala
+  "&:hover": {
+    // transform: "scale(1.05)", // Linha removida para desativar o zoom
+    boxShadow: "0px 8px 20px rgba(0, 0, 0, 0.7)", // Sombra mais intensa
+  },
+}));
+
+const ProjectTitle = styled(Typography)({
+  fontFamily: 'Nexa',
+  fontSize: "22px",
+  fontWeight: "bold",
+  marginBottom: "10px",
+});
+
+const ProjectDescription = styled(Typography)({
+  fontFamily: 'Avenir Next',
+  fontSize: "16px",
+  marginBottom: "15px",
+});
+
+const ProjectStack = styled(Typography)({
+  fontFamily: 'Avenir Next',
+  fontSize: "13px",
+  color: "rgba(255, 255, 255, 0.55)",
+  marginTop: "12px",
+  letterSpacing: "0.03em",
+});
+
 const Projects = () => {
-  // Estilo principal da seção de Projects
-  const StyledProjects = styled("div")({
-    backgroundColor: "#000", // Fundo preto
-    minHeight: "100vh",
-    display: "flex",
-    alignItems: "center",
-    paddingTop: "100px",
-    paddingBottom: "100px",
-  });
-
-  // Estilo dos cartões de projetos
-  const ProjectCard = styled(Box)(({ theme }) => ({
-    backgroundColor: theme.palette.primary.main, // Cor principal do tema
-    color: theme.palette.primary.contrastText,
-    padding: "20px",
-    borderRadius: "12px", // Bordas arredondadas
-    boxShadow: "0px 4px 12px rgba(0, 0, 0, 0.4)", // Sombra para criar profundidade
-    transition: "box-shadow 0.3s ease", // Removida a transformação de escala
-    "&:hover": {
-      // transform: "scale(1.05)", // Linha removida para desativar o zoom
-      boxShadow: "0px 8px 20px rgba(0, 0, 0, 0.7)", // Sombra mais intensa
-    },
-  }));
-
-  const ProjectTitle = styled(Typography)({
-    fontFamily: 'Nexa',
-    fontSize: "22px",
-    fontWeight: "bold",
-    marginBottom: "10px",
-  });
-
-  const ProjectDescription = styled(Typography)({
-    fontFamily: 'Avenir Next',
-    fontSize: "16px",
-    marginBottom: "15px",
-  });
-
-  const ProjectStack = styled(Typography)({
-    fontFamily: 'Avenir Next',
-    fontSize: "13px",
-    color: "rgba(255, 255, 255, 0.55)",
-    marginTop: "12px",
-    letterSpacing: "0.03em",
-  });
-
   return (
     <StyledProjects>
       <Container maxWidth="lg">

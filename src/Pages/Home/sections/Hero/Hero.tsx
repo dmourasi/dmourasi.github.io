@@ -1,22 +1,24 @@
 import { Box, Container, Grid, styled, Typography } from "@mui/material";
 import Avatar from "../../../../assets/imagens/avatar.jpg";
 import MailOutlineIcon from '@mui/icons-material/MailOutline';
-import StyledButton from "../../../../compoents/StyledButton/StyledButton";
+import StyledButton from "../../../../components/StyledButton/StyledButton";
+
+// styled() no escopo do módulo (antes ficava dentro do componente, sendo
+// recriado a cada render). Estilos inalterados.
+const StyledHero = styled("div")(({ theme }) => ({
+  backgroundColor: theme.palette.primary.main,
+  height: "100vh",
+  display: "flex",
+  alignItems: "center",
+  [theme.breakpoints.up('xs')]: {
+    paddingTop: "100px",
+  },
+  [theme.breakpoints.up('md')]: {
+    paddingTop: "0",
+  },
+}));
 
 const Hero = () => {
-  const StyledHero = styled("div")(({ theme }) => ({
-    backgroundColor: theme.palette.primary.main,
-    height: "100vh",
-    display: "flex",
-    alignItems: "center",
-    [theme.breakpoints.up('xs')]: {
-      paddingTop: "100px",
-    },
-    [theme.breakpoints.up('md')]: {
-      paddingTop: "0",
-    },
-  }));
-
   return (
     <StyledHero>
       <Box
@@ -74,18 +76,21 @@ const Hero = () => {
                   to health and the environment. 
                   Biologist and PhD candidate in Applied Statistics.
                 </Typography>
+                {/* xs="auto": os botões ficam lado a lado e só quebram a linha em
+                    telas estreitas demais para os dois. Antes, xs={12} dava uma
+                    linha inteira a cada um. */}
                 <Grid container spacing={1} mt={1}>
-                  <Grid item xs={12} md="auto" display="flex" justifyContent="flex-start">
+                  <Grid item xs="auto" display="flex" justifyContent="flex-start">
                     <StyledButton onClick={() => {
                       document.getElementById("about")?.scrollIntoView({ behavior: "smooth" });
                     }}>
-                      <Typography>About Me</Typography>
+                      <Typography component="span" fontSize="inherit">About Me</Typography>
                     </StyledButton>
                   </Grid>
-                  <Grid item xs={12} md="auto" display="flex" justifyContent="flex-start">
+                  <Grid item xs="auto" display="flex" justifyContent="flex-start">
                     <StyledButton onClick={() => { window.location.href = "mailto:dmouraslv@gmail.com"; }}>
-                      <MailOutlineIcon />
-                      <Typography>Hire for Consulting</Typography>
+                      <MailOutlineIcon fontSize="small" />
+                      <Typography component="span" fontSize="inherit">Hire for Consulting</Typography>
                     </StyledButton>
                   </Grid>
                 </Grid>

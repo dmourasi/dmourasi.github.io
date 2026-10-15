@@ -72,9 +72,9 @@ const Hero = () => {
                     maxWidth: '520px',
                   }}
                 >
-                  Statistical modeling and bioinformatics applied
-                  to health and the environment. 
                   Biologist and PhD candidate in Applied Statistics.
+                  Statistical modeling and bioinformatics applied
+                  to health and the environment.
                 </Typography>
                 {/* xs="auto": os botões ficam lado a lado e só quebram a linha em
                     telas estreitas demais para os dois. Antes, xs={12} dava uma

@@ -1,4 +1,5 @@
-import { Box, Container, Grid2, Typography, Button } from "@mui/material";
+import { Box, Container, Grid2, Typography, Button, Link } from "@mui/material";
+import { Link as RouterLink } from "react-router-dom";
 import { styled } from "@mui/system";
 
 // styled() no escopo do módulo (antes ficava dentro do componente, sendo
@@ -107,7 +108,7 @@ const Projects = () => {
                 sx={{ marginTop: "10px", marginRight: "10px" }}
                 onClick={() => window.open("https://www.tandfonline.com/doi/full/10.1080/13548506.2022.2159457", "_blank")}
               >
-                Paper 1
+                Psychology, Health & Medicine · 2022
               </Button>
               <Button
                 variant="contained"
@@ -115,7 +116,7 @@ const Projects = () => {
                 sx={{ marginTop: "10px" }}
                 onClick={() => window.open("https://www.tandfonline.com/doi/abs/10.1080/09291016.2023.2206125", "_blank")}
               >
-                Paper 2
+                Biological Rhythm Research · 2023
               </Button>
             </ProjectCard>
           </Grid2>
@@ -139,7 +140,7 @@ const Projects = () => {
                 sx={{ marginTop: "10px", marginRight: "10px" }}
                 onClick={() => window.open("https://doi.org/10.1016/j.catena.2026.109862", "_blank")}
               >
-                Paper 1
+                Catena · 2026
               </Button>
               <Button
                 variant="contained"
@@ -147,7 +148,7 @@ const Projects = () => {
                 sx={{ marginTop: "10px" }}
                 onClick={() => window.open("https://doi.org/10.1007/s40710-026-00859-6", "_blank")}
               >
-                Paper 2
+                Environmental Processes · 2026
               </Button>
             </ProjectCard>
           </Grid2>
@@ -175,6 +176,17 @@ const Projects = () => {
             </ProjectCard>
           </Grid2>
         </Grid2>
+
+        <Box sx={{ textAlign: "center", marginTop: "48px" }}>
+          <Link
+            component={RouterLink}
+            to="/publications"
+            underline="hover"
+            sx={{ fontFamily: 'Avenir Next', fontSize: "16px", color: "rgba(255, 255, 255, 0.7)", "&:hover": { color: "#4caf50" } }}
+          >
+            View all publication records →
+          </Link>
+        </Box>
       </Container>
     </StyledProjects>
   );

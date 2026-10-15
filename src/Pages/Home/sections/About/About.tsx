@@ -4,6 +4,7 @@ import StyledButton from "../../../../components/StyledButton/StyledButton";
 import { Instagram, LinkedIn, GitHub } from "@mui/icons-material";
 import OrcidIcon from './icon/orcid.webp';
 import MediumIcon from './icon/medium.webp';
+import CareerTimeline from './CareerTimeline';
 
 
 
@@ -21,6 +22,9 @@ const StyledAboutMe = styled("div")(() => ({
 
 const StyledImg = styled("img")(({ theme }) => ({
   width: "80%",
+  aspectRatio: "1 / 1", // círculo perfeito (foto é retrato)
+  objectFit: "cover",
+  objectPosition: "50% 22%", // centraliza o rosto no círculo
   borderRadius: "50%",
   border: `5px solid ${theme.palette.primary.main}`, // Mantendo o uso do theme aqui
 }));
@@ -54,7 +58,7 @@ const AboutMe = () => {
               >
                 About Me
               </Typography>
-                <Box sx={{ fontFamily: 'Georgia', fontSize: '20px', textAlign: 'left', color: 'primary.contrastText' }}>
+                <Box sx={{ fontFamily: 'Georgia', fontSize: '18px', textAlign: 'left', color: 'primary.contrastText', '& .MuiTypography-root': { fontSize: 'inherit' } }}>
                   <Typography variant="body1" paragraph={true}>
                     I am a Data Scientist and Bioinformatician specializing in the intersection of rigorous 
                     statistical modeling and complex biological, environmental, and forensic datasets. My focus 
@@ -184,6 +188,10 @@ const AboutMe = () => {
               </Box>
             </Grid>
           </Grid>
+
+          <Box sx={{ marginTop: "72px" }}>
+            <CareerTimeline />
+          </Box>
         </Container>
       </Box>
     </StyledAboutMe>

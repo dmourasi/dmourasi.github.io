@@ -5,8 +5,6 @@ title-block-banner: true
 toc: true
 toc-location: left
 toc-title: "In this post"
-reference-location: margin
-citation-location: margin
 fig-cap-location: bottom
 bibliography: ../references.bib
 csl: ../ieee.csl

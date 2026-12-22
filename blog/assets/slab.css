@@ -1,0 +1,5 @@
+/* Laje da abertura dos posts: o único bloco de concreto da página. Imagens geradas por _R/concrete.R. */
+.slab { height: clamp(58px, 7.4vw, 104px); margin-left: 46%; background: url("concrete.webp") left center / auto 100%; }
+body.quarto-dark .slab { background-image: url("concrete-dark.webp"); }
+.with-plate .opening-text { padding-bottom: 0; align-items: end; }
+@media (max-width: 767px) { .slab { margin: 1.4rem 0 0 24px; } }

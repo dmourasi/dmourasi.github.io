@@ -4,6 +4,7 @@ description: "Run a principal component analysis on raw soil chemistry and the f
 date: 2026-12-14
 plate: plate.png
 image-alt: "Two biplots of the same soil samples. With raw units one arrow, calcium, dominates. Standardised, all variables spread in several directions."
+related: [rarefaction, daylight-recife-sapporo]
 ---
 
 ::: {.sample-note}

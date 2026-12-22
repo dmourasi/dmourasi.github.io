@@ -4,6 +4,7 @@ description: "Latitude and a calendar are enough to work out the length of any d
 date: 2026-12-20
 hero: daylight
 image-alt: "Day length over a year: nearly flat in Recife, swinging from about 9 to over 15 hours in Sapporo."
+related: [pca-units, rarefaction]
 ---
 
 ::: {.sample-note}

@@ -14,6 +14,7 @@ project:
     - assets/*.js
     - assets/photo.jpg
     - assets/mark*.svg
+    - assets/concrete*.webp
     - assets/fonts/*.woff2
 
 lang: en
@@ -26,6 +27,7 @@ website:
   open-graph: true
   twitter-card: true
   search: false
+  draft-mode: unlinked
   navbar:
     title: false
     collapse: false
@@ -58,8 +60,8 @@ format:
     theme:
       light: [default, styles/base.scss, styles/light.scss]
       dark: [default, styles/base.scss, styles/dark.scss]
-    css: [assets/fonts.css, assets/mark.css]
-    filters: [_filters/links.lua]
+    css: [assets/fonts.css, assets/mark.css, assets/slab.css]
+    filters: [_filters/related.lua, _filters/notes.lua, _filters/links.lua]
     html-math-method: mathml
     highlight-style: a11y
     code-copy: true

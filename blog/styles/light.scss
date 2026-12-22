@@ -1,17 +1,10 @@
 /*-- scss:defaults --*/
-$body-bg: #f6f8f5;
-$body-color: #1b211e;
-$primary: #3a6f2c;
-$link-color: #3a6f2c;
-$code-color: #1b211e;
-$code-block-bg: #e9eee7;
-
-/*-- scss:rules --*/
-:root {
-  --page: #f6f8f5;
-  --ink: #1b211e;
-  --muted: #59635d;
-  --link: #3a6f2c;
-  --rule: #d3dbd1;
-  --well: #e9eee7;
-}
+// Tokens do modo claro. Fonte única: o R lê estas linhas (_R/theme_notes.R)
+// e o JavaScript usa as variáveis CSS. Nenhum outro arquivo define cor.
+$paper: #e8e8e2;
+$ink: #181b1b;
+$ink-muted: #505653;
+$concrete: #969893;
+$sun: #d4461b;
+$sun-text: #b03510;
+$leaf: #3a5c2c;

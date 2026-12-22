@@ -19,33 +19,37 @@ Em conflito, vence a redução. No máximo um bloco grande de concreto por tela.
 
 ## 2. Cor
 
-Valores com origem "medido" foram amostrados de uma captura da home. Se o código já define tokens, **o código prevalece**: confira e recalcule os contrastes.
+Os valores vivem em `blog/styles/light.scss` e `blog/styles/dark.scss`, e **o código prevalece**. O R e o JavaScript leem dali. Para recalcular os contrastes e procurar cor solta, rodar `Rscript _R/check_tokens.R` dentro de `blog/`.
 
-| Token | Hex | Origem | Função |
+| Token | Claro | Night | Função |
 |---|---|---|---|
-| `paper` | `#E7E8E2` | medido | Fundo |
-| `ink` | `#0C0D0F` | medido | Texto e traço de dado |
-| `ink-muted` | `#595B58` | medido | Data e metadado |
-| `concrete` | `#90928D` | medido | Suporte, chão |
-| `sun` | `#D4471E` | medido | Formas e destaques sobre `paper` |
-| `sun-text` | `#B83A14` | proposto | Laranja em texto e link |
-| `leaf` | `#4B6A3F` | medido | Vida vegetal |
+| `paper` | `#E8E8E2` | `#15191A` | Fundo |
+| `ink` | `#181B1B` | `#E4E6DF` | Texto e traço de dado |
+| `ink-muted` | `#505653` | `#A3ABA6` | Data e metadado |
+| `concrete` | `#969893` | `#3E4443` | Suporte, chão |
+| `sun` | `#D4461B` | `#EE6A38` | Formas e destaques sobre `paper` |
+| `sun-text` | `#B03510` | `#EE6A38` | Laranja em texto e link |
+| `leaf` | `#3A5C2C` | `#8AB870` | Vida vegetal |
+
+O fundo de código e os fios são misturas de `concrete` com `paper`, sem cor própria.
 
 Contraste (WCAG 2.x):
 
-| Par | Razão | Uso |
-|---|---|---|
-| `ink` / `paper` | 15.8 | Livre |
-| `ink` / `concrete` | 6.2 | Livre |
-| `ink-muted` / `paper` | 5.6 | Livre |
-| `sun` / `paper` | 3.6 | Só forma ou texto grande |
-| `sun-text` / `paper` | 4.7 | Texto normal |
-| `sun` / `concrete` | 1.4 | **Insuficiente para codificar dado** |
-| `leaf` / `concrete` | 2.0 | **Insuficiente para codificar dado** |
+| Par | Claro | Night | Uso |
+|---|---|---|---|
+| `ink` / `paper` | 14.1 | 14.1 | Livre |
+| `ink` / `concrete` | 5.9 | 7.9 | Livre |
+| `ink-muted` / `paper` | 6.1 | 7.5 | Livre |
+| `sun` / `paper` | 3.6 | 5.7 | No claro, só forma ou texto grande |
+| `sun-text` / `paper` | 5.1 | 5.7 | Texto normal |
+| `sun-text` / fundo de código | 4.6 | 5.4 | Texto normal |
+| `leaf` / `paper` | 6.2 | 7.7 | Livre |
+| `sun` / `concrete` | 1.5 | 3.2 | **No claro, insuficiente para codificar dado**; no Night, só forma |
+| `leaf` / `concrete` | 2.6 | 4.3 | **No claro, insuficiente para codificar dado**; no Night, só forma |
 
 Laranja ou verde que codifique dado sobre concreto precisa de um contorno `paper` de 1 a 2 px, de rótulo direto, ou de sair do concreto. Isso afeta hoje a ilustração de rarefação.
 
-O modo Night precisa de tokens próprios, com os mesmos limites: 4.5:1 para texto normal e 3:1 para forma informativa.
+Os dois modos seguem os mesmos limites: 4.5:1 para texto normal e 3:1 para forma informativa.
 
 ### Gramática
 

@@ -4,7 +4,6 @@
   const RAD = Math.PI / 180, REC = -8.05, SAP = 43.06, N = 44;
   const Y0 = 8.55, Y1 = 16.5; // horas no limite inferior e superior
   const NS = "http://www.w3.org/2000/svg";
-  const GREEN = [127, 191, 107], KRAFT = [224, 178, 106];
 
   const hours = (lat, doy) => {
     const d = Math.asin(0.39795 * Math.cos(0.2163108 + 2 * Math.atan(0.9671396 * Math.tan(0.0086 * (doy - 186)))));
@@ -13,7 +12,6 @@
   };
   const hm = (h) => { const m = Math.round(h * 60); return `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")} min`; };
   const dayName = (doy) => new Date(Date.UTC(2025, 0, doy)).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
-  const mix = (t) => `rgb(${GREEN.map((g, i) => Math.round(g + (KRAFT[i] - g) * t)).join(",")})`;
   const el = (tag, attrs, text) => {
     const e = document.createElementNS(NS, tag);
     for (const k in attrs) e.setAttribute(k, attrs[k]);
@@ -56,13 +54,13 @@
         const t = i / N, lat = REC + (SAP - REC) * t, edge = i === 0 || i === N;
         let d = "";
         for (let k = 1; k <= 365; k += 4) d += `${k === 1 ? "M" : "L"}${X(k).toFixed(1)} ${Y(hours(lat, k)).toFixed(1)}`;
-        kids.push(el("path", { d, pathLength: 1, class: edge ? "edge" : "thread", stroke: mix(t), style: `--i:${i}` }));
+        kids.push(el("path", { d, pathLength: 1, class: i === 0 ? "edge is-rec" : edge ? "edge" : "thread", style: `--i:${i}` }));
       }
       marker = el("g", { class: "marker" });
-      marker.append(el("line", { y1: 0, y2: base }), el("circle", { r: 5, fill: mix(1) }), el("circle", { r: 5, fill: mix(0) }));
+      marker.append(el("line", { y1: 0, y2: base }), el("circle", { r: 5 }), el("circle", { r: 5, class: "is-rec" }));
       kids.push(marker);
-      kids.push(el("text", { x: X(172), y: Y(hours(SAP, 172)) - 12, class: "city", fill: mix(1), "text-anchor": "middle" }, "Sapporo, 43° N"));
-      kids.push(el("text", { x: X(172), y: Y(hours(REC, 172)) + 24, class: "city", fill: mix(0), "text-anchor": "middle" }, "Recife, 8° S"));
+      kids.push(el("text", { x: X(172), y: Y(hours(SAP, 172)) - 12, class: "city", "text-anchor": "middle" }, "Sapporo, 43° N"));
+      kids.push(el("text", { x: X(172), y: Y(hours(REC, 172)) + 24, class: "city is-rec", "text-anchor": "middle" }, "Recife, 8° S"));
       svg.replaceChildren(...kids);
       first = false;
       set(+input.value);

@@ -1,17 +1,10 @@
 /*-- scss:defaults --*/
-$body-bg: #1a201e;
-$body-color: #e2e8e1;
-$primary: #92c97f;
-$link-color: #92c97f;
-$code-color: #e2e8e1;
-$code-block-bg: #232b28;
-
-/*-- scss:rules --*/
-:root {
-  --page: #1a201e;
-  --ink: #e2e8e1;
-  --muted: #a0aca4;
-  --link: #92c97f;
-  --rule: #35403b;
-  --well: #232b28;
-}
+// Tokens do modo Night. Fonte única: o R lê estas linhas (_R/theme_notes.R)
+// e o JavaScript usa as variáveis CSS. Nenhum outro arquivo define cor.
+$paper: #15191a;
+$ink: #e4e6df;
+$ink-muted: #a3aba6;
+$concrete: #3e4443;
+$sun: #ee6a38;
+$sun-text: #ee6a38;
+$leaf: #8ab870;

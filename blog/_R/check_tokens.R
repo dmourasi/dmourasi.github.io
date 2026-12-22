@@ -24,7 +24,7 @@ out <- do.call(rbind, lapply(c("light", "dark"), function(m) {
 out$ok <- ifelse(is.na(out$min), ifelse(out$ratio >= 3, "shape only", "never encode data"), ifelse(out$ratio >= out$min, "ok", "FAIL"))
 print(out, row.names = FALSE)
 
-files <- c(list.files(c("_R", "_templates", "_filters", "assets", "posts"), "\\.(R|js|css|html|md|lua|qmd)$", recursive = TRUE, full.names = TRUE), "styles/base.scss", "index.qmd", "_quarto.yml")
+files <- setdiff(c(list.files(c("_R", "_brand", "_templates", "_filters", "assets", "posts"), "\\.(R|js|css|html|md|lua|qmd|svg)$", recursive = TRUE, full.names = TRUE), "styles/base.scss", "index.qmd", "_quarto.yml"), "_brand/index.html")   # página gerada a partir dos tokens
 loose <- unlist(lapply(files, function(f) { x <- readLines(f, warn = FALSE, encoding = "UTF-8"); i <- grep("#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\\b|\\brgba?\\([0-9]", x, perl = TRUE); if (length(i)) sprintf("%s:%d  %s", f, i, trimws(x[i])) }))
 cat("\nLoose colours:", length(loose), "\n"); if (length(loose)) cat(loose, sep = "\n")
 if (any(out$ok == "FAIL") || length(loose)) quit(status = 1)

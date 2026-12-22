@@ -1,7 +1,7 @@
 # Chão de concreto da abertura dos posts: textura que se repete na horizontal sem emenda.
 # A junta, de onde nasce a planta, fica em assets/slab.css. Rodar dentro de blog/: Rscript _R/concrete.R
 # As cores vêm dos tokens. `seed` permite uma laje por post (etapa 6 do IDENTITY.md).
-source("_R/theme_notes.R")
+source("_R/theme_dmoura.R")
 
 # ruído suave: grade aleatória interpolada
 smooth_noise <- function(w, h, cell_x, cell_y) {
@@ -23,7 +23,7 @@ concrete <- function(mode, seed, w = 1800, h = 132) {
   v <- sweep(v, 2, -26 * pmax(0, (seq_len(h) / h - 0.55) / 0.45)^1.5, `+`)                      # sombra na parte de baixo
   for (x in seq(w / 6, w - 1, by = w / 3)) v[disc(x, h * 0.8, 6)] <- -80                         # furos de amarração
   v[, 1:2] <- v[, 1:2] + 30                                                                      # quina iluminada
-  base <- col2rgb(notes_cols(mode)$concrete)[, 1]
+  base <- col2rgb(dmoura_cols(mode)$concrete)[, 1]
   a <- array(0, c(w, h, 3)); for (i in 1:3) a[, , i] <- pmin(255, pmax(0, base[i] + v * amp)) / 255
   aperm(a, c(2, 1, 3))
 }

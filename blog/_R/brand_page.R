@@ -1,9 +1,9 @@
 # Página de comparação da marca (IDENTITY.md, seção 4). Rodar dentro de blog/: Rscript _R/brand_page.R
-source("_R/theme_notes.R")
+source("_R/theme_dmoura.R")
 svg <- function(id) paste(sub("^\\s+", "", readLines(sprintf("_brand/%s.svg", id), warn = FALSE)), collapse = "")
 # no Night, o concreto some em tamanho pequeno: o chão da marca é misturado com um terço de ink
 ground <- function(k, mode) if (mode == "dark") colorRampPalette(c(k$concrete, k$ink))(4)[2] else k$concrete
-vars <- function(mode) { k <- notes_cols(mode); sprintf("--paper:%s;--ink:%s;--ink-muted:%s;--ground:%s;--sun:%s", k$paper, k$ink, k$ink_muted, ground(k, mode), k$sun) }
+vars <- function(mode) { k <- dmoura_cols(mode); sprintf("--paper:%s;--ink:%s;--ink-muted:%s;--ground:%s;--sun:%s", k$paper, k$ink, k$ink_muted, ground(k, mode), k$sun) }
 mark <- function(id, px, cls = "") sprintf('<span class="mark %s" style="width:%dpx;height:%dpx">%s</span>', cls, px, px, svg(if (px == 16) paste0(id, "-16") else id))
 panel <- function(id, mode) sprintf('<div class="panel %s">
   <div class="big">%s</div>
@@ -35,7 +35,7 @@ h1, h2 { font-weight: 400; line-height: 1.1 } h1 { font-size: 44px } h2 { font-s
 # Um SVG usado como imagem não enxerga as variáveis CSS da página, então as cores entram aqui.
 chosen <- "mandacaru"
 fill <- function(id, mode) {
-  k <- notes_cols(mode); x <- readLines(sprintf("_brand/%s.svg", id), warn = FALSE)
+  k <- dmoura_cols(mode); x <- readLines(sprintf("_brand/%s.svg", id), warn = FALSE)
   for (v in list(c("ink", k$ink), c("sun", k$sun), c("ground", ground(k, mode)))) x <- gsub(sprintf("var(--%s)", v[1]), v[2], x, fixed = TRUE)
   x
 }
@@ -44,5 +44,5 @@ writeLines(fill(chosen, "dark"), "assets/mark-dark.svg")
 # favicon: desenho de 16 px, que acompanha o tema claro ou escuro do navegador
 x <- readLines(sprintf("_brand/%s-16.svg", chosen), warn = FALSE)
 x <- gsub('fill="var\\(--([a-z]+)\\)"', 'class="\\1"', x)
-css <- function(mode) { k <- notes_cols(mode); sprintf(".ink{fill:%s}.sun{fill:%s}", k$ink, k$sun) }
+css <- function(mode) { k <- dmoura_cols(mode); sprintf(".ink{fill:%s}.sun{fill:%s}", k$ink, k$sun) }
 writeLines(append(x, sprintf("  <style>%s@media(prefers-color-scheme:dark){%s}</style>", css("light"), css("dark")), 1), "assets/favicon.svg")

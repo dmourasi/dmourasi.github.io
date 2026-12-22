@@ -160,9 +160,9 @@ blockquote p:last-child:not(:first-child) { font-style: normal; font-size: .87re
 /* sem JavaScript o Quarto não abre espaço para o topo fixo */
 @media (scripting: none) { body { padding-top: 0 !important; } #quarto-header { position: static !important; } }
 .quarto-float-tbl figcaption, .table caption { text-align: left !important; }
-/* tela estreita: figura larga rola na própria caixa, para os eixos continuarem legíveis */
+/* gráfico: no celular entra a versão desenhada para tela estreita (fig_dmoura, em _R/theme_dmoura.R) */
+picture.chart, picture.chart img { display: block; width: 100%; height: auto; }
 @media (max-width: 767px) {
-  .column-page-right .cell-output-display img { min-width: 36rem; }
   .table { font-size: .75rem; } .table > :not(caption) > * > * { padding-inline: .18rem; }
   math[display="block"] { font-size: .84em; }
 }

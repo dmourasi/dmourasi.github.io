@@ -1,17 +1,17 @@
 # Gera as imagens de cada post a partir da própria análise. Rodar dentro de blog/.
 #   card.png   1200x630, imagem de compartilhamento (og:image) e reserva sem JavaScript
 #   plate.png  prancha da página inicial e da abertura do post
-source("_R/theme_notes.R")
+source("_R/theme_dmoura.R")
 source("_R/daylength.R")
 suppressPackageStartupMessages(library(vegan))
-font <- "STIX Two Text"
+font <- dmoura_font()
 bare <- theme_void(base_family = font) + theme(legend.position = "none")
 save_png <- function(p, k, file, w, h, dpi = 200)
   ggsave(file, p, width = w, height = h, units = "px", dpi = dpi, bg = k$paper, device = ragg::agg_png)
 # prancha nos dois modos; o cartão de compartilhamento é sempre claro
 save_plates <- function(f, post, w, h, dpi)
-  for (m in c("light", "dark")) save_png(f(notes_cols(m)), notes_cols(m), sprintf("posts/%s/plate%s.png", post, if (m == "dark") "-dark" else ""), w, h, dpi)
-light <- notes_cols("light")
+  for (m in c("light", "dark")) save_png(f(dmoura_cols(m)), dmoura_cols(m), sprintf("posts/%s/plate%s.png", post, if (m == "dark") "-dark" else ""), w, h, dpi)
+light <- dmoura_cols("light")
 
 # --- daylight: uma curva por latitude, de Recife a Sapporo ----------------
 lats <- seq(-8.05, 43.06, length.out = 45)
@@ -68,7 +68,7 @@ rare <- function(k, mode, base) ggplot(rc, aes(Sample, Species, group = Site)) +
   geom_line(data = rc[small, ], linewidth = 1.1, colour = k$sun) +
   annotate("text", x = n - 12, y = 6, label = sprintf("%d trees, the smallest plot", n), hjust = 1, colour = k$sun_text, family = font, size = base / 3) +
   scale_x_continuous(expand = expansion(c(0, 0.02))) + scale_y_continuous(limits = c(0, NA), expand = expansion(c(0, 0.03))) +
-  labs(x = "Trees sampled", y = "Species found") + theme_notes(mode, base) +
+  labs(x = "Trees sampled", y = "Species found") + theme_dmoura(mode, base) +
   theme(plot.margin = margin(22, 22, 16, 16))
-for (m in c("light", "dark")) save_png(rare(notes_cols(m), m, 13), notes_cols(m), sprintf("posts/rarefaction/plate%s.png", if (m == "dark") "-dark" else ""), 1200, 1180, 200)
+for (m in c("light", "dark")) save_png(rare(dmoura_cols(m), m, 13), dmoura_cols(m), sprintf("posts/rarefaction/plate%s.png", if (m == "dark") "-dark" else ""), 1200, 1180, 200)
 save_png(rare(light, "light", 12), light, "posts/rarefaction/card.png", 1200, 630, 170)

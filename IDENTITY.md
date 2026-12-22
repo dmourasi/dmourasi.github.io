@@ -159,6 +159,12 @@ Os limites são ponto de partida e devem ficar em configuração.
 - Escala sequencial para variável contínua.
 - `save_dmoura()`: SVG e PNG, nas larguras da coluna e de página inteira.
 - Script de exemplo com `set.seed()`: dispersão, linhas, intervalos de confiança e facetas.
+- `fig_dmoura()`: o gráfico dentro do post, em claro e Night, com uma versão desenhada para celular.
+
+O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_charts.R`.
+
+- **Categórica:** até quatro cores (`data-blue`, `data-ochre`, `data-rose`, `data-violet`), definidas com os outros tokens. A distância mínima entre pares, em OKLab, é 20,8 na visão comum e 11,3 no pior daltonismo simulado; `check_tokens.R` refaz a conta. Com mais grupos, usar facetas ou destaque.
+- **Sequencial:** do fundo ao texto, passando por `sun`. Num gráfico com esta escala, o laranja não serve também de destaque.
 
 ## 8. Página de artigo
 

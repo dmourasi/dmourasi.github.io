@@ -63,7 +63,7 @@ format:
       light: [default, styles/base.scss, styles/light.scss]
       dark: [default, styles/base.scss, styles/dark.scss]
     css: [assets/fonts.css, assets/mark.css, assets/slab.css]
-    filters: [_filters/related.lua, _filters/notes.lua, _filters/links.lua]
+    filters: [_filters/charts.lua, _filters/related.lua, _filters/notes.lua, _filters/links.lua]
     html-math-method: mathml
     highlight-style: a11y
     code-copy: true

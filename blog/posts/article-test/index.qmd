@@ -13,7 +13,7 @@ Test page. It exists to check the article layout and is not listed on the blog.
 
 ```{r}
 #| include: false
-source("_R/theme_notes.R")
+source("_R/theme_dmoura.R")
 d <- transform(trees, diameter = Girth * 2.54, height = Height * 0.3048, volume = Volume * 0.0283168)
 fit <- lm(log(volume) ~ log(diameter) + log(height), data = d)
 b <- coef(fit); ci <- confint(fit)
@@ -64,23 +64,17 @@ confint(fit)
 
 ::: {#fig-volume}
 ```{r}
+#| label: volume
 #| echo: false
-#| renderings: [light, dark]
-#| fig-width: 7.6
-#| fig-height: 4.6
-#| dev: ragg_png
-#| dpi: 200
-#| fig-alt: "Timber volume rises from about 0.3 to 2.2 cubic metres as diameter goes from 21 to 52 centimetres, along a nearly straight line on logarithmic axes."
 p1 <- function(mode) {
-  k <- notes_cols(mode)
+  k <- dmoura_cols(mode)
   ggplot(d, aes(diameter, volume)) +
     geom_smooth(method = "lm", formula = y ~ x, se = FALSE, colour = k$sun, linewidth = 1) +
     geom_point(aes(size = height), colour = k$ink, alpha = 0.75) +
-    scale_size_area(max_size = 4.5) + scale_x_log10(breaks = c(20, 30, 40, 50)) + scale_y_log10(breaks = c(0.3, 0.5, 1, 2)) +
-    labs(x = "Diameter (cm)", y = "Volume (m³)") + theme_notes(mode, 14)
+    scale_size_area(max_size = 4.5, guide = "none") + scale_x_log10(breaks = c(20, 30, 40, 50)) + scale_y_log10(breaks = c(0.3, 0.5, 1, 2)) +
+    labs(x = "Diameter (cm)", y = "Volume (m³)") + theme_dmoura(mode)
 }
-p1("light")
-p1("dark")
+fig_dmoura(p1, "Timber volume rises from about 0.3 to 2.2 cubic metres as diameter goes from 21 to 52 centimetres, along a nearly straight line on logarithmic axes.", narrow_ratio = 1)
 ```
 
 Timber volume and trunk diameter of 31 black cherry trees. Larger points are taller trees; the line is a straight fit on the logarithmic scale.
@@ -109,24 +103,18 @@ A good fit on the logarithmic scale can still hide a problem. Three checks take 
 
 ::: {#fig-residuals .column-page-right}
 ```{r}
+#| label: residuals
 #| echo: false
-#| renderings: [light, dark]
-#| fig-width: 10.6
-#| fig-height: 3.9
-#| dev: ragg_png
-#| dpi: 200
-#| fig-alt: "Residuals scatter around zero, within about 0.2 on the log scale, with no trend against fitted volume, diameter or height."
 r <- residuals(fit)
 panels <- c("Fitted volume (m³)", "Diameter (cm)", "Height (m)")
 res <- data.frame(x = c(exp(fitted(fit)), d$diameter, d$height), r = rep(r, 3), panel = factor(rep(panels, each = nrow(d)), panels))
-p2 <- function(mode) {
-  k <- notes_cols(mode)
+p2 <- function(mode, narrow = FALSE) {
+  k <- dmoura_cols(mode)
   ggplot(res, aes(x, r)) + geom_hline(yintercept = 0, colour = k$ink_muted, linewidth = 0.4) +
-    geom_point(colour = k$ink, alpha = 0.75, size = 2) + facet_wrap(~panel, scales = "free_x", strip.position = "bottom") +
-    labs(x = NULL, y = "Residual (log scale)") + theme_notes(mode, 15) + theme(strip.placement = "outside", strip.text = element_text(hjust = 0.5, colour = k$ink_muted), panel.spacing = unit(24, "pt"))
+    geom_point(colour = k$ink, alpha = 0.75, size = 2) + facet_wrap(~panel, ncol = if (narrow) 1 else 3, scales = "free_x", strip.position = "bottom") +
+    labs(x = NULL, y = "Residual (log scale)") + theme_dmoura(mode) + theme(strip.placement = "outside", strip.text = element_text(hjust = 0.5, colour = k$ink_muted), panel.spacing = unit(24, "pt"))
 }
-p2("light")
-p2("dark")
+fig_dmoura(p2, "Residuals scatter around zero, within about 0.2 on the log scale, with no trend against fitted volume, diameter or height.", width = "page", ratio = 0.37, narrow_ratio = 2.1)
 ```
 
 Residuals of the model against the fitted volume, the diameter and the height.

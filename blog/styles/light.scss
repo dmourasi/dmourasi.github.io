@@ -1,5 +1,5 @@
 /*-- scss:defaults --*/
-// Tokens do modo claro. Fonte única: o R lê estas linhas (_R/theme_notes.R)
+// Tokens do modo claro. Fonte única: o R lê estas linhas (_R/theme_dmoura.R)
 // e o JavaScript usa as variáveis CSS. Nenhum outro arquivo define cor.
 $paper: #e8e8e2;
 $ink: #181b1b;
@@ -8,3 +8,8 @@ $concrete: #969893;
 $sun: #d4461b;
 $sun-text: #b03510;
 $leaf: #3a5c2c;
+// Dados sem ordem, até quatro grupos: só em gráfico, nunca na interface.
+$data-blue: #0486d3;
+$data-ochre: #805c00;
+$data-rose: #c0558d;
+$data-violet: #5e3999;

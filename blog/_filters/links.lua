@@ -1,7 +1,7 @@
 -- Níveis de link do IDENTITY.md, seção 3.
 -- Link para outro post do blog recebe a classe .post-link.
--- .essential marca a passagem essencial; no máximo uma por post.
-local essential = 0
+-- .essential (laranja) e .practice (verde) marcam uma passagem cada; no máximo uma de cada por post.
+local marked = { essential = 0, practice = 0 }
 
 function Link(el)
   local t = el.target
@@ -13,10 +13,10 @@ function Link(el)
 end
 
 function Div(el)
-  if el.classes:includes("essential") then
-    essential = essential + 1
-    if essential == 2 then
-      quarto.log.warning("More than one .essential passage in this post; keep only one.")
+  for class, n in pairs(marked) do
+    if el.classes:includes(class) then
+      marked[class] = n + 1
+      if n == 1 then quarto.log.warning("More than one ." .. class .. " passage in this post; keep only one.") end
     end
   end
 end

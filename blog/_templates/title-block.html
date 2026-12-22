@@ -5,12 +5,13 @@ $else$
     <div>
       <h1 class="title display">$title$</h1>
       $if(description)$<p class="summary">$description$</p>$endif$
+      $if(date)$<p class="when">$date$</p>$endif$
     </div>
     $if(hero)$<div class="field-read"></div>$endif$
     $if(plate)$<img class="opening-plate only-light" src="$plate$" alt="$image-alt$"><img class="opening-plate only-dark" src="plate-dark.png" alt="$image-alt$">$endif$
   </div>
   $if(hero)$<div class="field-plot"><img src="card.png" alt="$image-alt$"></div>
   <script src="../../assets/$hero$.js" defer></script>$endif$
-  <div class="slab">$if(date)$<p class="when">$date$</p>$endif$</div>
+  <div class="beam" aria-hidden="true"></div>
 </header>
 $endif$

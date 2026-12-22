@@ -8,14 +8,14 @@ Especificação para evoluir o site existente. Não é um redesign: a home atual
 
 | Referência | Papel | Como aparece | Evitar |
 |---|---|---|---|
-| Ecobrutalismo | Dominante | Concreto aparente, habitado por plantas que nascem das juntas | Concreto como mera textura de fundo |
+| Ecobrutalismo | Dominante | Estrutura à mostra: vigas grossas de `ink`, massa e sustentação | Textura de concreto; planta como enfeite |
 | Influência japonesa | Estrutural | Intervalo (*ma*), assimetria, estação, desgaste | Kanji decorativo, carimbo, enso, torii, bambu |
 | Calm / poetic computing | Acento | Informação periférica e lenta | Animação que disputa atenção, estética de terminal |
 | Solarpunk | Ética | Site leve, durável, aberto | Cidade verde futurista |
 
 Sapporo pode ser assunto de post, mas não é eixo da marca.
 
-Em conflito, vence a redução. No máximo um bloco grande de concreto por tela.
+Em conflito, vence a redução. A textura de concreto foi testada na abertura dos posts e descartada pelo autor em 22/12/2026: o brutalismo está na forma, não no material.
 
 ## 2. Cor
 
@@ -26,10 +26,10 @@ Os valores vivem em `blog/styles/light.scss` e `blog/styles/dark.scss`, e **o c�
 | `paper` | `#E8E8E2` | `#15191A` | Fundo |
 | `ink` | `#181B1B` | `#E4E6DF` | Texto e traço de dado |
 | `ink-muted` | `#505653` | `#A3ABA6` | Data e metadado |
-| `concrete` | `#969893` | `#3E4443` | Suporte, chão |
+| `concrete` | `#969893` | `#3E4443` | Fios, fundo de código e barra da marca, sempre liso |
 | `sun` | `#D4461B` | `#EE6A38` | Formas e destaques sobre `paper` |
 | `sun-text` | `#B03510` | `#EE6A38` | Laranja em texto e link |
-| `leaf` | `#3A5C2C` | `#8AB870` | Vida vegetal |
+| `leaf` | `#125210` | `#A5D08C` | O que fica na página; segundo destaque de gráfico |
 
 O fundo de código e os fios são misturas de `concrete` com `paper`, sem cor própria.
 
@@ -43,30 +43,33 @@ Contraste (WCAG 2.x):
 | `sun` / `paper` | 3.6 | 5.7 | No claro, só forma ou texto grande |
 | `sun-text` / `paper` | 5.1 | 5.7 | Texto normal |
 | `sun-text` / fundo de código | 4.6 | 5.4 | Texto normal |
-| `leaf` / `paper` | 6.2 | 7.7 | Livre |
-| `sun` / `concrete` | 1.5 | 3.2 | **No claro, insuficiente para codificar dado**; no Night, só forma |
-| `leaf` / `concrete` | 2.6 | 4.3 | **No claro, insuficiente para codificar dado**; no Night, só forma |
+| `leaf` / `paper` | 7.62 | 10.12 | Livre |
 
-Laranja ou verde que codifique dado sobre concreto precisa de um contorno `paper` de 1 a 2 px, de rótulo direto, ou de sair do concreto. Isso afeta hoje a ilustração de rarefação.
+Nenhum dado é desenhado sobre `concrete`.
+
+Laranja e verde lado a lado são um par crítico para daltônicos. Os tons atuais mantêm distância de 8 ou mais em OKLab, conferida por `check_tokens.R`; ainda assim, cada destaque leva rótulo direto.
 
 Os dois modos seguem os mesmos limites: 4.5:1 para texto normal e 3:1 para forma informativa.
 
 ### Gramática
 
 - **Preto** = dado.
-- **Laranja** = "vá por aqui": o destaque de um gráfico ou uma ligação importante.
-- **Verde** = vida. Se codificar dado, explicar na legenda.
-- **Concreto** = suporte.
+- **Laranja** = "vá por aqui": leva para fora da página (fontes, outros posts) ou marca o destaque do gráfico.
+- **Verde** = "está aqui": o que fica na página (figuras, equações, notas, seção atual) e o segundo destaque do gráfico.
+- **Viga** = estrutura: abre o post, cada seção, as tabelas e o rodapé.
 
 ## 3. Laranja em links e referências
 
-Se todo link for laranja, nenhum é destaque. Três níveis:
+Se todo link for laranja, nenhum é destaque. Os níveis:
 
 | Tipo | Tratamento |
 |---|---|
 | Link externo comum | Texto `ink`, sublinhado fino `ink` |
 | Outro post do blog | Texto `ink`, sublinhado `sun` de 2 px |
-| Passagem essencial | Fio vertical `sun` na margem; no máximo um por post |
+| Figura, tabela ou equação da página | Texto `ink`, sublinhado `leaf` de 2 px |
+| Nota | Número em `leaf` |
+| Passagem essencial (`.essential`) | Barra vertical `sun` na margem; no máximo uma por post |
+| Passagem prática (`.practice`) | Barra vertical `leaf` na margem; no máximo uma por post |
 
 - Referência bibliográfica: número em `sun-text`, com a nota na margem (ou ao fim, em tela estreita).
 - Hover e foco: texto em `sun-text`; foco com contorno visível.
@@ -133,6 +136,8 @@ Rótulo curto junto à ilustração, com tipo e estação. Exemplo de tom: "folh
 
 ## 6. Posts que envelhecem
 
+**A rever na etapa 6:** a proposta abaixo dependia do concreto, que saiu. Uma opção é o desgaste da viga de abertura.
+
 O concreto da abertura muda conforme o tempo desde a última revisão do post:
 
 | Idade | Aparência |
@@ -154,7 +159,7 @@ Os limites são ponto de partida e devem ficar em configuração.
 
 - Fundo `paper`, texto `ink`, tipografia do site com fallback se a fonte não estiver instalada.
 - Grade mínima, eixos com unidade, sem moldura.
-- `scale_colour_dmoura_highlight()`: um grupo em `sun`, os demais em cinza ou `ink`.
+- `scale_colour_dmoura_highlight()`: um grupo em `sun`; com dois, o segundo em `leaf`; os demais em cinza.
 - Escala categórica separada, verificada para daltonismo. Não derivar da paleta de ilustração.
 - Escala sequencial para variável contínua.
 - `save_dmoura()`: SVG e PNG, nas larguras da coluna e de página inteira.
@@ -170,16 +175,15 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 
 - Uma coluna de 60 a 70 caracteres por linha.
 - Notas na margem em tela larga; ao fim da seção em tela estreita.
-- Um bloco de concreto na abertura e nenhum outro competindo com o texto. Ele é o chão: vai de ponta a ponta, a figura se apoia nele, a data fica gravada nele e uma planta (`leaf`) nasce da junta.
-- Posts relacionados saem como ramos de um mesmo caule, em `leaf`.
+- Uma viga de `ink` fecha a abertura; vigas finas abrem cada seção.
 - Figuras podem ultrapassar a coluna; texto não.
 - Cobrir: subtítulos, código, fórmulas em LaTeX, tabelas, citações, figuras com legenda, referências e posts relacionados.
 
 ## 9. Correções na home atual
 
 1. **Luz do dia:** as barras partem de um centro comum que não está marcado, e cada par parece um traço único. Abrir um vão no centro.
-2. **Rarefação:** explicar as curvas laranja e verde e resolver o contraste sobre o concreto (seção 2).
-3. **Plantas e concreto:** as plantas devem nascer das juntas ou dos furos, não apenas pousar no bloco.
+2. **Rarefação:** explicar as curvas laranja e verde e tirá-las do concreto.
+3. **Plantas e viga:** as plantas nascem do vão da viga, como na marca, e não pousam sobre ela.
 
 ## 10. Requisitos gerais
 
@@ -187,7 +191,7 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 - Respeitar `prefers-reduced-motion`. Nenhuma animação contínua.
 - O conteúdo funciona sem JavaScript.
 - Não adicionar dependência sem justificar.
-- Não acrescentar texturas além de concreto e pincel.
+- A única textura é a do pincel, nas ilustrações da home.
 
 ## 11. Ordem de trabalho
 

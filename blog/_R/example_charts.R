@@ -11,13 +11,13 @@ scatter <- function(mode) ggplot(trees, aes(diameter, height, colour = age)) +
   geom_point(size = 2.4) + scale_colour_dmoura_seq(mode, breaks = c(40, 80, 120), labels = c("40", "80", "120 years")) +
   labs(x = "Diameter (cm)", y = "Height (m)") + theme_dmoura(mode)
 
-# 2. linhas: um sítio em destaque
+# 2. linhas: dois sítios em destaque
 sites <- expand.grid(month = 1:12, site = LETTERS[1:9])
 sites$cover <- 45 + rnorm(9, sd = 9)[sites$site] + (14 + rnorm(9, sd = 4)[sites$site]) * cos(2 * pi * (sites$month - 4) / 12) + rnorm(nrow(sites), sd = 1.5)
-lines <- function(mode, narrow = FALSE) { k <- dmoura_cols(mode); hl <- sites[sites$site == "D", ]
+lines <- function(mode, narrow = FALSE) { k <- dmoura_cols(mode); hl <- sites[sites$site %in% c("D", "H"), ]; end <- hl[hl$month == 12, ]
   ggplot(sites, aes(month, cover, group = site, colour = site)) + geom_line(linewidth = 0.5) + geom_line(data = hl, linewidth = 1.3) +
-    annotate("text", x = 12.15, y = hl$cover[12], label = "Site D", hjust = 0, colour = k$sun_text, family = dmoura_font(), size = 4.2) +
-    scale_colour_dmoura_highlight("D", mode, guide = "none") + scale_x_continuous(breaks = c(1, 4, 7, 10), labels = month.abb[c(1, 4, 7, 10)], expand = expansion(c(0.02, if (narrow) 0.22 else 0.12))) +
+    annotate("text", x = 12.15, y = end$cover, label = paste("Site", end$site), hjust = 0, colour = ifelse(end$site == "D", k$sun_text, k$leaf), family = dmoura_font(), size = 4.2) +
+    scale_colour_dmoura_highlight(c("D", "H"), mode, guide = "none") + scale_x_continuous(breaks = c(1, 4, 7, 10), labels = month.abb[c(1, 4, 7, 10)], expand = expansion(c(0.02, if (narrow) 0.22 else 0.12))) +
     labs(x = NULL, y = "Canopy cover (%)") + theme_dmoura(mode) }
 
 # 3. intervalos de confiança de 95%, com a distribuição t

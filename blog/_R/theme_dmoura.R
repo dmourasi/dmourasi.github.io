@@ -2,7 +2,8 @@
 # Exemplo completo: Rscript _R/example_charts.R. Rodar sempre a partir de blog/.
 #
 #   theme_dmoura(mode)                        aparência
-#   scale_colour_dmoura_highlight("Recife")   um grupo em laranja, os demais em cinza
+#   scale_colour_dmoura_highlight("Recife")   um grupo em laranja, os demais em cinza;
+#                                             com dois, o segundo sai em verde
 #   scale_colour_dmoura(mode)                 até quatro grupos sem ordem
 #   scale_fill_dmoura_seq(mode)               variável contínua
 #   save_dmoura(f, "arquivo")                 SVG e PNG, na largura da coluna e da página
@@ -53,10 +54,11 @@ theme_dmoura <- function(mode = "light", base_size = 12) {
 }
 
 # --- escalas ---
-# Destaque: os grupos em `highlight` ficam em laranja e todos os outros em cinza.
+# Destaque: o primeiro grupo em laranja, o segundo (se houver) em verde, os outros em cinza.
 dmoura_highlight <- function(aesthetics, highlight, mode, ...) {
+  if (length(highlight) > 2) stop("O destaque aceita até dois grupos; com ", length(highlight), ", use scale_", aesthetics, "_dmoura().", call. = FALSE)
   k <- dmoura_cols(mode)
-  scale_colour_manual(..., values = setNames(rep(k$sun, length(highlight)), highlight), na.value = k$ink_muted, aesthetics = aesthetics)
+  scale_colour_manual(..., values = setNames(c(k$sun, k$leaf)[seq_along(highlight)], highlight), na.value = k$ink_muted, aesthetics = aesthetics)
 }
 scale_colour_dmoura_highlight <- function(highlight, mode = "light", ...) dmoura_highlight("colour", highlight, mode, ...)
 scale_fill_dmoura_highlight <- function(highlight, mode = "light", ...) dmoura_highlight("fill", highlight, mode, ...)

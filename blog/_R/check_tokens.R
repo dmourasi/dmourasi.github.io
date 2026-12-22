@@ -35,9 +35,11 @@ cvd <- do.call(rbind, lapply(c("light", "dark"), function(m) {
 }))
 cat("\nCategorical scale, worst pair\n"); print(cvd, row.names = FALSE)
 seq_ok <- vapply(c("light", "dark"), function(m) all(vapply(c(0.1, 0.5), function(s) { l <- diff(farver::decode_colour(colorRampPalette(dmoura_ramp(m, start = s), space = "Lab")(20), to = "oklab")[, 1]); all(l < 0) || all(l > 0) }, NA)), NA)
+two <- vapply(c("light", "dark"), function(m) { k <- dmoura_cols(m); min(vapply(sees, function(f) min(de(f(c(k$sun, k$leaf)), 1:2), de(f(c(k$leaf, k$ink_muted)), 1:2)), 0)) }, 0)
+cat("\nHighlight pair, orange and green, worst distance (min 8):", paste(names(two), round(two, 1)), "\n")
 cat("Sequential scale, lightness always in one direction:", paste(names(seq_ok), seq_ok), "\n")
 
 files <- setdiff(c(list.files(c("_R", "_brand", "_templates", "_filters", "assets", "posts"), "\\.(R|js|css|html|md|lua|qmd|svg)$", recursive = TRUE, full.names = TRUE), "styles/base.scss", "index.qmd", "_quarto.yml"), c("_brand/index.html", "assets/favicon.svg", "assets/mark.svg", "assets/mark-dark.svg"))   # gerados dos tokens por _R/brand_page.R
 loose <- unlist(lapply(files, function(f) { x <- readLines(f, warn = FALSE, encoding = "UTF-8"); i <- grep("#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\\b|\\brgba?\\([0-9]", x, perl = TRUE); if (length(i)) sprintf("%s:%d  %s", f, i, trimws(x[i])) }))
 cat("\nLoose colours:", length(loose), "\n"); if (length(loose)) cat(loose, sep = "\n")
-if (!all(cvd$ok) || !all(seq_ok) || any(out$ok == "FAIL") || length(loose)) quit(status = 1)
+if (!all(cvd$ok) || any(two < 8) || !all(seq_ok) || any(out$ok == "FAIL") || length(loose)) quit(status = 1)

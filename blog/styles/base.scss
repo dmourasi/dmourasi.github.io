@@ -118,27 +118,35 @@ body.quarto-dark .only-light, body.quarto-light .only-dark { display: none !impo
 .post-opening { margin-bottom: 3.2rem; }
 .post-opening .display { font-size: clamp(2.4rem, 5.4vw, 4.5rem); }
 .post-opening .field-plot { height: clamp(250px, 28vw, 430px); }
-.with-plate .opening-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); align-items: center; padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.with-plate .opening-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); align-items: end; }
 .with-plate .display { font-size: clamp(2.3rem, 4.5vw, 3.7rem); }
 .opening-plate { width: 100%; max-height: 32rem; object-fit: contain; }
 
 .lede p { font-size: 1.32rem; line-height: 1.45; letter-spacing: -.004em; }
-main.content h2 { font-weight: 400; border: 0; padding: 0; margin: 3.2rem 0 .8rem; font-size: 2rem; line-height: 1.15; letter-spacing: -.012em; opacity: 1; }
+/* viga: a estrutura fica à mostra, em massa e sem textura */
+.beam { height: clamp(12px, 1.4vw, 20px); background: var(--ink); }
+.post-opening .opening-text { padding-bottom: 2.4rem; }
+main.content h2 { font-weight: 400; border: 0; border-top: 5px solid var(--ink); padding: .7rem 0 0; margin: 3.4rem 0 .8rem; font-size: 2rem; line-height: 1.15; letter-spacing: -.012em; opacity: 1; }
 /* o Quarto zera a margem do primeiro título; aqui ele vem depois da introdução */
-#quarto-content main.content > p ~ section:first-of-type > h2:first-child, #quarto-content main.content > div ~ section:first-of-type > h2:first-child { margin-top: 3.2rem; }
+#quarto-content main.content > p ~ section:first-of-type > h2:first-child, #quarto-content main.content > div ~ section:first-of-type > h2:first-child { margin-top: 3.4rem; }
 main.content h3 { font-weight: 400; margin: 2rem 0 .5rem; font-size: 1.35rem; font-style: italic; opacity: 1; }
 /* links: o sublinhado sempre existe; a cor só acrescenta */
 main.content a { color: var(--ink); text-decoration: underline 1px; text-underline-offset: .18em; }
 main.content a.post-link { text-decoration: underline 2px var(--sun); }
-main.content a[role="doc-biblioref"], main.content a.footnote-ref { color: var(--sun-text); }
+/* laranja leva para fora (fontes e outros posts); verde fica na página (figuras, equações e notas) */
+main.content a.quarto-xref { text-decoration: underline 2px var(--leaf); }
+main.content a.cite-ref, main.content a.note-label[href*="citeref"] { color: var(--sun-text); }
+main.content a.footnote-ref, main.content a.note-label[href*="noteref"] { color: var(--leaf); }
 main.content a:hover, main.content a:focus-visible { color: var(--sun-text); }
-main.content a.cite-ref, main.content a.note-label { color: var(--sun-text); }
-.essential { border-left: 3px solid var(--sun); margin: 2rem 0 2rem calc(-1.2rem - 3px); padding-left: 1.2rem; }
-.essential > :last-child { margin-bottom: 0; }
+main.content a:is(.quarto-xref, .footnote-ref, .note-label[href*="noteref"]):is(:hover, :focus-visible) { color: var(--leaf); }
+/* passagens: laranja para o que não pode passar batido, verde para o que fazer */
+.essential, .practice { border-left: 5px solid var(--sun); margin: 2rem 0 2rem calc(-1.2rem - 5px); padding-left: 1.2rem; }
+.practice { border-left-color: var(--leaf); }
+:is(.essential, .practice) > :last-child { margin-bottom: 0; }
 main.content section { margin-bottom: 0; }
 nav[role="doc-toc"] > h2 { font-size: .9rem !important; font-style: italic; font-weight: 400; }
 .sidebar nav[role="doc-toc"] ul a.nav-link { border-left-color: var(--rule); }
-.sidebar nav[role="doc-toc"] ul a.nav-link.active { font-weight: 400; color: var(--ink) !important; border-left-color: var(--sun) !important; }
+.sidebar nav[role="doc-toc"] ul a.nav-link.active { font-weight: 400; color: var(--leaf) !important; border-left: 4px solid var(--leaf) !important; }
 
 /* medida do texto: 60 a 70 caracteres; figuras, tabelas e código podem passar dela */
 main.content > p, main.content > section, main.content { --measure: 28.2em; }
@@ -147,7 +155,8 @@ main.content :is(figure, figcaption, table, .column-page-right, .column-margin) 
 main.content .lede p { max-width: calc(var(--measure) / 1.18); }
 blockquote { margin: 1.8rem 0 1.8rem 1.6rem; padding: 0; border: 0; color: var(--ink); font-size: 1em; font-style: italic; }
 blockquote p:last-child:not(:first-child) { font-style: normal; font-size: .87rem; color: var(--ink-muted); }
- .related p { margin: 0; } .related p + p { font-size: .92rem; color: var(--ink-muted); }
+.related > div + div { margin-top: 1.2rem; }
+.related p { margin: 0; } .related p + p { font-size: .92rem; color: var(--ink-muted); }
 
 /* notas: margem em tela larga, fim da seção em tela estreita */
 .note + .note { margin-top: .7rem; }
@@ -177,19 +186,20 @@ code.sourceCode span.cf, code.sourceCode span.kw { font-weight: 600; }
 p code:not(.sourceCode), li code:not(.sourceCode) { font-size: .82em; background: var(--well); padding: .1em .3em; }
 
 figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: .8rem !important; line-height: 1.45; color: var(--ink-muted) !important; }
-.table { font-variant-numeric: lining-nums tabular-nums; }
+.table { font-variant-numeric: lining-nums tabular-nums; border-top: 5px solid var(--ink); border-bottom: 2px solid var(--ink); }
 .table th { font-weight: 400; font-style: italic; color: var(--ink-muted); }
 .table > tbody > tr > * { --bs-table-bg-type: transparent; }
+.table > :not(caption) > * > * { border-color: var(--rule); }
 .sample-note { margin: 0 0 1.6rem; padding: 0; font-size: .88rem; font-style: italic; color: var(--ink-muted); }
 .sample-note p { margin: 0; }
 #quarto-appendix.default { background: transparent; border-top: 1px solid var(--rule); margin-top: 4rem; }
-#quarto-appendix.default .quarto-appendix-heading { font-weight: 400; font-size: 1rem; font-style: italic; line-height: 1.5; }
+#quarto-appendix.default .quarto-appendix-heading { border: 0; padding: 0; margin-top: 1.2rem; font-weight: 400; font-size: 1rem; font-style: italic; line-height: 1.5; }
 
 #quarto-appendix.default pre, #quarto-appendix.default pre code, #quarto-appendix.default .quarto-appendix-citeas { color: var(--ink) !important; background: var(--well) !important; border: 0 !important; border-radius: 0; }
 #quarto-appendix.default .quarto-appendix-citeas { padding: .9rem 1.1rem; }
 
 /* ---------- rodapé ---------- */
-.nav-footer { border: 0 !important; border-top: 1px solid var(--rule) !important; padding: clamp(2.5rem, 5vw, 4rem) var(--edge) !important; align-items: center; font-size: .95rem; }
+.nav-footer { border: 0 !important; border-top: clamp(12px, 1.4vw, 20px) solid var(--ink) !important; padding: clamp(2.5rem, 5vw, 4rem) var(--edge) !important; align-items: center; font-size: .95rem; }
 .nav-footer .nav-footer-left { flex: 1 1 34rem; text-align: left; }
 .nav-footer .nav-footer-center { display: none; }
 .nav-footer .nav-footer-right { flex: 0 1 auto; }
@@ -212,7 +222,7 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
   .navbar .quarto-navbar-tools { order: 2 !important; }
   .plate:nth-child(n) { grid-column: 1 / -1; margin-top: 0; }
   .post-opening { margin-bottom: 2rem; }
-  .essential { margin-left: 0; }
+  .essential, .practice { margin-left: 0; }
   .lede p { font-size: 1.2rem; }
   .nav-footer { flex-direction: column; align-items: flex-start; gap: 1.6rem; }
   .nav-footer .nav-footer-left, .nav-footer .nav-footer-right { flex: none; min-height: 0; }

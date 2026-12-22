@@ -126,6 +126,10 @@ The model describes these 31 trees. It says nothing about another species, or ab
 
 ## Where to go next
 
+::: {.practice}
+To repeat this with your own trees, measure every trunk at the same height above the ground and keep one unit per column.
+:::
+
 - The same data appear in many textbooks, so your numbers are easy to check.
 - Try the model without the logarithm and look at the residuals again.
 - Unequal samples raise a different question, covered in [the post on rarefaction](../rarefaction/index.qmd).

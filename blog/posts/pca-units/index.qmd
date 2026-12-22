@@ -1,0 +1,34 @@
+---
+title: "When a PCA only shows you the units"
+description: "Run a principal component analysis on raw soil chemistry and the first axis mostly reports which element has the largest numbers."
+date: 2026-12-14
+plate: plate.png
+image-alt: "Two biplots of the same soil samples. With raw units one arrow, calcium, dominates. Standardised, all variables spread in several directions."
+---
+
+::: {.sample-note}
+Sample post, written to test the design of the blog.
+:::
+
+```{r}
+#| include: false
+# método: pca_prcomp (referencias_codigo/implementacoes.yaml)
+library(vegan)
+data(varechem)
+raw <- prcomp(varechem)
+std <- prcomp(varechem, scale. = TRUE)
+pct <- function(m) round(100 * m$sdev[1]^2 / sum(m$sdev^2))
+top <- names(sort(abs(raw$rotation[, 1]), decreasing = TRUE))[1]
+```
+
+The `varechem` data in the vegan package describe the soil of 24 lichen pastures with 14 variables. Calcium is recorded in the hundreds, molybdenum in tenths, and pH on its own scale.
+
+```{r}
+#| eval: false
+raw <- prcomp(varechem)
+std <- prcomp(varechem, scale. = TRUE)
+```
+
+On the raw data, the first component holds `r pct(raw)`% of the variance, which looks like an excellent result. The variable with the largest loading is `r top`, the one with the largest numbers. After standardising, the first component drops to `r pct(std)`%, and it now describes how the variables move together.
+
+A high percentage on the first axis is not evidence of a good ordination. Check the units first.

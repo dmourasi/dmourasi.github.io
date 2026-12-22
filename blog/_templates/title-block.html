@@ -1,0 +1,16 @@
+$if(home)$
+$else$
+<header id="title-block-header" class="quarto-title-block default opening post-opening$if(plate)$ with-plate$endif$"$if(hero)$ data-figure="$hero$"$endif$>
+  <div class="wrap opening-text">
+    <div>
+      <h1 class="title display">$title$</h1>
+      $if(description)$<p class="summary">$description$</p>$endif$
+      $if(date)$<p class="when">$date$</p>$endif$
+    </div>
+    $if(hero)$<div class="field-read"></div>$endif$
+    $if(plate)$<img class="opening-plate" src="$plate$" alt="$image-alt$">$endif$
+  </div>
+  $if(hero)$<div class="field-plot"><img src="card.png" alt="$image-alt$"></div>
+  <script src="../../assets/$hero$.js" defer></script>$endif$
+</header>
+$endif$

@@ -1,0 +1,14 @@
+author: "Daniel Moura"
+citation: true
+image: card.png
+title-block-banner: true
+toc: true
+toc-location: left
+toc-title: "In this post"
+reference-location: margin
+citation-location: margin
+fig-cap-location: bottom
+bibliography: ../references.bib
+date-format: "MMMM D, YYYY"
+template-partials:
+  - ../_templates/title-block.html

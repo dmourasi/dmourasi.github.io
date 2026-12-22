@@ -1,0 +1,197 @@
+# Identidade do blog: Daniel Moura
+
+Especificação para evoluir o site existente. Não é um redesign: a home atual é a base.
+
+## 1. Conceito
+
+**A ilustração é o gráfico.** Recife e a Caatinga dão o conteúdo; a influência japonesa dá o modo de compor.
+
+| Referência | Papel | Como aparece | Evitar |
+|---|---|---|---|
+| Ecobrutalismo | Dominante | Concreto aparente, habitado por plantas que nascem das juntas | Concreto como mera textura de fundo |
+| Influência japonesa | Estrutural | Intervalo (*ma*), assimetria, estação, desgaste | Kanji decorativo, carimbo, enso, torii, bambu |
+| Calm / poetic computing | Acento | Informação periférica e lenta | Animação que disputa atenção, estética de terminal |
+| Solarpunk | Ética | Site leve, durável, aberto | Cidade verde futurista |
+
+Sapporo pode ser assunto de post, mas não é eixo da marca.
+
+Em conflito, vence a redução. No máximo um bloco grande de concreto por tela.
+
+## 2. Cor
+
+Valores com origem "medido" foram amostrados de uma captura da home. Se o código já define tokens, **o código prevalece**: confira e recalcule os contrastes.
+
+| Token | Hex | Origem | Função |
+|---|---|---|---|
+| `paper` | `#E7E8E2` | medido | Fundo |
+| `ink` | `#0C0D0F` | medido | Texto e traço de dado |
+| `ink-muted` | `#595B58` | medido | Data e metadado |
+| `concrete` | `#90928D` | medido | Suporte, chão |
+| `sun` | `#D4471E` | medido | Formas e destaques sobre `paper` |
+| `sun-text` | `#B83A14` | proposto | Laranja em texto e link |
+| `leaf` | `#4B6A3F` | medido | Vida vegetal |
+
+Contraste (WCAG 2.x):
+
+| Par | Razão | Uso |
+|---|---|---|
+| `ink` / `paper` | 15.8 | Livre |
+| `ink` / `concrete` | 6.2 | Livre |
+| `ink-muted` / `paper` | 5.6 | Livre |
+| `sun` / `paper` | 3.6 | Só forma ou texto grande |
+| `sun-text` / `paper` | 4.7 | Texto normal |
+| `sun` / `concrete` | 1.4 | **Insuficiente para codificar dado** |
+| `leaf` / `concrete` | 2.0 | **Insuficiente para codificar dado** |
+
+Laranja ou verde que codifique dado sobre concreto precisa de um contorno `paper` de 1 a 2 px, de rótulo direto, ou de sair do concreto. Isso afeta hoje a ilustração de rarefação.
+
+O modo Night precisa de tokens próprios, com os mesmos limites: 4.5:1 para texto normal e 3:1 para forma informativa.
+
+### Gramática
+
+- **Preto** = dado.
+- **Laranja** = "vá por aqui": o destaque de um gráfico ou uma ligação importante.
+- **Verde** = vida. Se codificar dado, explicar na legenda.
+- **Concreto** = suporte.
+
+## 3. Laranja em links e referências
+
+Se todo link for laranja, nenhum é destaque. Três níveis:
+
+| Tipo | Tratamento |
+|---|---|
+| Link externo comum | Texto `ink`, sublinhado fino `ink` |
+| Outro post do blog | Texto `ink`, sublinhado `sun` de 2 px |
+| Passagem essencial | Fio vertical `sun` na margem; no máximo um por post |
+
+- Referência bibliográfica: número em `sun-text`, com a nota na margem (ou ao fim, em tela estreita).
+- Hover e foco: texto em `sun-text`; foco com contorno visível.
+- O link deve continuar reconhecível sem cor, por isso o sublinhado é obrigatório.
+
+## 4. Marca: a planta na junta
+
+Três elementos: linha horizontal (concreto), traço de pincel que nasce dela, ponto laranja.
+
+Entregar três variações que difiram na estrutura, não em detalhe:
+
+1. **Broto:** traço único e curvo, ponto na extremidade.
+2. **Mandacaru:** haste com um só braço, ponto atrás ou ao lado.
+3. **Curva:** o traço é uma curva de acumulação, e o ponto marca a observação.
+
+Requisitos:
+
+- SVG desenhado à mão no código, sem fonte embutida e sem filtro.
+- Versão completa e versão simplificada para 16 px.
+- Versão em uma cor.
+- Página de comparação com 16, 32, 64 e 256 px, em fundo claro e escuro, ao lado do nome.
+
+## 5. Caatingas e estações
+
+A paisagem do topo varia em duas dimensões:
+
+- **Tipo de caatinga** define a estrutura: silhuetas, densidade, chão.
+- **Estado fenológico** define a aparência: com folha, sem folha, em flor.
+
+O tipo muda devagar (por exemplo, um por mês ou por série de posts). O estado segue o calendário **daquele tipo**, porque o regime de chuva não é o mesmo em toda a Caatinga. Um calendário único para todos seria erro factual.
+
+Ponto de partida para os tipos: as oito ecorregiões de Velloso, Sampaio e Pareyn (2002): Complexo de Campo Maior, Complexo Ibiapaba-Araripe, Depressão Sertaneja Setentrional, Planalto da Borborema, Depressão Sertaneja Meridional, Dunas do São Francisco, Complexo da Chapada Diamantina e Raso da Catarina. **Conferir lista e grafia na fonte antes de publicar.**
+
+Começar com três tipos bem contrastantes. Expandir só depois que o sistema estiver estável.
+
+Estrutura de dados sugerida (adaptar à stack):
+
+```json
+{
+  "id": "depressao-sertaneja-setentrional",
+  "name": "Depressão Sertaneja Setentrional",
+  "ground": "stony",
+  "density": 0.4,
+  "species": [
+    {
+      "scientific_name": "Cereus jamacaru",
+      "common_name": "mandacaru",
+      "silhouette": "columnar-cactus",
+      "source": null
+    }
+  ],
+  "phenology": [
+    { "months": [], "state": "leafless", "label": "", "source": null }
+  ],
+  "verified": false
+}
+```
+
+Regra: espécies, meses e rótulos **não podem ser inventados**. Entrada sem `source` fica com `verified: false` e não aparece em produção. O autor preenche e valida.
+
+Rótulo curto junto à ilustração, com tipo e estação. Exemplo de tom: "folha caída", "primeira chuva".
+
+## 6. Posts que envelhecem
+
+O concreto da abertura muda conforme o tempo desde a última revisão do post:
+
+| Idade | Aparência |
+|---|---|
+| Até 6 meses | Limpo |
+| 6 a 24 meses | Manchas leves |
+| Mais de 24 meses | Musgo nas juntas |
+
+- Usar `updated` e, na falta dele, `date`.
+- Campo opcional `evergreen: true` desliga o envelhecimento.
+- A data continua escrita: a textura complementa a informação, não a substitui.
+- Resultado estável: a semente deriva do slug.
+
+Os limites são ponto de partida e devem ficar em configuração.
+
+## 7. Gráficos em R
+
+`theme_dmoura()` para ggplot2, mais escalas e exportação.
+
+- Fundo `paper`, texto `ink`, tipografia do site com fallback se a fonte não estiver instalada.
+- Grade mínima, eixos com unidade, sem moldura.
+- `scale_colour_dmoura_highlight()`: um grupo em `sun`, os demais em cinza ou `ink`.
+- Escala categórica separada, verificada para daltonismo. Não derivar da paleta de ilustração.
+- Escala sequencial para variável contínua.
+- `save_dmoura()`: SVG e PNG, nas larguras da coluna e de página inteira.
+- Script de exemplo com `set.seed()`: dispersão, linhas, intervalos de confiança e facetas.
+
+## 8. Página de artigo
+
+- Uma coluna de 60 a 70 caracteres por linha.
+- Notas na margem em tela larga; ao fim da seção em tela estreita.
+- Um bloco de concreto na abertura e nenhum outro competindo com o texto.
+- Figuras podem ultrapassar a coluna; texto não.
+- Cobrir: subtítulos, código, fórmulas em LaTeX, tabelas, citações, figuras com legenda, referências e posts relacionados.
+
+## 9. Correções na home atual
+
+1. **Luz do dia:** as barras partem de um centro comum que não está marcado, e cada par parece um traço único. Abrir um vão no centro.
+2. **Rarefação:** explicar as curvas laranja e verde e resolver o contraste sobre o concreto (seção 2).
+3. **Plantas e concreto:** as plantas devem nascer das juntas ou dos furos, não apenas pousar no bloco.
+
+## 10. Requisitos gerais
+
+- Texto alternativo com o achado do gráfico, não com a descrição do desenho.
+- Respeitar `prefers-reduced-motion`. Nenhuma animação contínua.
+- O conteúdo funciona sem JavaScript.
+- Não adicionar dependência sem justificar.
+- Não acrescentar texturas além de concreto e pincel.
+
+## 11. Ordem de trabalho
+
+| Etapa | Entrega | Pronto quando |
+|---|---|---|
+| 1 | Tokens e links (seções 2 e 3) | Contrastes calculados nos dois modos; nenhum hex solto nos componentes |
+| 2 | Marca (4) | Três variações na página de comparação; **parar para o autor escolher** |
+| 3 | Página de artigo (8) | Post de teste com todos os elementos, em 375 e 1280 px |
+| 4 | Tema de gráficos (7) | Script de exemplo roda do zero |
+| 5 | Correções da home (9) | Capturas antes e depois |
+| 6 | Posts que envelhecem (6) | As três idades visíveis em posts de teste |
+| 7 | Caatingas e estações (5) | Sistema pronto; dados não verificados fora de produção |
+
+Uma etapa por vez, cada uma em seu branch.
+
+## 12. Git
+
+- Nunca versionar `.claude/`: manter no `.gitignore`.
+- Commits e push com o usuário Git do autor. Sem autoria, coautoria ou assinatura do Claude.
+- Push só quando o autor pedir.

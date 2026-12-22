@@ -1,0 +1,68 @@
+# Blog de www.dmoura.tech/blog
+#   prévia:  quarto preview blog
+#   capas:   Rscript _R/covers.R   (rodar dentro de blog/, ao criar ou mudar um post)
+project:
+  type: website
+  output-dir: _site
+  execute-dir: project
+  render:
+    - index.qmd
+    - "posts/**/*.qmd"
+  resources:
+    - "posts/**/plate.png"
+    - "posts/**/card.png"
+    - assets/*.js
+    - assets/photo.jpg
+    - assets/fonts/*.woff2
+
+lang: en
+
+website:
+  title: "Daniel Moura"
+  site-url: https://www.dmoura.tech/blog
+  description: "Working notes on statistics, biology and the environment."
+  favicon: assets/favicon.svg
+  open-graph: true
+  twitter-card: true
+  search: false
+  navbar:
+    title: false
+    collapse: false
+    left:
+      - text: Daniel Moura
+        href: https://www.dmoura.tech/
+      - text: Blog
+        href: index.qmd
+      - text: Publications
+        href: https://www.dmoura.tech/#/publications
+  page-footer:
+    left: |
+      ::: {.author}
+      [![](/assets/photo.jpg){alt="Daniel Moura"}]{.portrait}
+
+      [**Daniel Moura** Biologist and PhD candidate in Applied Statistics. I work on statistical modeling and bioinformatics for health and the environment.]{}
+      :::
+    right:
+      - text: Email
+        href: mailto:dmouraslv@gmail.com
+      - text: GitHub
+        href: https://github.com/dmourasi
+      - text: ORCID
+        href: https://orcid.org/0000-0002-5800-8190
+      - text: RSS
+        href: https://www.dmoura.tech/blog/index.xml
+
+format:
+  html:
+    theme:
+      light: [default, styles/light.scss, styles/base.scss]
+      dark: [default, styles/dark.scss, styles/base.scss]
+    css: assets/fonts.css
+    html-math-method: mathml
+    highlight-style: a11y
+    code-copy: true
+    code-overflow: scroll
+    fig-responsive: true
+
+execute:
+  freeze: auto

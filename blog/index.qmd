@@ -1,0 +1,20 @@
+---
+pagetitle: "Blog | Daniel Moura"
+description: "Working notes on statistics, biology and the environment."
+image: posts/daylight-recife-sapporo/card.png
+page-layout: custom
+home: true
+body-classes: home
+template-partials:
+  - _templates/title-block.html
+listing:
+  id: posts
+  contents: posts
+  template: _templates/posts.ejs.md
+  sort: "date desc"
+  fields: [title, description, date, reading-time, image, image-alt, hero]
+  feed: true
+---
+
+::: {#posts}
+:::

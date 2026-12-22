@@ -1,0 +1,17 @@
+{
+  "hash": "7e6da7072df1f29d98ec5b3d766c3996",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Counting species when the samples are not the same size\"\ndescription: \"A larger sample finds more species. Rarefaction asks how many you would have found with equal effort.\"\ndate: 2026-12-07\nplate: plate.png\nimage-alt: \"Fifty rarefaction curves rising and flattening, with a vertical line at the smallest sample size.\"\n---\n\n::: {.sample-note}\nSample post, written to test the design of the blog.\n:::\n\n\n\nThe `BCI` data in the vegan package count the trees in 50 one-hectare plots on Barro Colorado Island, Panama. The smallest plot has 340 trees and the largest has 601, so their raw species counts are not directly comparable.\n\n\n::: {.cell}\n\n```{.r .cell-code}\nrarefy(BCI, sample = min(rowSums(BCI)))\n```\n:::\n\n\nRarefaction gives the number of species expected in a random draw of 340 trees from each plot. Observed richness runs from 77 to 109 species. At equal effort, it runs from 61 to 99.\n\nThe price is that every plot is judged at the size of the poorest sample. If one plot is much smaller than the rest, consider whether it should set the limit for all of them.\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

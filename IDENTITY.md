@@ -189,6 +189,15 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 
 Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vêm das análises, por `blog/_R/covers.R`. O post escolhe a ilustração com `art` (`daylight`, `branches` ou `curves`) e explica as cores com `art-note`; sem `art`, a home usa a prancha do post.
 
+### Home em tinta (em teste desde 22/12/2026)
+
+- **Abertura:** uma serra em pincel seco, com sol em aguada, névoa, mandacaru e um vaqueiro pequeno. O contorno é a duração do dia em Sapporo, do equinócio de março ao de setembro. É a mesma cena para qualquer post; o título muda, o desenho não. Substitui os 52 traços de luz do dia, que ficam para quando esse post descer para a lista.
+- **Texto e serra:** em tela larga o desenho ocupa toda a largura e fica vazio do lado do texto. A regra 4 continua valendo: nenhum traço passa atrás de letra.
+- **Fim da página:** a mesma jurema-preta (*Mimosa tenuiflora*) seca, em flor, na primeira chuva e com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB): são quatro coletas em um lugar, por isso a legenda traz o estado e não o mês. A flor vem na seca.
+- **Chão:** pincelada fina que seca nas pontas; ondula, menos onde a linha é o zero do gráfico.
+
+Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/assets/home-art.js`. As cores vêm dos tokens do CSS.
+
 ## 10. Requisitos gerais
 
 - Texto alternativo com o achado do gráfico, não com a descrição do desenho.

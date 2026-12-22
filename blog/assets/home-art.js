@@ -47,10 +47,14 @@
       g.stroke();
     }
   }
-  // chão: um traço de pincel fino, aberto onde nasce uma planta, como na marca
-  function ground(g, x0, x1, y, gaps, color, r) {
+  // chão: pinceladas finas que nascem no meio e secam nas pontas, abertas onde nasce uma planta.
+  // wave: altura da ondulação; é zero quando a linha é o zero do gráfico
+  function ground(g, x0, x1, y, gaps, color, r, wave = 0) {
+    const Y = (x) => y + (noise(x / 170 + 3, 15) - 0.5) * 2 * wave + (noise(x / 17, 18) - 0.5) * 1.6;
+    const stroke = (a, b, w, dy, alpha) => { const m = a + (b - a) * (0.3 + 0.4 * r()); for (const e of [a, b]) brush(g, Array.from({ length: 60 }, (_, i) => { const x = m + ((e - m) * i) / 59; return [x, Y(x) + dy]; }), w, color, r, { dry: 0.55, taper: 0.95, alpha }); };
     let x = x0;
-    for (const [a, b] of [...gaps.map(([at, half]) => [at - half, at + half]), [x1, x1]]) { brush(g, line([x, y], [a, y], 90), 5, color, r, { dry: 0.3 }); x = b; }
+    for (const [a, b] of [...gaps.map(([at, half]) => [at - half, at + half]), [x1, x1]]) { stroke(x, a, 4.2, 0, 0.95); x = b; }
+    if (wave) { const w = x1 - x0; stroke(x0 + w * 0.12, x0 + w * 0.52, 2, 15, 0.55); stroke(x0 + w * 0.6, x0 + w * 0.97, 2, 13, 0.55); }
   }
   const text = (g, s, x, y, color, align = "left", size = 15) => { g.font = `400 ${size}px ${FONT}`; g.textAlign = align; g.fillStyle = css(color); g.fillText(s, x, y); };
 
@@ -125,7 +129,7 @@
     branches(g, W, H, pal) {
       const { raw, std, top } = window.homeData.pca, r = rng(14), base = H - 58, R = Math.min(W * 0.225, H * 0.35), cy = H * 0.4, trunk = Math.max(5, W * 0.011);
       const trees = [[raw, W * 0.27, "Raw units"], [std, W * 0.755, "Same scale"]];
-      ground(g, 0, W, base, trees.map(([, cx]) => [cx + 4, trunk / 2 + 8]), pal.ink, r);
+      ground(g, 0, W, base, trees.map(([, cx]) => [cx + 4, trunk / 2 + 1]), pal.ink, r, 6);
       for (const [tree, cx, label] of trees) {
         brush(g, bezier([cx + 4, base + 4], [cx - 9, base - (base - cy) * 0.4], [cx + 8, cy + 60], [cx, cy], 40), trunk, pal.ink, r, { dry: 0.2, taper: 0.35 });
         for (const [x, y] of tree.sites) { g.fillStyle = css(pal.ink, 0.34); g.beginPath(); g.ellipse(cx + x * R, cy - y * R, 3.4 + r() * 1.6, 3 + r() * 1.4, r() * 3, 0, 7); g.fill(); }
@@ -141,7 +145,7 @@
         });
         const [x, y] = tree.vars[top], ball = Math.max(6, W * 0.0115);
         g.fillStyle = css(pal.sun); g.beginPath(); g.arc(cx + x * R, cy - y * R, ball, 0, 7); g.fill();
-        text(g, label, cx + 4, base + 32, pal.ink, "center", W < 500 ? 14 : 16);
+        text(g, label, cx + 4, base + 42, pal.ink, "center", W < 500 ? 14 : 16);
       }
     },
 
@@ -161,19 +165,67 @@
     },
   };
 
+  // Cenas em tinta, com os pincéis de ink.js. Cada uma devolve a escala, o tamanho em unidades de cena e o desenho
+  const SCENES = {
+    // Abertura. O contorno da serra é a duração do dia em Sapporo, do equinócio de março ao de setembro
+    mountain(W, H) {
+      const wide = W >= 992, k = wide ? H / 720 : W / 640, w = W / k, h = H / k;
+      const cx = wide ? w * 0.735 : w * 0.54, base = wide ? 548 : h - 128, tall = wide ? 357 : 300, half = wide ? 225 : 190, R = wide ? 88 : 74, x0 = wide ? cx - 423 : 16, x1 = wide ? Math.min(w - 20, cx + 360) : w - 16, s = wide ? 1 : 0.85;
+      const light = (u) => Math.max(0, (hours(SAPPORO, 172 + u * 93) - 12) / (hours(SAPPORO, 172) - 12));
+      return { k, size: [w, h], draw(T) {
+        T.sol(cx + R * 1.42, base - tall + R * 0.28, R);
+        T.nevoa({ base, altura: tall, x0: cx - half * 1.45, x1: w + 10, some: [0.38, 0] });
+        T.serra({ cx, base, largura: half * 2, altura: tall, perfil: light });
+        T.chao({ x0, x1, y: base, escala: s, entre(n, Y) {
+          if (n === 1) T.figura(cx + 78 * s, Y(cx + 78 * s) + 1, 42 * s, Tinta.FIGURAS.vaqueiro, { espelha: true });
+          if (n === 2) { const x = wide ? cx - 300 : 118; T.mandacaru(x, Y(x) + 2, 86 * s); T.capim(x + 17, Y, { escala: 0.8 }); }
+          if (n === 3) T.capim(x0 + (x1 - x0) * 0.8, Y, { escala: 1.05, n: 9 });
+        } });
+      } };
+    },
+    "jurema-dry": (W, H) => jurema(W, H, 0, 911),
+    "jurema-wet": (W, H) => jurema(W, H, 911, 889),
+  };
+  // A mesma jurema-preta em quatro estados: seca, em flor, primeira chuva e folha cheia. Uma cena só, cortada em duas metades que no telefone se empilham.
+  // Folhas e flores: Azevêdo et al. (2014), Rev. Bras. Ciênc. Agrár. 9(1), tabela 1. A flor vem na seca
+  function jurema(W, H, from, width) {
+    const k = W / width, h = H / k;
+    return { k, size: [width, h], draw(T) {
+      const base = h - 78, dry = !from;
+      if (!dry) T.nevoa({ base: base + 8, altura: 170, x0: -11, x1: 879, some: [0.4, 0.2], forca: 0.17 });
+      T.g.translate(-from, 0);
+      const Y = (x) => base + 9 * Math.sin(x / 210) + 5 * Math.sin(x / 83 + 1), r = T.rng(4);
+      const band = (a, b, d, w, o) => T.pincel(Array.from({ length: 12 }, (_, i) => { const x = a + ((b - a) * i) / 11; return [x, Y(x) + d]; }), w, { duplo: true, seco: 0.8, ...o });
+      if (dry) T.sol(372, base - 218, 58);
+      if (!dry) for (let i = 0; i < 26; i++) { const x = 990 + r() * 330, y = base - 425 + r() * 130, l = 30 + r() * 50; T.pincel([[x, y], [x - l * 0.22, y + l]], 0.9, { opaco: 0.4, seco: 0, duplo: true, semente: i }); }
+      (dry ? [[285, "seca"], [710, "flor"]] : [[1135, "primeira-chuva"], [1560, "chuva"]]).forEach(([x, estacao]) => T.jurema(x, Y(x) + 2, 262, { estacao }));
+      band(50, 1120, 4, 5); band(820, 1760, 5, 6, { semente: 3 }); band(150, 620, 24, 2.5, { opaco: 0.5 }); band(1180, 1700, 26, 3, { opaco: 0.6, semente: 7 });
+      if (dry) for (let i = 0; i < 16; i++) { const x = 160 + r() * 260, y = Y(x) + 9 + r() * 16; T.pincel([[x, y], [x + 5 + 5 * r(), y - 1.5 + 3 * r()]], 1.8, { opaco: 0.7, duplo: true, semente: i }); }
+      else { T.capim(1060, Y, { n: 5, escala: 0.7 }); for (const x of [1430, 1640, 1690]) T.capim(x, Y, { n: 9, semente: x }); }
+    } };
+  }
+
   const paint = (el, force) => {
     const W = el.clientWidth, H = el.clientHeight, key = `${W}x${H}`;
     if (!W || !H || (!force && el.dataset.size === key)) return;
     el.dataset.size = key;
-    const c = Object.assign(document.createElement("canvas"), { width: Math.ceil(W * DPR), height: Math.ceil(H * DPR) }), g = c.getContext("2d");
-    g.scale(DPR, DPR);
-    ART[el.dataset.art](g, W, H, palette());
+    const c = document.createElement("canvas"), pal = palette(), scene = SCENES[el.dataset.art];
+    if (scene) {
+      const { k, size, draw } = scene(W, H);
+      Object.assign(Tinta.CORES[pal.night ? "noite" : "dia"], { papel: pal.paper, tinta: pal.ink, sol: pal.sun });
+      Tinta.desenhar(c, { desenhar: draw }, { noite: pal.night, escala: k * DPR, tamanho: size });
+    } else {
+      Object.assign(c, { width: Math.ceil(W * DPR), height: Math.ceil(H * DPR) });
+      const g = c.getContext("2d");
+      g.scale(DPR, DPR);
+      ART[el.dataset.art](g, W, H, pal);
+    }
     el.replaceChildren(c);
   };
-  const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art]);
+  const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
   const note = document.querySelector(".art-now");
-  if (note && document.querySelector('.home-lead [data-art="daylight"]'))
-    note.innerHTML = `Each stroke is one week, from January down to December, and its length is the daylight in each city. <b>This week</b>, <span>${hm(hours(RECIFE, today))}</span> in Recife and <span>${hm(hours(SAPPORO, today))}</span> in Sapporo.`;
+  if (note)
+    note.innerHTML = `The outline of the mountain is the length of the day in Sapporo, from the March equinox to the September one. <b>Today</b>, <span>${hm(hours(RECIFE, today))}</span> in Recife and <span>${hm(hours(SAPPORO, today))}</span> in Sapporo.`;
   document.fonts.load(`15px ${FONT}`).finally(() => {
     const ro = new ResizeObserver((entries) => entries.forEach((e) => paint(e.target)));
     all.forEach((el) => ro.observe(el));

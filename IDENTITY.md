@@ -164,7 +164,8 @@ Os limites são ponto de partida e devem ficar em configuração.
 
 - Uma coluna de 60 a 70 caracteres por linha.
 - Notas na margem em tela larga; ao fim da seção em tela estreita.
-- Um bloco de concreto na abertura e nenhum outro competindo com o texto.
+- Um bloco de concreto na abertura e nenhum outro competindo com o texto. Ele é o chão: vai de ponta a ponta, a figura se apoia nele, a data fica gravada nele e uma planta (`leaf`) nasce da junta.
+- Posts relacionados saem como ramos de um mesmo caule, em `leaf`.
 - Figuras podem ultrapassar a coluna; texto não.
 - Cobrir: subtítulos, código, fórmulas em LaTeX, tabelas, citações, figuras com legenda, referências e posts relacionados.
 

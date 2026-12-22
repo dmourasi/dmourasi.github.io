@@ -15,6 +15,8 @@ project:
     - assets/photo.jpg
     - assets/mark*.svg
     - assets/concrete*.webp
+    - assets/plant.svg
+    - assets/leaf.svg
     - assets/fonts/*.woff2
 
 lang: en

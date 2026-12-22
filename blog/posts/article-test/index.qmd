@@ -120,15 +120,11 @@ fig_dmoura(p2, "Residuals scatter around zero, within about 0.2 on the log scale
 Residuals of the model against the fitted volume, the diameter and the height.
 :::
 
-::: {.essential}
 The model describes these 31 trees. It says nothing about another species, or about trunks thinner than 21 cm or thicker than 52 cm.
-:::
 
 ## Where to go next
 
-::: {.practice}
 To repeat this with your own trees, measure every trunk at the same height above the ground and keep one unit per column.
-:::
 
 - The same data appear in many textbooks, so your numbers are easy to check.
 - Try the model without the logarithm and look at the residuals again.

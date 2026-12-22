@@ -8,14 +8,14 @@ Especificação para evoluir o site existente. Não é um redesign: a home atual
 
 | Referência | Papel | Como aparece | Evitar |
 |---|---|---|---|
-| Ecobrutalismo | Dominante | Estrutura à mostra: vigas grossas de `ink`, massa e sustentação | Textura de concreto; planta como enfeite |
+| Ecobrutalismo | Dominante | Estrutura à mostra: chão, vão e massa de traços, com o dado sustentando o desenho | Textura de concreto; vigas pretas; planta como enfeite |
 | Influência japonesa | Estrutural | Intervalo (*ma*), assimetria, estação, desgaste | Kanji decorativo, carimbo, enso, torii, bambu |
 | Calm / poetic computing | Acento | Informação periférica e lenta | Animação que disputa atenção, estética de terminal |
 | Solarpunk | Ética | Site leve, durável, aberto | Cidade verde futurista |
 
 Sapporo pode ser assunto de post, mas não é eixo da marca.
 
-Em conflito, vence a redução. A textura de concreto foi testada na abertura dos posts e descartada pelo autor em 22/12/2026: o brutalismo está na forma, não no material.
+Em conflito, vence a redução. A textura de concreto foi testada na abertura dos posts e descartada pelo autor em 22/12/2026: o brutalismo está na forma, não no material. As vigas grossas de `ink` que vieram depois também foram descartadas por ele no mesmo dia.
 
 ## 2. Cor
 
@@ -56,7 +56,7 @@ Os dois modos seguem os mesmos limites: 4.5:1 para texto normal e 3:1 para forma
 - **Preto** = dado.
 - **Laranja** = "vá por aqui": leva para fora da página (fontes, outros posts) ou marca o destaque do gráfico.
 - **Verde** = "está aqui": o que fica na página (figuras, equações, notas, seção atual) e o segundo destaque do gráfico.
-- **Viga** = estrutura: abre o post, cada seção, as tabelas e o rodapé.
+- **Chão** = estrutura: um traço de pincel fino, aberto onde nasce uma planta. Está nas ilustrações da home e no rodapé. Seções e tabelas usam um fio de 2 px.
 
 ## 3. Laranja em links e referências
 
@@ -68,8 +68,8 @@ Se todo link for laranja, nenhum é destaque. Os níveis:
 | Outro post do blog | Texto `ink`, sublinhado `sun` de 2 px |
 | Figura, tabela ou equação da página | Texto `ink`, sublinhado `leaf` de 2 px |
 | Nota | Número em `leaf` |
-| Passagem essencial (`.essential`) | Barra vertical `sun` na margem; no máximo uma por post |
-| Passagem prática (`.practice`) | Barra vertical `leaf` na margem; no máximo uma por post |
+
+Nenhuma passagem de texto leva barra colorida ao lado (testado e descartado pelo autor em 22/12/2026).
 
 - Referência bibliográfica: número em `sun-text`, com a nota na margem (ou ao fim, em tela estreita).
 - Hover e foco: texto em `sun-text`; foco com contorno visível.
@@ -136,7 +136,7 @@ Rótulo curto junto à ilustração, com tipo e estação. Exemplo de tom: "folh
 
 ## 6. Posts que envelhecem
 
-**A rever na etapa 6:** a proposta abaixo dependia do concreto, que saiu. Uma opção é o desgaste da viga de abertura.
+**A rever na etapa 6:** a proposta abaixo dependia do concreto, que saiu. O desgaste da viga de abertura também não serve mais, porque a viga saiu.
 
 O concreto da abertura muda conforme o tempo desde a última revisão do post:
 
@@ -175,7 +175,8 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 
 - Uma coluna de 60 a 70 caracteres por linha.
 - Notas na margem em tela larga; ao fim da seção em tela estreita.
-- Uma viga de `ink` fecha a abertura; vigas finas abrem cada seção.
+- A abertura termina em espaço vazio, sem linha; um fio de 2 px abre cada seção.
+- O rodapé é o chão da marca: um traço de pincel com o mandacaru no vão.
 - Figuras podem ultrapassar a coluna; texto não.
 - Cobrir: subtítulos, código, fórmulas em LaTeX, tabelas, citações, figuras com legenda, referências e posts relacionados.
 
@@ -183,7 +184,8 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 
 1. **Luz do dia:** as barras partem de um centro comum que não está marcado, e cada par parece um traço único. Abrir um vão no centro.
 2. **Rarefação:** explicar as curvas laranja e verde e tirá-las do concreto.
-3. **Plantas e viga:** as plantas nascem do vão da viga, como na marca, e não pousam sobre ela.
+3. **Plantas e chão:** as plantas nascem do vão no chão, como na marca, e não pousam sobre ele. Na luz do dia, a primeira semana é o próprio horizonte, e o mandacaru nasce do vão entre as duas cidades.
+4. **Texto e desenho:** cada um tem a sua coluna; um nunca passa por cima do outro, em nenhuma largura.
 
 Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vêm das análises, por `blog/_R/covers.R`. O post escolhe a ilustração com `art` (`daylight`, `branches` ou `curves`) e explica as cores com `art-note`; sem `art`, a home usa a prancha do post.
 

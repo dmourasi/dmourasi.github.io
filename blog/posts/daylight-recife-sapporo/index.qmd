@@ -128,6 +128,4 @@ Day length by date and latitude. Thick lines are two hours apart, thin lines hal
 
 If a study compares people in the two cities in March, daylight is nearly the same for both. In June or December, any difference between the groups is mixed with several hours of light. Recording the date and the place of each measurement costs nothing, and it lets you put day length in the model as a covariate later.
 
-::: {.essential}
 Day length is not light exposure, though. Clouds, windows, work hours and habits decide how much of that light reaches a person. The calculation gives the ceiling, not the dose.
-:::

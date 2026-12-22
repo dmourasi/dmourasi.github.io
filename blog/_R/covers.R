@@ -33,6 +33,7 @@ data(varechem)
 biplot_data <- function(scaled, how) {
   m <- prcomp(varechem, scale. = scaled)
   s <- m$x[, 1:2]; r <- m$rotation[, 1:2]
+  if (sum(r[, 2]) < 0) { s[, 2] <- -s[, 2]; r[, 2] <- -r[, 2] }   # o sinal de um componente é arbitrário: a maioria das variáveis fica para cima
   s <- s / max(abs(s)); r <- r / max(sqrt(rowSums(r^2)))
   share <- round(100 * m$sdev[1]^2 / sum(m$sdev^2))
   how <- sprintf("%s: %d%% on the first axis", how, share)

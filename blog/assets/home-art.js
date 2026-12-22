@@ -3,7 +3,7 @@
 // Desenha uma vez, sem animação. Sem JavaScript, a página mostra as pranchas prontas.
 (() => {
   const DPR = Math.min(2, window.devicePixelRatio || 1);
-  const BEAM = 20, FONT = '"STIX Two Text", "Times New Roman", serif';
+  const FONT = '"STIX Two Text", "Times New Roman", serif';
 
   // --- cores ---
   const hex = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -47,12 +47,10 @@
       g.stroke();
     }
   }
-  // viga: massa lisa, partida onde nasce uma planta, como na marca
-  function beam(g, x0, x1, y, gaps, color) {
-    g.fillStyle = css(color);
+  // chão: um traço de pincel fino, aberto onde nasce uma planta, como na marca
+  function ground(g, x0, x1, y, gaps, color, r) {
     let x = x0;
-    for (const [at, half] of gaps) { g.fillRect(x, y, at - half - x, BEAM); x = at + half; }
-    g.fillRect(x, y, x1 - x, BEAM);
+    for (const [a, b] of [...gaps.map(([at, half]) => [at - half, at + half]), [x1, x1]]) { brush(g, line([x, y], [a, y], 90), 5, color, r, { dry: 0.3 }); x = b; }
   }
   const text = (g, s, x, y, color, align = "left", size = 15) => { g.font = `400 ${size}px ${FONT}`; g.textAlign = align; g.fillStyle = css(color); g.fillText(s, x, y); };
 
@@ -99,41 +97,37 @@
     const [h, m] = new Intl.DateTimeFormat("en-GB", { timeZone: "America/Recife", hour: "2-digit", minute: "2-digit" }).format(now).split(":").map(Number);
     const noon = 11.33, half = hours(RECIFE, today) / 2, t = (h % 24) + m / 60;
     const k = night ? (((t - noon + 24) % 24) - 12) / (12 - half) : (t - noon) / half;
-    return Math.max(-0.8, Math.min(0.8, k));                       // nunca some por completo atrás da viga
+    return Math.max(-0.8, Math.min(0.8, k));                       // nunca some por completo
   };
 
   const ART = {
-    // Sol e mandacaru sobre a viga; embaixo, um traço por semana, com o comprimento da luz do dia
-    daylight(g, W, H, pal, el) {
-      // no celular a viga fica abaixo do texto, que varia de altura com o título
-      const small = W < 768, edge = Math.max(24, (W - 1240) / 2), top = small ? el.parentElement.querySelector(".lead-text").offsetHeight + 180 : Math.round(H * 0.44), gap = small ? 44 : 60;
-      const perHour = small ? (W - 48 - gap) / 28.2 : Math.min(20, W / 72), axis = small ? 24 + 12.65 * perHour + gap / 2 : Math.min(W - edge - 15.5 * perHour - gap / 2, W * 0.72);
-      const y0 = top + BEAM + (small ? 56 : 62), y1 = H - (small ? el.parentElement.querySelector(".art-now").offsetHeight + 62 : 40), step = (y1 - y0) / 51, cx = W * (small ? 0.62 : 0.74), R = small ? 58 : Math.min(112, W * 0.085);
-      const k = sunPath(pal.night), high = small ? top - R - 40 : Math.max(R + 14, top - R * 1.7), low = top + R;
-      g.save(); g.beginPath(); g.rect(0, 0, W, top); g.clip();
-      disc(g, cx + W * (small ? 0.2 : 0.13) * k, low - Math.cos((k * Math.PI) / 2) * (low - high), pal.night ? R * 0.8 : R, pal.night ? pal.moon : pal.sun);
+    // Um traço por semana, com o comprimento da luz do dia. A primeira semana é o horizonte: o sol se põe nela e o mandacaru nasce do vão entre as cidades
+    daylight(g, W, H, pal) {
+      const phone = W < 500, gap = phone ? 44 : 64, perHour = (W - gap - 6) / 28.2, axis = 12.7 * perHour + gap / 2, size = phone ? 14 : 15;
+      const tall = Math.min(H * 0.42, W * 0.42, 290), y0 = tall + 14, y1 = H - 32, step = (y1 - y0) / 51, R = phone ? 44 : Math.min(104, W * 0.145);
+      const k = sunPath(pal.night), high = Math.max(R + 4, y0 - tall * 0.8), low = y0 + R * 0.35;
+      g.save(); g.beginPath(); g.rect(0, 0, W, y0); g.clip();
+      disc(g, axis - gap / 2 - perHour * (6.6 - 2 * k), low - Math.cos((k * Math.PI) / 2) * (low - high), pal.night ? R * 0.8 : R, pal.night ? pal.moon : pal.sun);
       g.restore();
-      const tall = small ? 150 : Math.min(270, H * 0.32), trunk = (tall * 9.5) / 200;
-      beam(g, small ? W * 0.16 : W * 0.535, W, top, [[cx, trunk + 9]], pal.ink);
-      g.save(); g.beginPath(); g.rect(0, 0, W, top + BEAM); g.clip(); mandacaru(g, cx, top + BEAM + 2, tall, pal); g.restore();
+      g.save(); g.beginPath(); g.rect(0, 0, W, y0 + 3); g.clip(); mandacaru(g, axis, y0 + 5, tall, pal); g.restore();
 
-      const r = rng(21), size = small ? 14 : 15;
-      text(g, "Recife", axis - gap / 2, y0 - 16, pal.ink, "right", size); text(g, "Sapporo", axis + gap / 2, y0 - 16, pal.ink, "left", size);
+      const r = rng(21);
       for (let i = 0; i < 52; i++) {
-        const y = y0 + i * step, day = 4 + i * 7, on = i === week, load = noise(i * 0.37 + 4, 12) * 0.6 + noise(i * 1.7, 50) * 0.4;
+        const y = y0 + i * step, day = 4 + i * 7, on = i === week, load = i ? noise(i * 0.37 + 4, 12) * 0.6 + noise(i * 1.7, 50) * 0.4 : 1;
         const w = on ? Math.max(4, step * 0.95) : Math.max(1.3, step * (0.2 + 0.7 * load)), o = { dry: on ? 0.1 : 0.7 - 0.4 * load, alpha: on ? 1 : 0.5 + 0.5 * load };
         for (const [side, lat] of [[-1, RECIFE], [1, SAPPORO]]) { const x = axis + (side * gap) / 2; brush(g, line([x, y], [x + side * hours(lat, day) * perHour, y], 70), w, on ? pal.sun : pal.ink, r, o); }
       }
-      for (const [m, d] of [["Jan", 1], ["Apr", 91], ["Jul", 182], ["Oct", 274]]) text(g, m, axis, y0 + ((d - 4) / 7) * step + 5, pal.muted, "center", 13);
+      for (const [m, d] of [["Jan", 16], ["Apr", 105], ["Jul", 197], ["Oct", 289]]) text(g, m, axis, Math.max(y0 + 20, y0 + ((d - 4) / 7) * step + 5), pal.muted, "center", 13);
+      text(g, "Recife", axis - gap / 2, H - 6, pal.ink, "right", size); text(g, "Sapporo", axis + gap / 2, H - 6, pal.ink, "left", size);
     },
 
     // Duas árvores: cada ramo é uma variável do solo, no lugar que ela ocupa na PCA
     branches(g, W, H, pal) {
       const { raw, std, top } = window.homeData.pca, r = rng(14), base = H - 58, R = Math.min(W * 0.225, H * 0.35), cy = H * 0.4, trunk = Math.max(5, W * 0.011);
       const trees = [[raw, W * 0.27, "Raw units"], [std, W * 0.755, "Same scale"]];
-      beam(g, 0, W, base, trees.map(([, cx]) => [cx + 4, trunk / 2 + 8]), pal.ink);
+      ground(g, 0, W, base, trees.map(([, cx]) => [cx + 4, trunk / 2 + 8]), pal.ink, r);
       for (const [tree, cx, label] of trees) {
-        brush(g, bezier([cx + 4, base + BEAM], [cx - 9, base - (base - cy) * 0.4], [cx + 8, cy + 60], [cx, cy], 40), trunk, pal.ink, r, { dry: 0.2, taper: 0.35 });
+        brush(g, bezier([cx + 4, base + 4], [cx - 9, base - (base - cy) * 0.4], [cx + 8, cy + 60], [cx, cy], 40), trunk, pal.ink, r, { dry: 0.2, taper: 0.35 });
         for (const [x, y] of tree.sites) { g.fillStyle = css(pal.ink, 0.34); g.beginPath(); g.ellipse(cx + x * R, cy - y * R, 3.4 + r() * 1.6, 3 + r() * 1.4, r() * 3, 0, 7); g.fill(); }
         tree.vars.forEach(([x, y], i) => {
           const L = Math.hypot(x, y);
@@ -147,15 +141,15 @@
         });
         const [x, y] = tree.vars[top], ball = Math.max(6, W * 0.0115);
         g.fillStyle = css(pal.sun); g.beginPath(); g.arc(cx + x * R, cy - y * R, ball, 0, 7); g.fill();
-        text(g, label, cx + 4, base + BEAM + 24, pal.ink, "center", W < 500 ? 14 : 16);
+        text(g, label, cx + 4, base + 32, pal.ink, "center", W < 500 ? 14 : 16);
       }
     },
 
-    // Capim que nasce do vão da viga: cada folha é a curva de rarefação de uma parcela
+    // Capim que nasce do vão no chão: cada folha é a curva de rarefação de uma parcela
     curves(g, W, H, pal) {
       const { curves, n, small, large } = window.homeData.rare, r = rng(17), phone = W < 500, base = H - 58, x0 = W * (phone ? 0.1 : 0.12), size = phone ? 14 : 16;
-      const X = (t) => x0 + (t / 620) * (W * 0.96 - x0), Y = (s) => base + BEAM * 0.6 - (s / 112) * (base - 6), last = (i) => curves[i][curves[i].length - 1];
-      beam(g, 0, W, base, [[x0 + 2, phone ? 10 : 14]], pal.ink);
+      const X = (t) => x0 + (t / 620) * (W * 0.96 - x0), Y = (s) => base + 2 - (s / 112) * (base - 6), last = (i) => curves[i][curves[i].length - 1];
+      ground(g, 0, W, base, [[x0 + 2, phone ? 10 : 14]], pal.ink, r);
       g.strokeStyle = css(pal.muted); g.lineWidth = 1; g.beginPath(); g.moveTo(X(n), Y(last(small)[1]) + 6); g.lineTo(X(n), base); g.stroke();
       const draw = (i, w, color, o) => brush(g, curves[i].map(([t, s]) => [X(t), Y(s)]), w, color, r, o);
       curves.forEach((_, i) => { if (i !== small && i !== large) draw(i, phone ? 2.4 : 3.6, pal.ink, { taper: 0.75, dry: 0.2, alpha: 0.5 }); });
@@ -163,7 +157,7 @@
       const [ns, ss] = last(small), [nl, sl] = last(large), end = (i, dx, dy, align, color) => { const [t, s] = last(i); return (a, b) => { text(g, a, X(t) + dx, Y(s) + dy, color, align, size); text(g, b, X(t) + dx, Y(s) + dy + size * 1.25, color, align, size); }; };
       end(small, phone ? -10 : -14, -size * 1.5, "right", pal.sunText)(`${ns} trees,`, `${ss} species`);
       end(large, 0, size * (phone ? 2.8 : 3.2), "right", pal.leaf)(`${nl} trees,`, `${sl} species`);
-      for (const t of [200, 400, 600]) text(g, t === 600 ? "600 trees" : String(t), X(t), base + BEAM + 22, pal.muted, t === 600 && phone ? "right" : "center", 14);
+      for (const t of [200, 400, 600]) text(g, t === 600 ? "600 trees" : String(t), X(t), base + 28, pal.muted, t === 600 && phone ? "right" : "center", 14);
     },
   };
 
@@ -173,7 +167,7 @@
     el.dataset.size = key;
     const c = Object.assign(document.createElement("canvas"), { width: Math.ceil(W * DPR), height: Math.ceil(H * DPR) }), g = c.getContext("2d");
     g.scale(DPR, DPR);
-    ART[el.dataset.art](g, W, H, palette(), el);
+    ART[el.dataset.art](g, W, H, palette());
     el.replaceChildren(c);
   };
   const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art]);

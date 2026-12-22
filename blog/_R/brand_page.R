@@ -46,3 +46,14 @@ x <- readLines(sprintf("_brand/%s-16.svg", chosen), warn = FALSE)
 x <- gsub('fill="var\\(--([a-z]+)\\)"', 'class="\\1"', x)
 css <- function(mode) { k <- dmoura_cols(mode); sprintf(".ink{fill:%s}.sun{fill:%s}", k$ink, k$sun) }
 writeLines(append(x, sprintf("  <style>%s@media(prefers-color-scheme:dark){%s}</style>", css("light"), css("dark")), 1), "assets/favicon.svg")
+
+# rodapé (assets/mark.css): o chão em pincel seco e o mandacaru da marca, usados como máscara, sem cor própria
+set.seed(4)
+bristle <- function(y) {
+  x <- c(0, sort(runif(5, 0, 1600)), 1600); gap <- runif(6, 0, 34) * (abs(y - 4) > 1.2)
+  sprintf("M%.0f %.2fL%.0f %.2f", x[-7] + gap, y + runif(6, -0.25, 0.25), x[-1], y + runif(6, -0.25, 0.25))
+}
+writeLines(sprintf('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 8" preserveAspectRatio="none"><path d="%s" fill="none" stroke="black" stroke-width=".9"/></svg>', paste(unlist(lapply(seq(1.4, 6.6, by = 0.75), bristle)), collapse = "")), "assets/horizon.svg")
+stem <- regmatches(mark_svg <- paste(readLines("assets/mark.svg"), collapse = ""), regexpr('d="M30 57[^"]+"', mark_svg))
+stopifnot(length(stem) == 1)
+writeLines(sprintf('<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 6 24 51" preserveAspectRatio="none"><path fill-rule="evenodd" %s/></svg>', stem), "assets/mandacaru.svg")

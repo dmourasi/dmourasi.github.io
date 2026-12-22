@@ -12,7 +12,7 @@ listing:
   contents: posts
   template: _templates/posts.ejs.md
   sort: "date desc"
-  fields: [title, description, date, reading-time, image, image-alt, hero]
+  fields: [title, description, date, reading-time, image, image-alt, art, art-note]
   feed: true
 ---
 

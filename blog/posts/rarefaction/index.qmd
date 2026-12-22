@@ -4,6 +4,8 @@ description: "A larger sample finds more species. Rarefaction asks how many you 
 date: 2026-12-07
 plate: plate.png
 image-alt: "Fifty rarefaction curves rising and flattening, with a vertical line at the smallest sample size."
+art: curves
+art-note: "Each stroke is one forest plot in Panama. The smallest plot holds more species than the largest."
 related: [pca-units, daylight-recife-sapporo]
 ---
 

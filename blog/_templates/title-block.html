@@ -8,7 +8,7 @@ $else$
       $if(date)$<p class="when">$date$</p>$endif$
     </div>
     $if(hero)$<div class="field-read"></div>$endif$
-    $if(plate)$<img class="opening-plate only-light" src="$plate$" alt="$image-alt$"><img class="opening-plate only-dark" src="plate-dark.png" alt="$image-alt$">$endif$
+    $if(plate)$<picture class="only-light"><source media="(max-width: 767px)" srcset="plate-narrow.png"><img class="opening-plate" src="$plate$" alt="$image-alt$"></picture><picture class="only-dark"><source media="(max-width: 767px)" srcset="plate-narrow-dark.png"><img class="opening-plate" src="plate-dark.png" alt="$image-alt$"></picture>$endif$
   </div>
   $if(hero)$<div class="field-plot"><img src="card.png" alt="$image-alt$"></div>
   <script src="../../assets/$hero$.js" defer></script>$endif$

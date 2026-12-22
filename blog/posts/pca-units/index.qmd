@@ -4,6 +4,8 @@ description: "Run a principal component analysis on raw soil chemistry and the f
 date: 2026-12-14
 plate: plate.png
 image-alt: "Two biplots of the same soil samples. With raw units one arrow, calcium, dominates. Standardised, all variables spread in several directions."
+art: branches
+art-note: "Each leaf is a soil variable and each dot is a site. The orange ball is calcium."
 related: [rarefaction, daylight-recife-sapporo]
 ---
 

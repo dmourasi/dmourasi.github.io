@@ -185,6 +185,8 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 2. **Rarefação:** explicar as curvas laranja e verde e tirá-las do concreto.
 3. **Plantas e viga:** as plantas nascem do vão da viga, como na marca, e não pousam sobre ela.
 
+Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vêm das análises, por `blog/_R/covers.R`. O post escolhe a ilustração com `art` (`daylight`, `branches` ou `curves`) e explica as cores com `art-note`; sem `art`, a home usa a prancha do post.
+
 ## 10. Requisitos gerais
 
 - Texto alternativo com o achado do gráfico, não com a descrição do desenho.

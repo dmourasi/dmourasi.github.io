@@ -21,7 +21,7 @@ const [lead, ...rest] = items;
 <div class="wrap plates list">
 <% for (const item of rest) { %>
   <article class="plate" <%= metadataAttrs(item) %>>
-    <div class="plate-figure"><img src="<%- dir(item) %>plate.png" alt="<%- item["image-alt"] %>" loading="lazy"></div>
+    <div class="plate-figure"><img class="only-light" src="<%- dir(item) %>plate.png" alt="<%- item["image-alt"] %>" loading="lazy"><img class="only-dark" src="<%- dir(item) %>plate-dark.png" alt="<%- item["image-alt"] %>" loading="lazy"></div>
     <h2 class="no-anchor"><a href="<%- item.path %>"><%= item.title %></a></h2>
     <p class="summary"><%= item.description %></p>
     <p class="when"><%= when(item) %></p>

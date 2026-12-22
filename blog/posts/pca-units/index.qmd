@@ -21,7 +21,7 @@ pct <- function(m) round(100 * m$sdev[1]^2 / sum(m$sdev^2))
 top <- names(sort(abs(raw$rotation[, 1]), decreasing = TRUE))[1]
 ```
 
-The `varechem` data in the vegan package describe the soil of 24 lichen pastures with 14 variables. Calcium is recorded in the hundreds, molybdenum in tenths, and pH on its own scale.
+The `varechem` data in the [vegan](https://cran.r-project.org/package=vegan) package describe the soil of 24 lichen pastures with 14 variables. Calcium is recorded in the hundreds, molybdenum in tenths, and pH on its own scale.
 
 ```{r}
 #| eval: false
@@ -31,4 +31,4 @@ std <- prcomp(varechem, scale. = TRUE)
 
 On the raw data, the first component holds `r pct(raw)`% of the variance, which looks like an excellent result. The variable with the largest loading is `r top`, the one with the largest numbers. After standardising, the first component drops to `r pct(std)`%, and it now describes how the variables move together.
 
-A high percentage on the first axis is not evidence of a good ordination. Check the units first.
+A high percentage on the first axis is not evidence of a good ordination. Check the units first. Counting species has a similar trap, where [the size of the sample](../rarefaction/index.qmd) does the talking.

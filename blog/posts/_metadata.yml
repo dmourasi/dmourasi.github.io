@@ -9,6 +9,7 @@ reference-location: margin
 citation-location: margin
 fig-cap-location: bottom
 bibliography: ../references.bib
+csl: ../ieee.csl
 date-format: "MMMM D, YYYY"
 template-partials:
   - ../_templates/title-block.html

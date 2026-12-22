@@ -30,3 +30,19 @@ h1, h2 { font-weight: 400; line-height: 1.1 } h1 { font-size: 44px } h2 { font-s
 .mono { display: flex; align-items: end; gap: 18px; margin-top: 28px } .cap { color: var(--ink-muted); font-size: 15px; margin-top: 6px }
 @media (max-width: 1100px) { .pair { grid-template-columns: 1fr } }
 </style></head><body><h1>Marca: a planta na junta</h1><p>Cada variação em 256, 64, 32 e 16 px. A de 16 px é um desenho próprio, simplificado.</p>%s</body></html>', vars("light"), vars("dark"), paste(rows, collapse = "\n"))), "_brand/index.html", useBytes = TRUE)
+
+# --- marca escolhida: mandacaru -------------------------------------------
+# Um SVG usado como imagem não enxerga as variáveis CSS da página, então as cores entram aqui.
+chosen <- "mandacaru"
+fill <- function(id, mode) {
+  k <- notes_cols(mode); x <- readLines(sprintf("_brand/%s.svg", id), warn = FALSE)
+  for (v in list(c("ink", k$ink), c("sun", k$sun), c("ground", ground(k, mode)))) x <- gsub(sprintf("var(--%s)", v[1]), v[2], x, fixed = TRUE)
+  x
+}
+writeLines(fill(chosen, "light"), "assets/mark.svg")
+writeLines(fill(chosen, "dark"), "assets/mark-dark.svg")
+# favicon: desenho de 16 px, que acompanha o tema claro ou escuro do navegador
+x <- readLines(sprintf("_brand/%s-16.svg", chosen), warn = FALSE)
+x <- gsub('fill="var\\(--([a-z]+)\\)"', 'class="\\1"', x)
+css <- function(mode) { k <- notes_cols(mode); sprintf(".ink{fill:%s}.sun{fill:%s}", k$ink, k$sun) }
+writeLines(append(x, sprintf("  <style>%s@media(prefers-color-scheme:dark){%s}</style>", css("light"), css("dark")), 1), "assets/favicon.svg")

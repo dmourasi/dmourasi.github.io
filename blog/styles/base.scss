@@ -174,9 +174,9 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
   .field-read { min-height: 0; max-width: 24rem; }
 }
 @media (max-width: 767px) {
-  .navbar .navbar-nav { flex-direction: row; gap: 1rem; }
+  .navbar .navbar-nav { flex-direction: row; gap: .75rem; }
   .navbar .nav-link { font-size: .85rem; padding-inline: 0 !important; }
-  .navbar .nav-item:first-child .nav-link { font-size: 1.08rem; }
+  .navbar .nav-item:first-child .nav-link { font-size: 1rem; }
   .navbar .navbar-container { flex-wrap: nowrap; }
   .navbar .navbar-collapse { flex-grow: 0; order: 1; }
   .navbar .quarto-navbar-tools { order: 2 !important; }

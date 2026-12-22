@@ -76,6 +76,8 @@ Se todo link for laranja, nenhum é destaque. Três níveis:
 
 Três elementos: linha horizontal (concreto), traço de pincel que nasce dela, ponto laranja.
 
+**Escolhida: Mandacaru.** Os desenhos ficam em `blog/_brand/`; `Rscript _R/brand_page.R`, dentro de `blog/`, gera o favicon, a marca do topo e a página de comparação.
+
 Entregar três variações que difiram na estrutura, não em detalhe:
 
 1. **Broto:** traço único e curvo, ponto na extremidade.

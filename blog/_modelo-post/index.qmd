@@ -1,0 +1,105 @@
+---
+# MODELO DE POST. Como usar:
+#   1. Copie esta pasta para blog/posts/nome-do-post/ (minúsculas, sem acento, com hífens:
+#      esse nome vira o endereço). Só o que está em posts/ entra no site.
+#   2. Preencha os campos abaixo e o texto. Apague estes comentários e os <!-- --> no final.
+#   3. Veja o resultado, a partir da raiz do repositório:  quarto preview blog
+#   4. Quando estiver pronto, apague a linha "draft: true". Enquanto ela existir, o post não é publicado.
+draft: true
+
+title: "Título do post"
+description: "Uma frase que resume o post. Aparece na home, no topo do texto e ao compartilhar."
+date: 2026-01-31                       # ano-mês-dia
+
+# Versão em inglês (en.qmd). Se o post só existir em português, apague o en.qmd
+# e as duas linhas "translation"; mantenha title-en e description-en, usados na home em inglês.
+title-en: "Post title"
+description-en: "One sentence that sums up the post."
+translation: en.html
+translation-label: "Read in English"
+
+# Desenho de abertura. Só ligue (tire o "#") depois que as imagens existirem na pasta;
+# elas são geradas por:  node _art/render.mjs nome-do-post  (dentro de blog/)
+# ink: true
+# image: card.png
+# image-alt: "Desenho em tinta de ..."
+# image-alt-en: "Ink drawing of ..."
+
+# Leituras relacionadas: nomes das pastas de outros posts. Opcional.
+# related: [entomologia-forense, manchas-de-sangue]
+
+# Não mexer:
+lang: pt
+toc-title: "Neste texto"
+date-format: "D [de] MMMM [de] YYYY"
+---
+
+Primeiro parágrafo: a pergunta ou o fato que faz alguém continuar lendo. Ele vem direto, sem título antes.
+
+Uma afirmação que veio de um artigo leva a citação no fim da frase, antes do ponto [@campobasso2001]. Dois trabalhos juntos ficam assim [@catts1992; @james2009]. Quando o nome do autor faz parte da frase, escreva o nome e cite em seguida: Payne [@payne1965] descreveu seis estágios.
+
+<!--
+CITAÇÕES
+A chave depois do @ vem do arquivo blog/references.bib. Para citar um trabalho novo,
+acrescente lá uma entrada (o Zotero e o Google Acadêmico exportam em BibTeX):
+
+@article{sobrenome2024,
+  title   = {Título do artigo},
+  author  = {Sobrenome, Nome and Sobrenome, Nome},
+  journal = {Nome da revista},
+  year    = {2024},
+  volume  = {10},
+  number  = {2},
+  pages   = {100--110},
+  doi     = {10.xxxx/xxxxx}
+}
+
+O número [1], [2]... e a referência na lateral são criados sozinhos; no celular ela
+aparece no fim da seção. Não é preciso fazer lista de referências no final.
+Confira o DOI abrindo https://doi.org/ seguido dele.
+-->
+
+## Primeira seção
+
+Uma observação ou um site, que não são artigo, entram como nota lateral.^[Texto da nota, que pode ter um [link](https://www.exemplo.com).]
+
+<!--
+FOTO: ponha o arquivo na pasta do post, tire o comentário e ajuste.
+O texto entre [ ] é a legenda; fig-alt descreve a imagem para quem não a vê.
+
+![Legenda da foto. Fonte: autor, ano.](foto-1.jpg){fig-alt="O que aparece na foto."}
+-->
+
+<!--
+FOTO SENSÍVEL: fica escondida até o leitor clicar.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensível: o que ela mostra</summary>
+```
+
+![Legenda. Fonte: autor, ano.](foto-2.jpg){fig-alt="O que aparece na foto."}
+
+```{=html}
+</details>
+```
+-->
+
+## Segunda seção
+
+Texto com *itálico* para nomes de espécies, **negrito** para um termo importante e [link](https://www.exemplo.com).
+
+- Item de lista
+- Outro item
+
+> Citação direta de um trecho, com a fonte [@payne1965].
+
+## Para fechar
+
+O que o leitor deve guardar, e o que ainda não se sabe.
+
+<!-- Opcional: livros e sites que não foram citados no texto.
+
+## Leitura complementar
+
+Sobrenome, N. (ano). *Título*. Editora.
+-->

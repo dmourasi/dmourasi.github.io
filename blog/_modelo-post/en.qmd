@@ -1,0 +1,35 @@
+---
+# Versão em inglês do modelo. As instruções estão no index.qmd desta pasta.
+# Use as mesmas chaves [@...], na mesma ordem, e as mesmas fotos.
+draft: true
+
+title: "Post title"
+description: "One sentence that sums up the post."
+date: 2026-01-31                       # igual ao do index.qmd
+
+# ink: true
+# image: card.png
+# image-alt: "Ink drawing of ..."
+
+# related: [entomologia-forense, manchas-de-sangue]
+
+lang: en
+translation: index.html
+translation-label: "Ler em português"
+---
+
+First paragraph.
+
+A statement taken from a paper is cited at the end of the sentence, before the period [@campobasso2001].
+
+## First section
+
+A remark or a website goes in a side note.^[Text of the note, which can have a [link](https://www.example.com).]
+
+## Second section
+
+Text.
+
+## To close
+
+What the reader should take away, and what is still unknown.

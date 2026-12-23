@@ -8,8 +8,8 @@ translation-label: "Read in English"
 date: 2025-05-23
 ink: true
 image: card.png
-image-alt: "Desenho em tinta de um verme fino e curvo, com uma fileira de ovos no corpo, em volta de um sol alaranjado."
-image-alt-en: "Ink drawing of a slender curved worm with a row of eggs in its body, bending around an orange sun."
+image-alt: "Desenho em tinta de um verme ondulado com uma fileira de ovos alaranjados no corpo, o rastro que ele deixa e três ovos já postos."
+image-alt-en: "Ink drawing of a wavy worm with a row of orange eggs in its body, the trail it leaves and three eggs already laid."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

@@ -4,7 +4,7 @@ description: "Not the rat, nor the mouse. It is a free-living worm from the same
 date: 2025-05-23
 ink: true
 image: card.png
-image-alt: "Ink drawing of a slender curved worm with a row of eggs in its body, bending around an orange sun."
+image-alt: "Ink drawing of a wavy worm with a row of orange eggs in its body, the trail it leaves and three eggs already laid."
 lang: en
 related: [pesquisadores-homicidio, acarologia-forense]
 translation: index.html

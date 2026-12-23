@@ -2,6 +2,8 @@
 title: "When a PCA only shows you the units"
 description: "Run a principal component analysis on raw soil chemistry and the first axis mostly reports which element has the largest numbers."
 date: 2026-12-14
+image: card.png
+draft: true
 plate: plate.png
 image-alt: "Two biplots of the same soil samples. With raw units one arrow, calcium, dominates. Standardised, all variables spread in several directions."
 art: branches

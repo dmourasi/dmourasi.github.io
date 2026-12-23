@@ -2,6 +2,8 @@
 title: "How much daylight separates Recife and Sapporo?"
 description: "Latitude and a calendar are enough to work out the length of any day. Here is the calculation, for two cities on opposite sides of the equator."
 date: 2026-12-20
+image: card.png
+draft: true
 hero: daylight
 image-alt: "Day length over a year: nearly flat in Recife, swinging from about 9 to over 15 hours in Sapporo."
 art: daylight

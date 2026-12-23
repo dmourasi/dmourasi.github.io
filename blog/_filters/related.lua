@@ -19,8 +19,9 @@ function Pandoc(doc)
       items:insert(pandoc.Div({ pandoc.Para({ link }), pandoc.Para(pandoc.utils.stringify(meta.description)) }))
     end
   end
+  local pt = doc.meta.lang and pandoc.utils.stringify(doc.meta.lang):match("^pt")
   if #items > 0 then
-    doc.blocks:insert(pandoc.Header(2, "Related posts", pandoc.Attr("related-posts", { "unnumbered", "unlisted" })))
+    doc.blocks:insert(pandoc.Header(2, pt and "Leia também" or "Related posts", pandoc.Attr("related-posts", { "unnumbered", "unlisted" })))
     doc.blocks:insert(pandoc.Div(items, pandoc.Attr("", { "related" })))
   end
   return doc

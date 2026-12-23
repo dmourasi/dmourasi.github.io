@@ -10,12 +10,12 @@ project:
     - jurema/index.qmd
     - "posts/**/*.qmd"
   resources:
-    - "posts/**/plate*.png"
-    - "posts/**/card.png"
-    - assets/*.js
-    - assets/photo.jpg
-    - assets/mark*.svg
-    - assets/fonts/*.woff2
+    - "/posts/**/plate*.png"
+    - "/posts/**/card.png"
+    - "/assets/*.js"
+    - "/assets/photo.jpg"
+    - "/assets/mark*.svg"
+    - "/assets/fonts/*.woff2"
 
 lang: en
 

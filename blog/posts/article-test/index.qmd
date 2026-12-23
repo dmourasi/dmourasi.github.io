@@ -2,6 +2,7 @@
 title: "A felled tree is almost a cylinder"
 description: "Thirty-one black cherry trees, one multiplicative model, and every element an article on this blog can use."
 date: 2026-12-22
+image: card.png
 draft: true
 image-alt: "Timber volume rises with trunk diameter along a nearly straight line when both axes are logarithmic."
 related: [rarefaction, pca-units]

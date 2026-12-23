@@ -18,17 +18,17 @@ const [lead, ...rest] = items;
       <p class="art-now"></p>
     </div>
   </div>
-  <img class="art-still" src="<%- dir(lead) %>card.png" alt="<%- lead["image-alt"] %>">
+  <% if (lead.art) { %><img class="art-still" src="<%- dir(lead) %>card.png" alt="<%- lead["image-alt"] %>"><% } %>
 </header>
 <section class="earlier">
 <h2 class="no-anchor earlier-title">Earlier posts</h2>
 <div class="rows list">
 <% for (const item of rest) { %>
   <article class="row-post<% if (item.art) { %> has-art<% } %>" <%= metadataAttrs(item) %>>
-    <div class="row-figure">
-      <% if (item.art) { %><div class="art" data-art="<%- item.art %>" role="img" aria-label="<%- item["image-alt"] %>"></div><% } %>
+    <% if (item.art) { %><div class="row-figure">
+      <div class="art" data-art="<%- item.art %>" role="img" aria-label="<%- item["image-alt"] %>"></div>
       <div class="art-still"><img class="only-light" src="<%- dir(item) %>plate.png" alt="<%- item["image-alt"] %>" loading="lazy"><img class="only-dark" src="<%- dir(item) %>plate-dark.png" alt="<%- item["image-alt"] %>" loading="lazy"></div>
-    </div>
+    </div><% } %>
     <div class="row-text">
       <h3 class="no-anchor"><a href="<%- item.path %>"><%= item.title %></a></h3>
       <p class="summary"><%= item.description %></p>

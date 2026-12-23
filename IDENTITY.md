@@ -134,24 +134,9 @@ Regra: espécies, meses e rótulos **não podem ser inventados**. Entrada sem `s
 
 Rótulo curto junto à ilustração, com tipo e estação. Exemplo de tom: "folha caída", "primeira chuva".
 
-## 6. Posts que envelhecem
+## 6. Data de revisão
 
-**A rever na etapa 6:** a proposta abaixo dependia do concreto, que saiu. O desgaste da viga de abertura também não serve mais, porque a viga saiu.
-
-O concreto da abertura muda conforme o tempo desde a última revisão do post:
-
-| Idade | Aparência |
-|---|---|
-| Até 6 meses | Limpo |
-| 6 a 24 meses | Manchas leves |
-| Mais de 24 meses | Musgo nas juntas |
-
-- Usar `updated` e, na falta dele, `date`.
-- Campo opcional `evergreen: true` desliga o envelhecimento.
-- A data continua escrita: a textura complementa a informação, não a substitui.
-- Resultado estável: a semente deriva do slug.
-
-Os limites são ponto de partida e devem ficar em configuração.
+O envelhecimento visual dos posts foi descartado em 22/12/2026: dependia do concreto, que saiu, e a jurema já marca a estação. No lugar, texto: com `date-modified` no cabeçalho do post, a abertura mostra "Revised" e a data ao lado da data de publicação. Usar só quando o conteúdo for revisto, não em correção de digitação.
 
 ## 7. Gráficos em R
 
@@ -217,7 +202,7 @@ Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/asse
 | 3 | Página de artigo (8) | Post de teste com todos os elementos, em 375 e 1280 px |
 | 4 | Tema de gráficos (7) | Script de exemplo roda do zero |
 | 5 | Correções da home (9) | Capturas antes e depois |
-| 6 | Posts que envelhecem (6) | As três idades visíveis em posts de teste |
+| 6 | Data de revisão em texto (6) | "Revised" aparece ao lado da data quando há `date-modified` |
 | 7 | Caatingas e estações (5) | Sistema pronto; dados não verificados fora de produção |
 
 Uma etapa por vez, cada uma em seu branch.

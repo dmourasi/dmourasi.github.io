@@ -212,6 +212,14 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
 #quarto-appendix.default pre, #quarto-appendix.default pre code, #quarto-appendix.default .quarto-appendix-citeas { color: var(--ink) !important; background: var(--well) !important; border: 0 !important; border-radius: 0; }
 #quarto-appendix.default .quarto-appendix-citeas { padding: .9rem 1.1rem; }
 
+.when .revised { margin-left: 1.2em; }
+
+
+/* foto sensível: só aparece com um clique */
+details.sensitive { margin: 1.6rem 0; } details.sensitive > summary { cursor: pointer; color: var(--ink) !important; padding: .8rem 1.1rem; background: var(--well); font-size: .95rem; }
+details.sensitive summary::after { content: " (mostrar)"; color: var(--ink-muted); } details.sensitive[open] summary::after { content: " (esconder)"; }
+/* foto mais estreita que o texto começa junto com a legenda */
+main .quarto-figure > figure > p { text-align: left; }
 /* ---------- rodapé ---------- */
 .nav-footer { border: 0 !important; margin-top: 9rem; padding: clamp(2.5rem, 5vw, 4rem) var(--edge) !important; align-items: center; font-size: .95rem; }
 .nav-footer .nav-footer-left { flex: 1 1 34rem; text-align: left; }

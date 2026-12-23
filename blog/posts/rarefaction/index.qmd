@@ -2,6 +2,8 @@
 title: "Counting species when the samples are not the same size"
 description: "A larger sample finds more species. Rarefaction asks how many you would have found with equal effort."
 date: 2026-12-07
+image: card.png
+draft: true
 plate: plate.png
 image-alt: "Fifty rarefaction curves rising and flattening, with a vertical line at the smallest sample size."
 art: curves

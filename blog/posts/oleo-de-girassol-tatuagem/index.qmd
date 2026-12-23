@@ -19,7 +19,7 @@ Provavelmente você já recebeu essa recomendação do tatuador ou de algum amig
 
 O óleo de girassol contém ácidos graxos na sua composição, compostos que não são sintetizados pelos animais, por isso se torna importante a sua participação na alimentação, principalmente a nossa, os seres humanos.
 
-Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório [@serup2017], iremos utilizar estudos sobre esses temas para entender. Desde a década de 70, começaram as pesquisas sobre a aplicação de ácidos graxos em processos inflamatórios e cicatrização.
+Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório [@serup2017], iremos utilizar estudos sobre esses temas para entender. Desde o início da década de 70, estudos mostram os efeitos dos ácidos graxos na resposta imune e nos processos inflamatórios [@ferreira2012].
 
 ![Principais produtos que contêm ácidos graxos, incluindo as frutas secas e óleos.](foto-1.jpg){fig-alt="Salmão, nozes, amêndoas, sementes, cápsulas e um frasco de óleo."}
 
@@ -37,7 +37,7 @@ Além de que temos estudos que não indicam a melhoria da cicatrização utiliza
 
 Não há evidências convincentes dos benefícios dos suplementos alimentares no tratamento do eczema, e eles não podem ser recomendados para o público em geral ou para a prática clínica no momento. Embora alguns possam argumentar que os suplementos, ao menos, não causam mal, doses elevadas de vitamina D podem provocar problemas médicos sérios, e o custo dos suplementos a longo prazo também pode se acumular.”
 
-“Mas então a falta de evidências não indica que não funciona!”. Sim, porém não é legal recomendar produtos sem saber seus efeitos e riscos. Alguns autores dizem não ter contraindicações, mas aplicar esses óleos pode causar obstrução dos poros, o que leva à inflamação da pele.
+“Mas então a falta de evidências não indica que não funciona!”. Sim, porém não é legal recomendar produtos sem saber seus efeitos e riscos. Alguns autores dizem não ter contraindicações [@manhezi2008], mas aplicar esses óleos pode causar obstrução dos poros, o que leva à inflamação da pele.
 
 ## Leitura complementar
 

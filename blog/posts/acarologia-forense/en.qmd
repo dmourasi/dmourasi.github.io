@@ -21,7 +21,7 @@ We should remember that insects are one of the two main factors in the decomposi
 
 Mites disperse very efficiently: through the air, by walking, by the transfer of materials and by [phoresis](https://en.wikipedia.org/wiki/Phoresis_(biology)) [@perotti2009phoretic]. In this last case, when mites are associated with carrion animals, they indicate that those animals visited the body even if they are no longer found later on. Mites are also remarkably abundant in soil, which helps in environmental analysis as well.
 
-The group has more than 50,000 described species, and this high diversity often reflects great specialization in microenvironments. For example, the mites that live in our clothes do not belong to the same taxon as those on our skin or on the sofa [@perotti2009intro; @frost2009]. This degree of specialization and spatial resolution in diversity is hard to find in any other group of organisms.
+The group has more than 50,000 described species [@skoracka2015], and this high diversity often reflects great specialization in microenvironments. For example, the mites that live in our clothes do not belong to the same taxon as those on our skin or on the sofa [@perotti2009intro; @frost2009]. This degree of specialization and spatial resolution in diversity is hard to find in any other group of organisms.
 
 ## The first case
 

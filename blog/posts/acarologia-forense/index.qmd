@@ -26,7 +26,7 @@ Devemos lembrar que os insetos são um dos dois principais fatores de decomposi�
 
 A capacidade de dispersão dos ácaros é muito eficiente, podendo ocorrer pelo ar, deslocamento, transferência de materiais e [forésia](https://pt.wikipedia.org/wiki/For%C3%A9sia) [@perotti2009phoretic]. Nesse último caso, quando em associação com animais cadavéricos, se torna um indicador de que eles visitaram o cadáver mesmo que não sejam mais encontrados tardiamente. Sem contar com sua absurda abundância no solo, que ajuda também nas análises ambientais.
 
-O grupo possui mais de 50 mil espécies já descritas e essa alta diversidade mostra uma grande especialidade de microambiente em diversos casos. Por exemplo, os ácaros que vivem nas nossas roupas não pertencem ao mesmo *taxón* da nossa pele ou do sofá [@perotti2009intro; @frost2009]. Essa capacidade de especialização e resolução espacial em diversidade dificilmente é encontrada em outro grupo de organismo.
+O grupo possui mais de 50 mil espécies já descritas [@skoracka2015] e essa alta diversidade mostra uma grande especialidade de microambiente em diversos casos. Por exemplo, os ácaros que vivem nas nossas roupas não pertencem ao mesmo *taxón* da nossa pele ou do sofá [@perotti2009intro; @frost2009]. Essa capacidade de especialização e resolução espacial em diversidade dificilmente é encontrada em outro grupo de organismo.
 
 ## Primeiro caso
 

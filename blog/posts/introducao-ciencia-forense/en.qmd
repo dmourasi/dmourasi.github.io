@@ -21,7 +21,7 @@ Several suspects were brought to the police station after tips and were graduall
 
 ## The importance of forensic science
 
-This case shows that visual identification can be extremely flawed and should not be treated as solid proof, but as an aid to the investigation. Mistaken identification by victims is one of the main causes of wrongful convictions.
+This case shows that visual identification can be extremely flawed and should not be treated as solid proof, but as an aid to the investigation. Mistaken identification by victims is one of the main causes of wrongful convictions: in the United States, it played a role in more than 70% of the 358 convictions overturned by DNA evidence since 1989, according to a 2018 paper [@wixted2018].
 
 In a crime, or even an accident, it is extremely hard for a witness to remember every detail of the place, the event or the suspect. If you have ever played those memory games in which you have a few seconds to memorize the objects in a picture, now imagine having to use your memory for something totally unexpected, which often leaves the witness (or the victim) psychologically shaken, under stress and subject to emotional factors that vary from person to person and can even affect their sanity.
 

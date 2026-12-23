@@ -26,7 +26,7 @@ Diversos suspeitos foram levados à delegacia através de denúncias, aos poucos
 
 ## Importância da Ciência forense
 
-Este caso mostra que identificação visual pode ser extremamente falha e não deve ser considerada como uma prova consistente, mas sim como um auxílio na investigação. Inclusive, erros de identificação visual pela vítima são uma das maiores causas de erro de condenação da justiça.
+Este caso mostra que identificação visual pode ser extremamente falha e não deve ser considerada como uma prova consistente, mas sim como um auxílio na investigação. Inclusive, erros de identificação visual pela vítima são uma das maiores causas de erro de condenação da justiça: nos Estados Unidos, tiveram papel em mais de 70% das 358 condenações anuladas por exame de DNA desde 1989, segundo um artigo de 2018 [@wixted2018].
 
 Diante de uma situação de crime ou até mesmo um acidente, a testemunha se coloca em uma situação extremamente difícil de lembrar de cada detalhe do ambiente, do ocorrido ou até mesmo do suspeito. Se já tentou jogar aqueles jogos de memorização em que você tem poucos segundos para decorar os objetos em uma certa imagem, agora imagine você ter que usar sua memória para algo totalmente inesperado, que muitas vezes deixa a testemunha (ou a vítima) abalada psicologicamente, da situação de estresse em que é colocada (como vítima ou testemunha) e outros fatores como emocionais que podem variar de pessoa para pessoa, chegando até a afetar a sanidade.
 

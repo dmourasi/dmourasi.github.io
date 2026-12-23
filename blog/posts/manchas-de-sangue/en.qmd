@@ -33,16 +33,12 @@ To determine the angle of origin, we apply the trigonometry of the right triangl
 
 The speed at which blood is projected onto a wall or floor is also reflected in the shape of the pattern and can indicate which mechanism produced the stains. The higher the speed, the greater the mechanical energy acting on the surface tension of the blood, which reduces the diameter of the stains [@james2009].
 
-**Low-velocity stains** have a speed of up to 1.5 m/s and are generally larger than 3 millimeters in diameter. These drips come from injured arteries that drip repeatedly, or even from a blood-covered instrument being carried.
+**Low-velocity stains** have a speed of up to 1.5 m/s and are generally larger than 3 millimeters in diameter [@diasfilho2016]. These drips come from injured arteries that drip repeatedly, or even from a blood-covered instrument being carried.
 
-**Medium-velocity stains** fall between 1.5 and 7.6 m/s, with diameters of 1 to 3 mm. They are usually produced by sharp objects or by repeated impacts of blunt objects on the same area.
+**Medium-velocity stains** fall between 1.5 and 7.6 m/s, with diameters of 1 to 3 mm [@diasfilho2016]. They are usually produced by sharp objects or by repeated impacts of blunt objects on the same area.
 
-Blood drops caused by blunt instruments will hardly reach a high speed, even when the instrument is swung fast, and the difference from firearms is large. That is why stains above 30 m/s are classified as **high-velocity stains**, which form a spray of very characteristic tiny droplets scattered over the surface. They are caused precisely by firearm projectiles perforating the body or by explosions.
+Blood drops caused by blunt instruments will hardly reach a high speed, even when the instrument is swung fast, and the difference from firearms is large. That is why stains above 30 m/s are classified as **high-velocity stains**, which form a spray of very characteristic tiny droplets scattered over the surface [@diasfilho2016]. They are caused precisely by firearm projectiles perforating the body or by explosions.
 
 This classification by velocity still appears in books but has fallen out of use: the difference between medium and high velocity came to be seen as subjective and open to the bias of whoever is doing the analysis [@ristenpart2013].
 
 Reconstructive hematology is a well explored field with great potential, and it is important for understanding how events unfolded. Even so, great caution is needed when accusing a suspect through these techniques.
-
-## Further reading
-
-Filho, C. R. D. & Francez, P. A. C. (2016). *Introdução à Biologia Forense*. Millennium Editora.

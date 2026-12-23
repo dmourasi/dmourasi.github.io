@@ -38,16 +38,12 @@ Para determinar o ângulo de origem, aplicam-se as propriedades trigonométricas
 
 A velocidade de projeção do sangue contra a parede ou o chão também é refletida em seu padrão morfológico, podendo indicar qual mecanismo projetou tais manchas. Quanto maior a velocidade, maior será a energia mecânica que afetará a tensão superficial do sangue, diminuindo o diâmetro das manchas [@james2009].
 
-As **Manchas de projeção de baixa velocidade** possuem uma velocidade de até 1,5 m/s, com manchas geralmente maiores do que 3 milímetros de diâmetro. Esses pingos de sangue são originados de artérias lesionadas que gotejam sucessivamente ou mesmo de um instrumento coberto de sangue sendo carregado.
+As **Manchas de projeção de baixa velocidade** possuem uma velocidade de até 1,5 m/s, com manchas geralmente maiores do que 3 milímetros de diâmetro [@diasfilho2016]. Esses pingos de sangue são originados de artérias lesionadas que gotejam sucessivamente ou mesmo de um instrumento coberto de sangue sendo carregado.
 
-As **Manchas de projeção de média velocidade** estão na velocidade entre 1,5 e 7,6 m/s, com diâmetros de 1 a 3 mm. Costumam ser originadas por objetos perfurocortantes ou impactos consecutivos de objetos contundentes atingindo a mesma região.
+As **Manchas de projeção de média velocidade** estão na velocidade entre 1,5 e 7,6 m/s, com diâmetros de 1 a 3 mm [@diasfilho2016]. Costumam ser originadas por objetos perfurocortantes ou impactos consecutivos de objetos contundentes atingindo a mesma região.
 
-Dificilmente gotas de sangue causadas por instrumentos contundentes terão uma alta velocidade, mesmo que estejam acelerados, existindo uma grande diferença entre as armas de fogo. Por isso, acima de 30 m/s são classificadas como **Manchas de projeção de alta velocidade** e formam borrifas de sangue, pequenas gotículas dispersadas na superfície bem características. Elas são causadas exatamente pela perfuração de projéteis de arma de fogo no corpo ou por explosões.
+Dificilmente gotas de sangue causadas por instrumentos contundentes terão uma alta velocidade, mesmo que estejam acelerados, existindo uma grande diferença entre as armas de fogo. Por isso, acima de 30 m/s são classificadas como **Manchas de projeção de alta velocidade** e formam borrifas de sangue, pequenas gotículas dispersadas na superfície bem características [@diasfilho2016]. Elas são causadas exatamente pela perfuração de projéteis de arma de fogo no corpo ou por explosões.
 
 Essa classificação por velocidade ainda aparece em livros, mas caiu em desuso: a diferença entre média e alta velocidade passou a ser vista como subjetiva e sujeita ao viés de quem analisa [@ristenpart2013].
 
 Apesar de ser uma área bem explorada e de grande potencial, a hematologia reconstrutora é importante para entender a dinâmica dos eventos ocorridos. Porém, é preciso ter muita cautela quando acusar um suspeito através dessas técnicas.
-
-## Leitura complementar
-
-Filho, C. R. D. & Francez, P. A. C. (2016). *Introdução à Biologia Forense*. Millennium Editora.

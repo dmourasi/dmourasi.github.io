@@ -39,11 +39,5 @@ const [lead, ...rest] = items;
 <% } %>
 </div>
 </section>
-<figure class="season">
-  <div class="art" data-art="jurema" role="img" aria-label="Ink drawing of a jurema tree."></div>
-  <figcaption><a href="jurema/index.html">Jurema-preta <span class="season-now"></span></a></figcaption>
-</figure>
-<script src="assets/ink.js" defer></script>
 <script src="assets/home-data.js" defer></script>
-<script src="assets/home-art.js" defer></script>
 ```

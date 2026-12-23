@@ -67,6 +67,10 @@ format:
     code-copy: true
     code-overflow: scroll
     fig-responsive: true
+    include-after-body:
+      - text: |
+          <script src="/assets/ink.js" defer></script>
+          <script src="/assets/home-art.js" defer></script>
 
 execute:
   freeze: auto

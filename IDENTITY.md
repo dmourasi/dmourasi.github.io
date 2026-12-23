@@ -176,7 +176,7 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 - Uma coluna de 60 a 70 caracteres por linha.
 - Notas na margem em tela larga; ao fim da seção em tela estreita.
 - A abertura termina em espaço vazio, sem linha; um fio de 2 px abre cada seção.
-- O rodapé é o chão da marca: um traço de pincel com o mandacaru no vão.
+- O rodapé é o mesmo da home: o autor e a jurema do mês sobre um só chão (seção 9). Sem JavaScript, volta o chão da marca, com o mandacaru no vão.
 - Figuras podem ultrapassar a coluna; texto não.
 - Cobrir: subtítulos, código, fórmulas em LaTeX, tabelas, citações, figuras com legenda, referências e posts relacionados.
 
@@ -193,8 +193,8 @@ Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vê
 
 - **Abertura:** uma faixa alongada no topo, acima do título, com a serra em pincel seco, sol em aguada, névoa, mandacaru e um vaqueiro pequeno. O contorno é a duração do dia em Sapporo, do equinócio de março ao de setembro. É a mesma cena para qualquer post; o título muda, o desenho não. Substitui os 52 traços de luz do dia, que ficam para quando esse post descer para a lista.
 - **Posts anteriores:** grade de duas colunas iguais, nas mesmas margens do resto da página; uma coluna no celular.
-- **Rodapé:** uma cena só. Foto, nome e bio ficam sobre o chão, à esquerda; a jurema-preta (*Mimosa tenuiflora*) nasce do mesmo chão, à direita. Em telas menores que 992 px, um fica abaixo do outro.
-- **Estação:** a jurema muda com o mês (`CALENDAR`, em `home-art.js`): seca, em flor, na primeira chuva ou com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB), quatro coletas em um lugar. Agosto a novembro (flor) vem do artigo; **janeiro a março e maio a julho são dedução e precisam da validação do autor antes de publicar**. Para ver um mês: `index.html?month=9`.
+- **Rodapé, em todas as páginas:** uma cena só. Foto, nome e bio ficam sobre o chão, à esquerda; a jurema-preta (*Mimosa tenuiflora*) nasce do mesmo chão, à direita. Em telas menores que 992 px, um fica abaixo do outro.
+- **Estação:** a jurema muda com o mês (`CALENDAR`, em `home-art.js`): seca, em flor, na primeira chuva ou com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB), quatro coletas em um lugar. Agosto a novembro (flor) vem do artigo; abril e dezembro, das coletas; janeiro a março e maio a julho são dedução, conferida pelo autor em 22/12/2026. Para ver um mês: `index.html?month=9`.
 - **Página da jurema:** a legenda, embaixo do chão, no canto direito, é só um link pequeno (12 px) para `blog/jurema/`, que traz a árvore, a tabela de coletas e os tipos de caatinga, com fontes.
 - **Chão:** pincelada fina que seca nas pontas; ondula, menos onde a linha é o zero do gráfico.
 

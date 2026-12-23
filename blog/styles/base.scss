@@ -113,27 +113,6 @@ body.quarto-dark .only-light, body.quarto-light .only-dark { display: none !impo
   .home-lead .art { margin: .6rem var(--edge) 0; aspect-ratio: 1240 / 285; }
 }
 .home-lead .art-now { margin-top: 1.1rem; color: var(--ink-muted); }
-/* rodapé da página inicial: o chão da jurema sustenta também a apresentação do autor */
-body.home .season { margin: clamp(3.5rem, 6vw, 5.5rem) var(--edge) 0; }
-.season .art { aspect-ratio: 560 / 320; }
-body.home .season figcaption { width: fit-content; margin: .6rem 0 0 auto; font-size: 12px; line-height: 1.6; white-space: nowrap; }
-body.home .season figcaption a { font-size: 12px; color: var(--ink-muted); text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
-@media (scripting: enabled) {
-  body.home .nav-footer { margin-top: 0; }
-  body.home .nav-footer::before, body.home .nav-footer::after { display: none; }
-}
-@media (scripting: none) { body.home .season { display: none; } }
-@media (scripting: enabled) and (min-width: 992px) {
-  body.home { --foot: calc(min(1240px, 100vw - 2.5rem) * .242); }
-  body.home .season { position: relative; } .season .art { aspect-ratio: 1240 / 300; }
-  body.home .season figcaption { position: absolute; right: 0; top: calc(100% + .9rem); margin: 0; }
-  body.home .nav-footer { position: relative; flex-wrap: wrap; margin-top: calc(-1 * var(--foot)); padding-top: 0 !important; background: none; pointer-events: none; }
-  body.home .nav-footer :is(a, .author) { pointer-events: auto; }
-  body.home .nav-footer .nav-footer-left { flex: 1 0 100%; display: flex; align-items: flex-end; height: calc(var(--foot) * .81); }
-  body.home .nav-footer .author { grid-template-columns: 5.2rem minmax(0, 21em); }
-  body.home .nav-footer .nav-footer-right { flex: none; margin-top: calc(var(--foot) * .19 - .25rem); }
-  body.home .nav-footer .nav-footer-right .nav-item:first-child .nav-link { padding-left: 0; }
-}
 /* desenho largo dentro de um texto */
 main.content .drawing p { max-width: none; margin: 1.5rem 0; } .drawing img { display: block; width: 100%; height: auto; }
 .table + p { margin-top: 1.6rem; }
@@ -244,6 +223,29 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
 .author strong { display: block; font-size: 1.35rem; font-weight: 400; color: var(--ink); }
 .author .degree { font-size: 11px; color: var(--ink-muted); }
 .nav-footer a { color: var(--ink); }
+/* com JavaScript (home-art.js), o chão da jurema sustenta também a apresentação do autor */
+.season { margin: clamp(3.5rem, 6vw, 5.5rem) var(--edge) 0; }
+.season .art { aspect-ratio: 560 / 320; }
+.footer .season figcaption { width: fit-content; margin: .6rem 0 0 auto; font-size: 12px; line-height: 1.6; white-space: nowrap; color: var(--ink-muted); }
+.footer .season figcaption > * { font-size: 12px; }
+.footer .season figcaption a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.season + .nav-footer { margin-top: 0; } .season + .nav-footer::before, .season + .nav-footer::after { display: none; }
+@media (max-width: 991px) {
+  .season + .nav-footer { flex-direction: column; align-items: flex-start; gap: 1.6rem; }
+  .season + .nav-footer :is(.nav-footer-left, .nav-footer-right) { flex: none; min-height: 0; }
+  .season + .nav-footer .nav-item:first-child .nav-link { padding-left: 0; }
+}
+@media (min-width: 992px) {
+  .footer { --foot: calc(min(1240px, 100vw - 2.5rem) * .242); }
+  .season { position: relative; } .season .art { aspect-ratio: 1240 / 300; }
+  .footer .season figcaption { position: absolute; right: 0; top: calc(100% + .9rem); margin: 0; }
+  .season + .nav-footer { position: relative; flex-wrap: wrap; margin-top: calc(19px - var(--foot)); padding-top: 0 !important; background: none; pointer-events: none; }
+  .season + .nav-footer :is(a, .author) { pointer-events: auto; }
+  .season + .nav-footer .nav-footer-left { flex: 1 0 100%; display: flex; align-items: flex-end; height: calc(var(--foot) * .81); }
+  .season + .nav-footer .author { grid-template-columns: 5.2rem minmax(0, 21em); }
+  .season + .nav-footer .nav-footer-right { flex: none; margin-top: calc(var(--foot) * .19 - .25rem); }
+  .season + .nav-footer .nav-footer-right .nav-item:first-child .nav-link { padding-left: 0; }
+}
 
 @media (max-width: 991px) {
   .opening-text, .with-plate .opening-text { grid-template-columns: minmax(0, 1fr); }

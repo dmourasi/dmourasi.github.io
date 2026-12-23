@@ -1,7 +1,8 @@
-// Ilustrações da página inicial: cada uma é um gráfico desenhado a pincel com os números do post.
+// Rodapé de todas as páginas (a jurema do mês) e ilustrações da página inicial. Nestas, cada uma é um gráfico desenhado a pincel com os números do post.
 // Os números vêm de home-data.js (gerado por _R/covers.R) e as cores, dos tokens em CSS.
 // Desenha uma vez, sem animação. Sem JavaScript, a página mostra as pranchas prontas.
 (() => {
+  const HERE = document.currentScript.src;
   const DPR = Math.min(2, window.devicePixelRatio || 1);
   const FONT = '"STIX Two Text", "Times New Roman", serif';
 
@@ -167,8 +168,8 @@
 
   // Calendário da jurema-preta, um estado por mês. Fonte: Azevêdo et al. (2014), Rev. Bras. Ciênc. Agrár. 9(1), Santa Teresinha, PB.
   // Do artigo: agosto seco, dezembro com folhas novas, abril com a copa cheia; floração normal de agosto a novembro (Maia, 2004, citado nele).
-  // Deduzidos entre essas datas, a conferir: janeiro a março, maio, junho e julho.
-  // Para ver outro mês: index.html?month=6
+  // Deduzidos entre essas datas e conferidos pelo autor em 22/12/2026: janeiro a março, maio, junho e julho.
+  // Para ver outro mês, em qualquer página: ?month=6
   const SEASONS = {
     seca: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."],
     flor: ["in flower", "A jurema tree with a few leaves and many white flower spikes."],
@@ -199,7 +200,7 @@
     },
     // Rodapé: a jurema-preta como está neste mês. Em tela larga a esquerda fica vazia para a apresentação do autor
     jurema(W, H) {
-      const wide = W >= 900, w = wide ? 1240 : 560, k = W / w, h = H / k, base = h - 40, x0 = w * (wide ? 0.72 : 0.56), far = w * (wide ? 0.53 : 0.14), tall = 225, { state } = season, r = rng(4);
+      const wide = W >= 900, w = wide ? 1240 : 560, k = W / w, h = H / k, base = h - 40, x0 = w * (wide ? 0.72 : 0.56), far = w * (wide ? 0.53 : 0.14), { state } = season, tall = state === "flor" ? 205 : 225, r = rng(4);
       const Y = (x) => base + 7 * Math.sin(x / 150) + 4 * Math.sin(x / 61 + 1);
       return { k, size: [w, h], draw(T) {
         const band = (a, b, d, sw, o) => T.pincel(Array.from({ length: 12 }, (_, i) => { const x = a + ((b - a) * i) / 11; return [x, Y(x) + d]; }), sw, { duplo: true, seco: 0.8, ...o });
@@ -233,13 +234,14 @@
     }
     el.replaceChildren(c);
   };
-  const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
-  const footer = document.querySelector(".season");
-  if (footer) {
-    const [when, alt] = season.text;
-    footer.querySelector(".season-now").textContent = when;
-    footer.querySelector(".art").setAttribute("aria-label", alt);
+  // a jurema entra antes da apresentação do autor. Sem JavaScript, fica o rodapé com o mandacaru (mark.css)
+  const author = document.querySelector(".nav-footer");
+  if (author) {
+    const [when, alt] = season.text, page = new URL("../jurema/index.html", HERE), dir = (p) => p.replace(/index\.html$/, "");
+    const name = `Jurema-preta ${when}`, own = dir(page.pathname) === dir(location.pathname);
+    author.insertAdjacentHTML("beforebegin", `<figure class="season"><div class="art" data-art="jurema" role="img" aria-label="${alt}"></div><figcaption>${own ? `<span>${name}</span>` : `<a href="${page.href}">${name}</a>`}</figcaption></figure>`);
   }
+  const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
   const note = document.querySelector(".art-now");
   if (note)
     note.innerHTML = `The outline of the mountain is the length of the day in Sapporo, from the March equinox to the September one. <b>Today</b>, <span>${hm(hours(RECIFE, today))}</span> in Recife and <span>${hm(hours(SAPPORO, today))}</span> in Sapporo.`;

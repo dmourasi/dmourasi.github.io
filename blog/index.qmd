@@ -1,6 +1,6 @@
 ---
 pagetitle: "Blog | Daniel Moura"
-description: "Notas de trabalho sobre estatística, biologia e meio ambiente."
+description: "Notas de um biólogo sobre ciência, tecnologia e produtividade."
 lang: pt
 image: assets/card.png
 image-alt: "Desenho em tinta de uma serra com um sol alaranjado atrás, um mandacaru e um pequeno vaqueiro."

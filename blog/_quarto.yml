@@ -24,7 +24,7 @@ lang: en
 website:
   title: "Daniel Moura"
   site-url: https://blog.dmoura.tech
-  description: "Notas de trabalho sobre estatística, biologia e meio ambiente."
+  description: "Notas de um biólogo sobre ciência, tecnologia e produtividade."
   favicon: assets/favicon.svg
   open-graph: true
   twitter-card: true

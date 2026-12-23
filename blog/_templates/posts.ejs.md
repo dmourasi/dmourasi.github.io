@@ -22,7 +22,7 @@ const [lead, ...rest] = items;
 <header class="opening home-lead has-art">
   <div class="art" data-art="mountain" role="img" aria-label="Desenho em tinta de uma serra na névoa, com um sol alaranjado atrás, um mandacaru e um pequeno vaqueiro a cavalo." data-label-en="Ink drawing of a mountain in the mist with an orange sun behind it, a mandacaru cactus and a small rider on horseback."></div>
   <div class="wrap lead-text<% if (lead.ink) { %> with-figure<% } %>">
-    <h1 class="blog-name"><%= t("Notas de trabalho sobre estatística, biologia e meio ambiente", "Working notes on statistics, biology and the environment") %></h1>
+    <h1 class="blog-name"><%= t("Notas de um biólogo sobre ciência, tecnologia e produtividade", "A biologist’s notes on science, technology and productivity") %></h1>
     <% if (lead.ink) { %><div class="lead-figure"><%= ink(lead) %></div><% } %>
     <h2 class="no-anchor display"><%= link(lead) %></h2>
     <div class="lead-more">

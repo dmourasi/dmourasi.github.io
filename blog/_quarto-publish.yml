@@ -2,6 +2,6 @@
 project:
   output-dir: _publish
   resources:
-    - CNAME   # endereço do blog no GitHub Pages
+    - /CNAME   # endereço do blog no GitHub Pages
 website:
   draft-mode: gone

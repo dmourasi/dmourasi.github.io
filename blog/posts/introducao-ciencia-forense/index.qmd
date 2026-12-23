@@ -6,6 +6,10 @@ description-en: "The case of Jennifer Thompson shows why a witness's memory is n
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um olho aberto, com a íris alaranjada que some embaixo."
+image-alt-en: "Ink drawing of an open eye with an orange iris that fades towards the bottom."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

@@ -12,6 +12,8 @@ project:
   resources:
     - "/posts/**/plate*.png"
     - "/posts/**/card.png"
+    - "/posts/**/ink*.webp"
+    - "/assets/card.png"
     - "/assets/*.js"
     - "/assets/photo.jpg"
     - "/assets/mark*.svg"

@@ -6,6 +6,10 @@ description-en: "Mites get where insects cannot, and they can help estimate the 
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um ácaro visto por uma lupa; no chão, ele é só um ponto alaranjado."
+image-alt-en: "Ink drawing of a mite seen through a magnifying glass; on the ground it is only an orange dot."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

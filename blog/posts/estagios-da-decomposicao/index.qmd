@@ -6,6 +6,10 @@ description-en: "The six stages Payne described in 1965, and how they help estim
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de uma caveira de boi no chão, com capim em volta e um sol alaranjado entre os chifres."
+image-alt-en: "Ink drawing of an ox skull on the ground with grass around it and an orange sun between the horns."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

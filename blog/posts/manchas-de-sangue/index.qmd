@@ -6,6 +6,10 @@ description-en: "The shape of a stain holds the angle and the origin of the drop
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de manchas alongadas cujos eixos voltam a um mesmo ponto, um círculo alaranjado."
+image-alt-en: "Ink drawing of elongated stains whose axes lead back to one point, an orange circle."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

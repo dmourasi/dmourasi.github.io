@@ -1,6 +1,6 @@
 <%
 // O primeiro post abre a página, sob a faixa da serra em tinta; os demais vêm em grade e a jurema do mês fica no chão do rodapé.
-// `art` no cabeçalho do post escolhe a ilustração de assets/home-art.js. Sem `art` ou sem JavaScript, entra a prancha.
+// `ink: true` mostra a imagem principal do post (ink.webp, feita por _art/render.mjs). Nos posts de teste, `art` no cabeçalho do post escolhe a ilustração de assets/home-art.js. Sem `art` ou sem JavaScript, entra a prancha.
 const dir = (item) => item.path.replace(/\\/g, "/").replace(/^\//, "").replace(/[^/]*$/, "");
 // Cada texto sai em português e em inglês; styles/base.scss mostra um deles e assets/lang.js troca. Sem JavaScript, português.
 const t = (pt, en) => pt === en ? pt : `<span class="tr" lang="pt">${pt}</span><span class="tr" lang="en">${en}</span>`;
@@ -39,6 +39,10 @@ const [lead, ...rest] = items;
       <div class="art" data-art="<%- item.art %>" role="img" aria-label="<%- item["image-alt"] %>"></div>
       <div class="art-still"><img class="only-light" src="<%- dir(item) %>plate.png" alt="<%- item["image-alt"] %>" loading="lazy"><img class="only-dark" src="<%- dir(item) %>plate-dark.png" alt="<%- item["image-alt"] %>" loading="lazy"></div>
     </div><% } %>
+    <% if (item.ink) { %><div class="row-figure"><%
+      for (const [l, alt] of [["pt", item["image-alt"]], ["en", item["image-alt-en"]]]) for (const [mode, file] of [["light", "ink"], ["dark", "ink-dark"]]) {
+      %><img class="tr ink only-<%- mode %>" lang="<%- l %>" src="<%- dir(item) + file %>.webp" width="1200" height="900" alt="<%- alt %>" loading="lazy"><%
+    } %></div><% } %>
     <div class="row-text">
       <h3 class="no-anchor"><%= link(item) %></h3>
       <p class="summary"><%= summary(item) %></p>

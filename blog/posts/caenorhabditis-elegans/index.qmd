@@ -6,6 +6,10 @@ description-en: "Not the rat, nor the mouse. It is a free-living worm from the s
 translation: en.html
 translation-label: "Read in English"
 date: 2025-05-23
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um verme fino e curvo, com uma fileira de ovos no corpo, em volta de um sol alaranjado."
+image-alt-en: "Ink drawing of a slender curved worm with a row of eggs in its body, bending around an orange sun."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

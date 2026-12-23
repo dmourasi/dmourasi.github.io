@@ -6,6 +6,10 @@ description-en: "An essay by Florian Markowetz: computational thinking and metho
 translation: https://doi.org/10.1371/journal.pbio.2002050
 translation-label: "Read the original in English"
 date: 2024-11-03
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de uma dupla hélice com degraus inteiros e partidos, como uns e zeros, e um deles alaranjado."
+image-alt-en: "Ink drawing of a double helix with whole and broken rungs, like ones and zeros, one of them orange."
 author: "Florian Markowetz"
 citation: false
 lang: pt

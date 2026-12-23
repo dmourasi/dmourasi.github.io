@@ -6,6 +6,10 @@ description-en: "The advice is common, but studies of fatty acids in wounds are 
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um girassol, com uma gota de óleo alaranjada ao lado."
+image-alt-en: "Ink drawing of a sunflower with an orange drop of oil beside it."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

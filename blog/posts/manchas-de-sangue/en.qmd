@@ -2,6 +2,9 @@
 title: "Bloodstain patterns: the basic principles of forensic hematology"
 description: "The shape of a stain holds the angle and the origin of the drop. Reading it takes more physics and trigonometry than biology."
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of elongated stains whose axes lead back to one point, an orange circle."
 lang: en
 related: [introducao-ciencia-forense, estagios-da-decomposicao]
 translation: index.html

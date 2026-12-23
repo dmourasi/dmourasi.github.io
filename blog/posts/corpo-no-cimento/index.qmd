@@ -6,6 +6,10 @@ description-en: "Three real cases and one experiment show that concrete hides th
 translation: en.html
 translation-label: "Read in English"
 date: 2024-11-19
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um bloco de concreto rachado com uma impressão digital alaranjada na face."
+image-alt-en: "Ink drawing of a cracked concrete block with an orange fingerprint on its face."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

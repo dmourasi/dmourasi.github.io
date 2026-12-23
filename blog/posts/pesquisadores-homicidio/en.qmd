@@ -2,6 +2,9 @@
 title: "Researchers help investigate a suspected homicide"
 description: "In Switzerland, mites, nematodes and other soil organisms helped estimate how long a body had been in the forest."
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a person crouching in a forest beside a small orange flag, with worms and mites in the soil below."
 lang: en
 related: [acarologia-forense, entomologia-forense]
 translation: index.html

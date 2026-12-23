@@ -1,6 +1,6 @@
 $if(home)$
 $else$
-<header id="title-block-header" class="quarto-title-block default opening post-opening$if(plate)$ with-plate$endif$$if(hero)$ with-hero$endif$"$if(hero)$ data-figure="$hero$"$endif$>
+<header id="title-block-header" class="quarto-title-block default opening post-opening$if(plate)$ with-plate$endif$$if(ink)$ with-plate$endif$$if(hero)$ with-hero$endif$"$if(hero)$ data-figure="$hero$"$endif$>
   <div class="wrap opening-text">
     <div>
       <h1 class="title display">$title$</h1>
@@ -9,6 +9,7 @@ $else$
       $if(translation)$<p class="translation"><a href="$translation$">$translation-label$</a></p>$endif$
     </div>
     $if(hero)$<div class="field-read"></div>$endif$
+    $if(ink)$<img class="opening-plate only-light" src="ink.webp" width="1200" height="900" alt="$image-alt$"><img class="opening-plate only-dark" src="ink-dark.webp" width="1200" height="900" alt="$image-alt$">$endif$
     $if(plate)$<picture class="only-light"><source media="(max-width: 767px)" srcset="plate-narrow.png"><img class="opening-plate" src="$plate$" alt="$image-alt$"></picture><picture class="only-dark"><source media="(max-width: 767px)" srcset="plate-narrow-dark.png"><img class="opening-plate" src="plate-dark.png" alt="$image-alt$"></picture>$endif$
   </div>
   $if(hero)$<div class="field-plot"><img src="card.png" alt="$image-alt$"></div>

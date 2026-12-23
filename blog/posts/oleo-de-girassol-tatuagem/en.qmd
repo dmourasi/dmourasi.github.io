@@ -2,6 +2,9 @@
 title: "Does sunflower oil help tattoos heal better?"
 description: "The advice is common, but studies of fatty acids in wounds are few and have flaws in their methods."
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a sunflower with an orange drop of oil beside it."
 lang: en
 translation: index.html
 translation-label: "Ler em português"

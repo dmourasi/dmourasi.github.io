@@ -2,6 +2,9 @@
 title: "The stages of decomposition and why they matter in forensics"
 description: "The six stages Payne described in 1965, and how they help estimate the postmortem interval."
 date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Ink drawing of an ox skull on the ground with grass around it and an orange sun between the horns."
 lang: en
 related: [entomologia-forense, corpo-no-cimento]
 translation: index.html

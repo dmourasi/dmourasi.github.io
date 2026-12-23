@@ -2,6 +2,9 @@
 title: "Introduction to forensic science"
 description: "The case of Jennifer Thompson shows why a witness's memory is not enough."
 date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Ink drawing of an open eye with an orange iris that fades towards the bottom."
 lang: en
 related: [estagios-da-decomposicao, manchas-de-sangue]
 translation: index.html

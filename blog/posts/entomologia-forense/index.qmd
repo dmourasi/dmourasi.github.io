@@ -6,6 +6,10 @@ description-en: "How flies and beetles help estimate the time since death and te
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de uma foice com três moscas por perto; a que pousou na lâmina é alaranjada."
+image-alt-en: "Ink drawing of a sickle with three flies around it; the one on the blade is orange."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

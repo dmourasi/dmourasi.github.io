@@ -2,6 +2,9 @@
 title: "Forensic entomology"
 description: "How flies and beetles help estimate the time since death and tell what happened to a body."
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a sickle with three flies around it; the one on the blade is orange."
 lang: en
 related: [estagios-da-decomposicao, acarologia-forense]
 translation: index.html

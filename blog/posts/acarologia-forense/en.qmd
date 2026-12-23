@@ -2,6 +2,9 @@
 title: "Forensic acarology: when insects are not the evidence"
 description: "Mites get where insects cannot, and they can help estimate the time since death."
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a mite seen through a magnifying glass; on the ground it is only an orange dot."
 lang: en
 related: [entomologia-forense, pesquisadores-homicidio]
 translation: index.html

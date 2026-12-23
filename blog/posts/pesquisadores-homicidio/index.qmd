@@ -6,6 +6,10 @@ description-en: "In Switzerland, mites, nematodes and other soil organisms helpe
 translation: en.html
 translation-label: "Read in English"
 date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de uma pessoa agachada na floresta ao lado de uma bandeirinha alaranjada; no solo, vermes e ácaros."
+image-alt-en: "Ink drawing of a person crouching in a forest beside a small orange flag, with worms and mites in the soil below."
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

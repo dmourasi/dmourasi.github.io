@@ -2,6 +2,9 @@
 title: "Which animal does science understand best?"
 description: "Not the rat, nor the mouse. It is a free-living worm from the same phylum as intestinal roundworms."
 date: 2025-05-23
+ink: true
+image: card.png
+image-alt: "Ink drawing of a slender curved worm with a row of eggs in its body, bending around an orange sun."
 lang: en
 related: [pesquisadores-homicidio, acarologia-forense]
 translation: index.html

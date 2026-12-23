@@ -25,9 +25,9 @@ Hiding a body in concrete may look like an effective strategy, but it has severa
 
 ### Case 1: The skeleton under the sidewalk in Los Angeles
 
-In Los Angeles, workers found a person's skeleton under a sidewalk. The experts took great care in examining the remains to obtain as much information as possible, and even tried to preserve the "concrete grave" itself. They used archeological excavation practices and found a grave at least 50 centimeters below the surface. Under the sidewalk there was a layer of dirt and then the concrete, with the body lying on its back, arms crossed.
+In Los Angeles, workers found a person's skeleton under a sidewalk [@toms2008]. The experts took great care in examining the remains to obtain as much information as possible, and even tried to preserve the "concrete grave" itself. They used archeological excavation practices and found a grave at least 50 centimeters below the surface. Under the sidewalk there was a layer of dirt and then the concrete, with the body lying on its back, arms crossed.
 
-From the position in which the clothes were preserved, it was possible to describe how the concrete had been poured over the body, onto the chest. A metal detector was used to search carefully for potential evidence, along with a manual search, which found a cigarette pack. The pack was worn, but it could still be reconstructed, revealing the brand, color and other printed information. It was identified as a Liggett & Myers Menthol Long, distributed as a marketing test from March 1974 to March 1975. This already gave a time window for when the body was hidden.
+From the position in which the clothes were preserved, it was possible to describe how the concrete had been poured over the body, onto the chest. A metal detector was used to search carefully for potential evidence, along with a manual search, which found a cigarette pack. The pack was worn, but it could still be reconstructed, revealing the brand, color and other printed information. It was identified as a Liggett & Myers Menthol Long, distributed as a marketing test from March 1974 to March 1975 [@toms2008]. This already gave a time window for when the body was hidden.
 
 The concrete was also examined in detail and found to have a fine texture. The experts filled it with silicone to reconstruct the victim's hand and face. The face went to a forensic artist, who made a portrait for the press, and the hand was used to obtain fingerprints. Both succeeded in identifying the victim.
 
@@ -35,13 +35,13 @@ The concrete was also examined in detail and found to have a fine texture. The e
 
 The autopsy found more than 30 marks from a sharp instrument on the skull, which suggests that a knife was used. This was confirmed by the tip of the blade, found on an X-ray. The evidence confirms that the death was a homicide.
 
-The suspect was the person who owned the house in 1974. A neighbor confirmed that this same person had laid the sidewalk, and the victim had been living with the suspect that year.
+The suspect was the person who owned the house in 1974. A neighbor confirmed that this same person had laid the sidewalk, and the victim had been living with the suspect that year [@toms2008].
 
 ![The victim's skull with visible marks, indicated by the arrows, caused by a sharp object.](foto-2.jpg){fig-alt="Side of a skull with arrows pointing to small perforations."}
 
 ### Case 2: The child in the concrete-filled trash can
 
-The second case was an 8-year-old girl. The body was found because the victim's uncle told the police that it had been placed in a trash can and covered with concrete. The can held around 130 liters of cement, weighed around 200 kg and was at the back of the home of the victim's aunt.
+The second case was an 8-year-old girl [@toms2008]. The body was found because the victim's uncle told the police that it had been placed in a trash can and covered with concrete. The can held around 130 liters of cement, weighed around 200 kg and was at the back of the home of the victim's aunt.
 
 With a fluoroscope, a device that uses X-rays, it was possible to see the position of the body, which had been placed upside down when the can was already partially filled with trash. The same equipment also showed a healed fracture in the left hand. The examination of the body found hemorrhage and edema under the scalp, bruises and hemorrhages on the face, a puncture wound on the back of the head, cigarette burns, lacerations made after death (probably from moving the body) and wrinkled palms from exposure to a wet environment.
 
@@ -55,13 +55,13 @@ With a fluoroscope, a device that uses X-rays, it was possible to see the positi
 </details>
 ```
 
-Despite these signs of torture, the cause of death was established by the toxicology tests, which found high levels of ethanol and desipramine (a drug for depression) in the blood, the liver and the stomach contents. Battered child syndrome and asphyxia were listed as contributing conditions.
+Despite these signs of torture, the cause of death was established by the toxicology tests, which found high levels of ethanol and desipramine (a drug for depression) in the blood, the liver and the stomach contents. Battered child syndrome and asphyxia were listed as contributing conditions [@toms2008].
 
 The victim's aunt and uncle admitted that they used to confine the child as punishment and said they found her dead in the closet, apparently from an overdose of pills and alcohol, and that this was why they tried to hide the body.
 
 ### Case 3: The woman in the concrete block
 
-The third case was a 33-year-old woman found in a cellar, set in concrete in what looked like a bench. The body, four months after death, was located with the help of a sniffer dog. The victim had moved into the house after a stroke and was in the care of her ex-boyfriend and his current wife. The two women were often in conflict, and the wife ended up killing her by suffocation in the bedroom, which the husband had also demanded as a proof of love. The body was wrapped in plastic film and adhesive tape before being set in concrete.
+The third case was a 33-year-old woman found in a cellar, set in concrete in what looked like a bench [@preuss2006]. The body, four months after death, was located with the help of a sniffer dog. The victim had moved into the house after a stroke and was in the care of her ex-boyfriend and his current wife. The two women were often in conflict, and the wife ended up killing her by suffocation in the bedroom, which the husband had also demanded as a proof of love. The body was wrapped in plastic film and adhesive tape before being set in concrete.
 
 ![Concrete block used to hide the victim's body after the murder committed by her ex-boyfriend and his current wife.](foto-5.jpg){fig-alt="Rectangular concrete block against a stone wall."}
 
@@ -69,18 +69,12 @@ The third case was a 33-year-old woman found in a cellar, set in concrete in wha
 
 Besides the cases reported by specialists, there are also experiments designed to understand how a body decomposes when it is hidden in cement.
 
-An Italian study of pig carcasses buried in cement explored macroscopic and microscopic changes in tissue. It used four pigs that had died of natural causes, placed in cement blocks and examined after 1, 2, 3 and 6 months. Piglets were chosen for their anatomical similarity to humans and for their practical size. The methods included macroscopic and histological analyses of tissue changes, documenting phases of decomposition such as early putrefaction, mummification and the formation of adipocere (from the process of saponification).
+An Italian study of pig carcasses buried in cement explored macroscopic and microscopic changes in tissue [@gibelli2013]. It used four pigs that had died of natural causes, placed in cement blocks and examined after 1, 2, 3 and 6 months. Piglets were chosen for their anatomical similarity to humans and for their practical size. The methods included macroscopic and histological analyses of tissue changes, documenting phases of decomposition such as early putrefaction, mummification and the formation of adipocere (from the process of saponification).
 
-The macroscopic results indicated that decomposition in cement starts quickly, but that cement seems to slow the process in the long run. In the sixth month there was significant preservation of tissue through the formation of adipocere, especially in areas rich in fat. The histological analyses showed that some structures, such as the dermis, could still be identified after months, which suggests that cement delays histological changes compared with other environments.
+The macroscopic results indicated that decomposition in cement starts quickly, but that cement seems to slow the process in the long run. In the sixth month there was significant preservation of tissue through the formation of adipocere, especially in areas rich in fat. The histological analyses showed that some structures, such as the dermis, could still be identified after months, which suggests that cement delays histological changes compared with other environments [@gibelli2013].
 
-The authors stressed that cement has unique properties that influence decomposition, such as preserving tissue and forming adipocere. In contrast with other studies, the results show that cement can preserve histological patterns that are useful for forensic analysis even after long periods. This reinforces the importance of histological analysis even in advanced cases of decomposition.
+The authors stressed that cement has unique properties that influence decomposition, such as preserving tissue and forming adipocere. In contrast with other studies, the results show that cement can preserve histological patterns that are useful for forensic analysis even after long periods [@gibelli2013]. This reinforces the importance of histological analysis even in advanced cases of decomposition.
 
 ## Final remarks
 
-Based on these cases and on the experiment, we can see that setting a body in cement delays decomposition and preserves many details that are extremely useful for investigation and forensic analysis. It is also possible to locate the body through an investigation. Of course, these points can vary with the technique used and the depth at which the body is buried, but they also vary for a body buried in soil.
-
-## References
-
-1. PREUß, J.; STREHLER, M.; DRESSLER, J.; RIßE, M.; ANDERS, S.; MADEA, B. **Dumping after homicide using setting in concrete and/or sealing with bricks—Six case reports**. *Forensic Science International*, v. 159, p. 55-60, 2006. DOI: 10.1016/j.forsciint.2005.09.010.
-2. TOMS, C.; ROGERS, C. B.; SATHYAVAGISWARAN, L. **Investigation of homicides interred in concrete—The Los Angeles experience**. *Journal of Forensic Sciences*, v. 53, n. 1, p. 203-207, 2008. DOI: 10.1111/j.1556-4029.2007.00600.x.
-3. GIBELLI, D.; DI GIANCAMILLO, A.; TABORELLI, A.; PORTA, D.; ANDREOLA, S.; FERRO, F.; VITARI, F.; DOMENEGHINI, C.; GRANDI, M.; CATTANEO, C. **Burial of piglet carcasses in cement: A study of macroscopic and microscopic alterations on an animal model**. *American Journal of Forensic Medicine and Pathology*, v. 34, n. 1, p. 43-49, 2013. DOI: 10.1097/PAF.0b013e31827a0594.
+Based on these cases and on the experiment, we can see that setting a body in cement delays decomposition and preserves many details that are extremely useful for investigation and forensic analysis [@gibelli2013; @toms2008]. It is also possible to locate the body through an investigation. Of course, these points can vary with the technique used and the depth at which the body is buried, but they also vary for a body buried in soil.

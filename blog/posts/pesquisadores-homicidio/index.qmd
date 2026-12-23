@@ -18,7 +18,7 @@ related: [acarologia-forense, entomologia-forense]
 
 Restos mortais humanos foram encontrados em uma região da Suíça. Esse tipo de caso tende a ser de difícil investigação devido às informações escassas da cena, inclusive para estimar o tempo desde a morte.
 
-Um artigo publicado no mês de janeiro na *Scientific Reports* por pesquisadores da Universidade de Reading, na Inglaterra, e da Universidade de Neuchâtel, na Suíça, estudou o solo e outros organismos presentes nesse local.
+Um artigo publicado no mês de janeiro na *Scientific Reports* por pesquisadores da Universidade de Reading, na Inglaterra, e da Universidade de Neuchâtel, na Suíça, estudou o solo e outros organismos presentes nesse local [@szelecz2018].
 
 No solo de um corpo em decomposição podemos encontrar diversos organismos se alimentando desse processo, como bactérias, fungos, nematoides, ácaros, moscas, besouros e diversos outros eucariotos microscópicos. O grupo de especialistas analisou somente microrganismos. Eles acreditam que só olhando para esses componentes biológicos é possível obter informações que irão conduzir às investigações criminais.
 
@@ -26,18 +26,14 @@ No solo de um corpo em decomposição podemos encontrar diversos organismos se a
 
 O corpo foi localizado em uma floresta no interior do país, sua decomposição estava tão avançada que somente ossos, cabelos e pele estavam presentes. Poucos ou quase nenhum dos insetos são encontrados nesse estágio, o que torna difícil para os investigadores determinar quando o indivíduo morreu. Por isso, a equipe passou a analisar o solo e entender como era a comunidade que está vivendo sob o corpo e comparando com a diversidade local.
 
-Ossos e cabelos foram coletados para análise de DNA e análise morfológica. Foi revelado que o indivíduo era do sexo masculino com idade aproximada de 18-25 anos de idade, também existiam sinais de queimadura nos ossos, principalmente nas pernas e braços.
+Ossos e cabelos foram coletados para análise de DNA e análise morfológica. Foi revelado que o indivíduo era do sexo masculino com idade aproximada de 18-25 anos de idade, também existiam sinais de queimadura nos ossos, principalmente nas pernas e braços [@szelecz2018].
 
-Uma maior densidade de nematoides foi encontrada sob a parte superior do corpo em comparação com as amostras de solo distantes da ilha de decomposição. A diversidade de famílias também foi diferente, com uma menor diversidade do que a floresta e com os principais grupos presentes sendo bacterívoros. Nematoides são excelentes bioindicadores de estresse ambiental. Com o aumento das bactérias, os vermes bacterívoros aumentam seguindo o modelo predador-presa e os nematoides predadores diminuem, pois são sensíveis a alterações ambientais.
+Uma maior densidade de nematoides foi encontrada sob a parte superior do corpo em comparação com as amostras de solo distantes da ilha de decomposição. A diversidade de famílias também foi diferente, com uma menor diversidade do que a floresta e com os principais grupos presentes sendo bacterívoros. Nematoides são excelentes bioindicadores de estresse ambiental. Com o aumento das bactérias, os vermes bacterívoros aumentam seguindo o modelo predador-presa e os nematoides predadores diminuem, pois são sensíveis a alterações ambientais [@szelecz2018].
 
 ![Larva do ácaro *Sancassania berlesei* encontrado na parte superior dos restos mortais que auxiliou na investigação.](foto-2.jpg){fig-alt="Ácaro translúcido visto ao microscópio, com escala de 200 micrômetros."}
 
-Uma diversidade de ácaros foi encontrada no cadáver, os quais não pertencem à diversidade da floresta. Eles são associados a fazendas de aves e porcos e pouco frequentes em áreas agrícolas de cereais. Esta mesma fauna indicou pelo seu desenvolvimento que o corpo esteve escondido por um determinado tempo em algum local úmido, talvez coberto por algum saco, roupas ou mesmo dentro de algum container.
+Uma diversidade de ácaros foi encontrada no cadáver, os quais não pertencem à diversidade da floresta. Eles são associados a fazendas de aves e porcos e pouco frequentes em áreas agrícolas de cereais. Esta mesma fauna indicou pelo seu desenvolvimento que o corpo esteve escondido por um determinado tempo em algum local úmido, talvez coberto por algum saco, roupas ou mesmo dentro de algum container [@szelecz2018].
 
-Através dos microeucariotos, ácaros e nematoides, o intervalo de tempo do transporte do corpo para a floresta foi estimado em torno de um ano. Traços de queimadura indicaram uma tentativa de queimar o corpo no local.
+Através dos microeucariotos, ácaros e nematoides, o intervalo de tempo do transporte do corpo para a floresta foi estimado em torno de um ano [@szelecz2018]. Traços de queimadura indicaram uma tentativa de queimar o corpo no local.
 
-A análise com o banco de dados da Suíça identificou a vítima, a qual estava desaparecida há 22 meses até o encontro do corpo, suportando os dados encontrados na pesquisa. Todas as informações obtidas auxiliaram as investigações da polícia suíça.
-
-## Referência
-
-- Szelecz, I., Lösch, S., Seppey, C.V.W., Lara, E., Singer, D., Sorge, F., Tschui, J., Perotti, M.A. & Mitchell, E.A.D. (2018). Comparative analysis of bones, mites, soil chemistry, nematodes and soil micro-eukaryotes from a suspected homicide to estimate the post-mortem interval. *Scientifc Reports* 8, v25.
+A análise com o banco de dados da Suíça identificou a vítima, a qual estava desaparecida há 22 meses até o encontro do corpo, suportando os dados encontrados na pesquisa [@szelecz2018]. Todas as informações obtidas auxiliaram as investigações da polícia suíça.

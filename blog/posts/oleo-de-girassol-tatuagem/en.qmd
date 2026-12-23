@@ -14,17 +14,17 @@ You have probably heard this advice from your tattoo artist or from a friend who
 
 Sunflower oil contains fatty acids, compounds that animals do not synthesize, which is why they matter in the diet, especially in ours, as human beings.
 
-They help build biological membranes, are precursors of messengers inside the cell and contribute to immunity and inflammatory processes. But that is when we eat them, not when we apply them to the skin. Since tattooing wounds the skin and triggers inflammation, we will use studies on these topics to understand the question. Research on applying fatty acids to inflammation and healing began in the 1970s.
+They help build biological membranes, are precursors of messengers inside the cell and contribute to immunity and inflammatory processes. But that is when we eat them, not when we apply them to the skin. Since tattooing wounds the skin and triggers inflammation [@serup2017], we will use studies on these topics to understand the question. Research on applying fatty acids to inflammation and healing began in the 1970s.
 
 ![Main products that contain fatty acids, including nuts and oils.](foto-1.jpg){fig-alt="Salmon, walnuts, almonds, seeds, capsules and a bottle of oil."}
 
-Despite all this time, there are few studies of their use in healing and almost none in humans. Reviews show that these studies have flawed methods, with no control over the dose, the components of the product tested or the experimental design.
+Despite all this time, there are few studies of their use in healing and almost none in humans. Reviews show that these studies have flawed methods, with no control over the dose, the components of the product tested or the experimental design [@ferreira2012; @manhezi2008; @pieper2003].
 
-The evidence for the effectiveness of the oil and of fatty acids is therefore weak, and there is no scientific basis for recommending topical use in humans. A randomized controlled trial in humans is still needed to understand the real effect on wounds.
+The evidence for the effectiveness of the oil and of fatty acids is therefore weak, and there is no scientific basis for recommending topical use in humans. A randomized controlled trial in humans is still needed to understand the real effect on wounds [@ferreira2012].
 
 ![Review article on the use of fatty acids in wounds.](foto-2.png){fig-alt="Title and authors of a Portuguese-language article: Use of fatty acids in the treatment of wounds: an integrative review of the national literature."}
 
-There are also studies that show no improvement in healing with these acids, alone or combined, which may suggest that this line of research has low potential. Cochrane says there is no evidence for diets based on these compounds for people with eczema.
+There are also studies that show no improvement in healing with these acids, alone or combined, which may suggest that this line of research has low potential. Cochrane says there is no evidence for diets based on these compounds for people with eczema [@bathhextall2012].
 
 ![Authors' conclusions from the Cochrane review on supplements in eczema.](foto-3.png){fig-alt="Authors' conclusions: there is no convincing evidence of the benefit of dietary supplements in eczema."}
 
@@ -34,9 +34,6 @@ There is no convincing evidence of the benefit of dietary supplements in eczema,
 
 "But a lack of evidence does not mean it doesn't work!" True, but it is not a good idea to recommend products without knowing their effects and risks. Some authors say there are no contraindications, but applying these oils can clog the pores, which leads to inflammation of the skin.
 
-## References
+## Further reading
 
-- Baranska, Anna, et al. “Unveiling Skin Macrophage Dynamics Explains Both Tattoo Persistence and Strenuous Removal.” *Journal of Experimental Medicine*, vol. 215, no. 4, 2 Apr. 2018, pp. 1115–1133, rupress.org/jem/article/215/4/1115/42419/Unveiling-skin-macrophage-dynamics-explains-both, https://doi.org/10.1084/jem.20171608.
-- Manhezi, Andreza Cano, et al. “Utilização de Ácidos Graxos Essenciais No Tratamento de Feridas.” *Revista Brasileira de Enfermagem*, vol. 61, no. 5, Oct. 2008, pp. 620–628, https://doi.org/10.1590/s0034-71672008000500015.
-- Pieper, Barbara, and Maria Helena Larcher Caliri. “Nontraditional Wound Care: A Review of the Evidence for the Use of Sugar, Papaya/Papain, and Fatty Acids.” *Journal of WOCN*, vol. 30, no. 4, 1 July 2003, pp. 175–183, www.sciencedirect.com/science/article/abs/pii/S1071575403002146, https://doi.org/10.1067/mjw.2003.131. Accessed 2 July 2023.
-- Serup, Jørgen. “Medical Treatment of Tattoo Complications.” *Karger.com*, 10 Mar. 2017, karger.com/books/book/143/chapter-abstract/5080536/Medical-Treatment-of-Tattoo-Complications?redirectedFrom=fulltext, https://doi.org/10.1159/000450804.
+Baranska, A. *et al.* (2018). [Unveiling skin macrophage dynamics explains both tattoo persistence and strenuous removal](https://doi.org/10.1084/jem.20171608). *Journal of Experimental Medicine* 215(4), 1115–1133.

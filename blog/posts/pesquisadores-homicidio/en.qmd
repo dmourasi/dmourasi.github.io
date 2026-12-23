@@ -13,7 +13,7 @@ translation-label: "Ler em português"
 
 Human remains were found in a region of Switzerland. This kind of case tends to be hard to investigate because the scene offers so little information, including for estimating the time of death.
 
-In an article published in January in *Scientific Reports*, researchers from the University of Reading, in England, and the University of Neuchâtel, in Switzerland, studied the soil and other organisms present at the site.
+In an article published in January in *Scientific Reports*, researchers from the University of Reading, in England, and the University of Neuchâtel, in Switzerland, studied the soil and other organisms present at the site [@szelecz2018].
 
 In the soil under a decomposing body we can find many organisms feeding on the process, such as bacteria, fungi, nematodes, mites, flies, beetles and various microscopic eukaryotes. This group of specialists analyzed only microorganisms. They believe that looking at these biological components alone can yield information to guide criminal investigations.
 
@@ -21,18 +21,14 @@ In the soil under a decomposing body we can find many organisms feeding on the p
 
 The body was found in a forest in the interior of the country, so decomposed that only bones, hair and skin were present. Few or almost no insects are found at this stage, which makes it hard for investigators to determine when the person died. The team therefore analyzed the soil to understand the community living under the body and compare it with the local diversity.
 
-Bones and hair were collected for DNA and morphological analysis. They revealed that the person was male and about 18 to 25 years old. There were also signs of burning on the bones, mainly on the legs and arms.
+Bones and hair were collected for DNA and morphological analysis. They revealed that the person was male and about 18 to 25 years old. There were also signs of burning on the bones, mainly on the legs and arms [@szelecz2018].
 
-A higher density of nematodes was found under the upper part of the body than in soil samples taken away from the decomposition island. The diversity of families was also different, lower than in the forest and with bacterial feeders as the main groups. Nematodes are excellent bioindicators of environmental stress. As bacteria increase, bacteria-feeding worms increase too, following the predator-prey model, while predatory nematodes decrease because they are sensitive to environmental change.
+A higher density of nematodes was found under the upper part of the body than in soil samples taken away from the decomposition island. The diversity of families was also different, lower than in the forest and with bacterial feeders as the main groups. Nematodes are excellent bioindicators of environmental stress. As bacteria increase, bacteria-feeding worms increase too, following the predator-prey model, while predatory nematodes decrease because they are sensitive to environmental change [@szelecz2018].
 
 ![Larva of the mite *Sancassania berlesei*, found on the upper part of the remains, which helped the investigation.](foto-2.jpg){fig-alt="Translucent mite seen under a microscope, with a 200-micrometer scale bar."}
 
-Several kinds of mites that do not belong to the forest fauna were found on the body. They are associated with poultry and pig farms and are uncommon in cereal-growing areas. Their development also indicated that the body had been hidden for some time in a humid place, perhaps covered by a bag or clothes, or even inside a container.
+Several kinds of mites that do not belong to the forest fauna were found on the body. They are associated with poultry and pig farms and are uncommon in cereal-growing areas. Their development also indicated that the body had been hidden for some time in a humid place, perhaps covered by a bag or clothes, or even inside a container [@szelecz2018].
 
-From the microeukaryotes, mites and nematodes, the time since the body was moved to the forest was estimated at around one year. Traces of burning indicated an attempt to burn the body on site.
+From the microeukaryotes, mites and nematodes, the time since the body was moved to the forest was estimated at around one year [@szelecz2018]. Traces of burning indicated an attempt to burn the body on site.
 
-A search in the Swiss database identified the victim, who had been missing for 22 months when the body was found, which supports the findings of the research. All the information obtained helped the Swiss police in their investigation.
-
-## Reference
-
-- Szelecz, I., Lösch, S., Seppey, C.V.W., Lara, E., Singer, D., Sorge, F., Tschui, J., Perotti, M.A. & Mitchell, E.A.D. (2018). Comparative analysis of bones, mites, soil chemistry, nematodes and soil micro-eukaryotes from a suspected homicide to estimate the post-mortem interval. *Scientifc Reports* 8, v25.
+A search in the Swiss database identified the victim, who had been missing for 22 months when the body was found, which supports the findings of the research [@szelecz2018]. All the information obtained helped the Swiss police in their investigation.

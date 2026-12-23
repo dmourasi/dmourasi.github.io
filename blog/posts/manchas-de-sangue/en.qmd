@@ -17,21 +17,21 @@ Can you tell what the bloodstains above indicate?
 
 When a crime scene is analyzed, especially in violent crimes involving assault or homicide, it is common to find blood scattered around the place. Its distribution follows patterns set by where the drops were thrown from. These dynamics tell a story for the forensic expert to interpret.
 
-Understanding how drops and stains of blood form takes much more physics and trigonometry than biology or chemistry. One of the first features to be analyzed is the diameter of the stain. In a perpendicular drip, that is, at 90° to the ground, it is directly related to the height of the fall (and to the amount of blood). This comes from the conservation of **mechanical energy**: the longer the fall, the greater the potential energy and, consequently, the larger the diameter of the stain. We must keep in mind, however, that this relationship is not linear.
+Understanding how drops and stains of blood form takes much more physics and trigonometry than biology or chemistry. One of the first features to be analyzed is the diameter of the stain. In a perpendicular drip, that is, at 90° to the ground, it is directly related to the height of the fall (and to the amount of blood). This comes from the conservation of **mechanical energy**: the longer the fall, the greater the potential energy and, consequently, the larger the diameter of the stain. We must keep in mind, however, that this relationship is not linear [@adam2012; @james2009].
 
-Another detail we can notice after the impact, as the energy of the drop dissipates, is the formation of crowns at the edge and sometimes of spiny projections (spines). Satellite drops form as energy dissipates during the impact and tend to lie convergent to the main stain. These features are evidence of the speed of the impact and of the height.
+Another detail we can notice after the impact, as the energy of the drop dissipates, is the formation of crowns at the edge and sometimes of spiny projections (spines). Satellite drops form as energy dissipates during the impact and tend to lie convergent to the main stain. These features are evidence of the speed of the impact and of the height [@adam2012].
 
 ![On the left, a crowned drop; on the right, a drop with spines. Both fell freely along a perpendicular path.](foto-2.png){fig-alt="Two round drops seen from above: one with a wavy edge, the other with thin points all around."}
 
-When the path was straight, it is easy to identify the direction of convergence, because of the direct relationship between height and diameter. Although a drop of blood is spherical in flight, when the angle varies it takes on an oval shape on impact. The anatomy of this stain has two parts, called the **head** and the **tail**. The head is the main part of the mark, with an oval shape, and the tail has an irregular shape that shows the direction of travel. The deformation of the head and the tail varies with the angle of impact: in general, the smaller the angle, the more elongated the shape. Knowing the direction of the drop, we can reconstruct its two-dimensional path back to the origin.
+When the path was straight, it is easy to identify the direction of convergence, because of the direct relationship between height and diameter. Although a drop of blood is spherical in flight, when the angle varies it takes on an oval shape on impact. The anatomy of this stain has two parts, called the **head** and the **tail**. The head is the main part of the mark, with an oval shape, and the tail has an irregular shape that shows the direction of travel. The deformation of the head and the tail varies with the angle of impact: in general, the smaller the angle, the more elongated the shape [@adam2012; @james2009]. Knowing the direction of the drop, we can reconstruct its two-dimensional path back to the origin.
 
 ![From left to right, the angles are 80°, 60° and 40°. At the bottom, the angle is 20°.](foto-3.png){fig-alt="Four stains, from the roundest to the most elongated; the last one has a long, thin tail."}
 
-To determine the angle of origin, we apply the trigonometry of the right triangle. The length of the head corresponds to the hypotenuse and its width to the opposite side, so the angle is the *arcsine* of the width divided by the length of the stain. Knowing the distance from the stain to the two-dimensional point of origin and the angle of impact, we can calculate the three-dimensional origin. Its height is the distance of the stain multiplied by the tangent of the angle of impact.
+To determine the angle of origin, we apply the trigonometry of the right triangle. The length of the head corresponds to the hypotenuse and its width to the opposite side, so the angle is the *arcsine* of the width divided by the length of the stain [@james2009]. Knowing the distance from the stain to the two-dimensional point of origin and the angle of impact, we can calculate the three-dimensional origin. Its height is the distance of the stain multiplied by the tangent of the angle of impact.
 
 ![Diagram of how the point of origin of blood drops is estimated from the tangent of the angle of impact (tgθ) and the distance (d) between the bloodstain and the two-dimensional point of origin.](foto-4.jpg){fig-alt="Right triangle: the height h of the origin is the distance d times the tangent of the angle theta."}
 
-The speed at which blood is projected onto a wall or floor is also reflected in the shape of the pattern and can indicate which mechanism produced the stains. The higher the speed, the greater the mechanical energy acting on the surface tension of the blood, which reduces the diameter of the stains.
+The speed at which blood is projected onto a wall or floor is also reflected in the shape of the pattern and can indicate which mechanism produced the stains. The higher the speed, the greater the mechanical energy acting on the surface tension of the blood, which reduces the diameter of the stains [@james2009].
 
 **Low-velocity stains** have a speed of up to 1.5 m/s and are generally larger than 3 millimeters in diameter. These drips come from injured arteries that drip repeatedly, or even from a blood-covered instrument being carried.
 
@@ -39,13 +39,10 @@ The speed at which blood is projected onto a wall or floor is also reflected in 
 
 Blood drops caused by blunt instruments will hardly reach a high speed, even when the instrument is swung fast, and the difference from firearms is large. That is why stains above 30 m/s are classified as **high-velocity stains**, which form a spray of very characteristic tiny droplets scattered over the surface. They are caused precisely by firearm projectiles perforating the body or by explosions.
 
-This classification by velocity still appears in books but has fallen out of use: the difference between medium and high velocity came to be seen as subjective and open to the bias of whoever is doing the analysis (Ristenpart *et al.*, 2013).
+This classification by velocity still appears in books but has fallen out of use: the difference between medium and high velocity came to be seen as subjective and open to the bias of whoever is doing the analysis [@ristenpart2013].
 
 Reconstructive hematology is a well explored field with great potential, and it is important for understanding how events unfolded. Even so, great caution is needed when accusing a suspect through these techniques.
 
-## References
+## Further reading
 
-- Adam, C. D. (2012). Fundamental studies of bloodstain formation and characteristics. Forensic Science International 219, 76-87.
-- Filho, C. R. D. & Francez, P. A. C. (2016). Introdução a Biologia Forense. Millennium editora.
-- James, S. H. & Nordby, J. J. (2009). Forensic Science: An Introducton to scientific and investigative techniques. CRC Press.
-- Ristenpart, W., Tulleners, F., Siu, S., Saifi, J. & Springer, F. (2013). [Quantitative Analysis of High Velocity Bloodstain Patterns](https://www.ojp.gov/pdffiles1/nij/grants/241744.pdf). National Institute of Justice, document 241744.
+Filho, C. R. D. & Francez, P. A. C. (2016). *Introdução à Biologia Forense*. Millennium Editora.

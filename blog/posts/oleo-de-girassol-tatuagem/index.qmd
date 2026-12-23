@@ -19,17 +19,17 @@ Provavelmente você já recebeu essa recomendação do tatuador ou de algum amig
 
 O óleo de girassol contém ácidos graxos na sua composição, compostos que não são sintetizados pelos animais, por isso se torna importante a sua participação na alimentação, principalmente a nossa, os seres humanos.
 
-Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório, iremos utilizar estudos sobre esses temas para entender. Desde a década de 70, começaram as pesquisas sobre a aplicação de ácidos graxos em processos inflamatórios e cicatrização.
+Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório [@serup2017], iremos utilizar estudos sobre esses temas para entender. Desde a década de 70, começaram as pesquisas sobre a aplicação de ácidos graxos em processos inflamatórios e cicatrização.
 
 ![Principais produtos que contêm ácidos graxos, incluindo as frutas secas e óleos.](foto-1.jpg){fig-alt="Salmão, nozes, amêndoas, sementes, cápsulas e um frasco de óleo."}
 
-Apesar desse tempo, existem poucos estudos utilizando eles em processos de cicatrização e quase nenhum em humanos. E as revisões mostram que esses estudos têm metodologias falhas, sem controles da dose, dos componentes presentes no produto testado e no desenho experimental.
+Apesar desse tempo, existem poucos estudos utilizando eles em processos de cicatrização e quase nenhum em humanos. E as revisões mostram que esses estudos têm metodologias falhas, sem controles da dose, dos componentes presentes no produto testado e no desenho experimental [@ferreira2012; @manhezi2008; @pieper2003].
 
-Sendo assim, os resultados são fracos sobre a eficácia do óleo e dos ácidos graxos. Logo, não existem evidências científicas para a indicação de uso tópico em humanos. Ainda é preciso um estudo randomizado controlado em seres humanos para que se entenda o real efeito nas feridas.
+Sendo assim, os resultados são fracos sobre a eficácia do óleo e dos ácidos graxos. Logo, não existem evidências científicas para a indicação de uso tópico em humanos. Ainda é preciso um estudo randomizado controlado em seres humanos para que se entenda o real efeito nas feridas [@ferreira2012].
 
 ![Artigo que fez análise de revisão da utilização de ácidos graxos em feridas.](foto-2.png){fig-alt="Título e autores do artigo Utilização dos ácidos graxos no tratamento de feridas: uma revisão integrativa da literatura nacional."}
 
-Além de que temos estudos que não indicam a melhoria da cicatrização utilizando os ácidos e combinados, o que pode sugerir um baixo potencial desse campo de estudo. A Cochrane diz não ter evidências sobre dietas baseadas nesses compostos para pessoas com eczemas.
+Além de que temos estudos que não indicam a melhoria da cicatrização utilizando os ácidos e combinados, o que pode sugerir um baixo potencial desse campo de estudo. A Cochrane diz não ter evidências sobre dietas baseadas nesses compostos para pessoas com eczemas [@bathhextall2012].
 
 ![Conclusões dos autores da revisão da Cochrane sobre suplementos alimentares no eczema.](foto-3.png){fig-alt="Conclusão dos autores, em inglês: não há evidência convincente de benefício dos suplementos no eczema."}
 
@@ -39,9 +39,6 @@ Não há evidências convincentes dos benefícios dos suplementos alimentares no
 
 “Mas então a falta de evidências não indica que não funciona!”. Sim, porém não é legal recomendar produtos sem saber seus efeitos e riscos. Alguns autores dizem não ter contraindicações, mas aplicar esses óleos pode causar obstrução dos poros, o que leva à inflamação da pele.
 
-## Referências
+## Leitura complementar
 
-- Baranska, Anna, et al. “Unveiling Skin Macrophage Dynamics Explains Both Tattoo Persistence and Strenuous Removal.” *Journal of Experimental Medicine*, vol. 215, no. 4, 2 Apr. 2018, pp. 1115–1133, rupress.org/jem/article/215/4/1115/42419/Unveiling-skin-macrophage-dynamics-explains-both, https://doi.org/10.1084/jem.20171608.
-- Manhezi, Andreza Cano, et al. “Utilização de Ácidos Graxos Essenciais No Tratamento de Feridas.” *Revista Brasileira de Enfermagem*, vol. 61, no. 5, Oct. 2008, pp. 620–628, https://doi.org/10.1590/s0034-71672008000500015.
-- Pieper, Barbara, and Maria Helena Larcher Caliri. “Nontraditional Wound Care: A Review of the Evidence for the Use of Sugar, Papaya/Papain, and Fatty Acids.” *Journal of WOCN*, vol. 30, no. 4, 1 July 2003, pp. 175–183, www.sciencedirect.com/science/article/abs/pii/S1071575403002146, https://doi.org/10.1067/mjw.2003.131. Accessed 2 July 2023.
-- Serup, Jørgen. “Medical Treatment of Tattoo Complications.” *Karger.com*, 10 Mar. 2017, karger.com/books/book/143/chapter-abstract/5080536/Medical-Treatment-of-Tattoo-Complications?redirectedFrom=fulltext, https://doi.org/10.1159/000450804.
+Baranska, A. *et al.* (2018). [Unveiling skin macrophage dynamics explains both tattoo persistence and strenuous removal](https://doi.org/10.1084/jem.20171608). *Journal of Experimental Medicine* 215(4), 1115–1133.

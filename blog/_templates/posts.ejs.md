@@ -1,5 +1,5 @@
 <%
-// O primeiro post abre a página, sobre a serra em tinta; os demais vêm em linhas alternadas e a jurema fecha.
+// O primeiro post abre a página, sob a faixa da serra em tinta; os demais vêm em grade e a jurema do mês fica no chão do rodapé.
 // `art` no cabeçalho do post escolhe a ilustração de assets/home-art.js. Sem `art` ou sem JavaScript, entra a prancha.
 const dir = (item) => item.path.replace(/\\/g, "/").replace(/^\//, "").replace(/[^/]*$/, "");
 const when = (item) => [item.date, item["reading-time"]].filter(Boolean).join(", ") + " read";
@@ -12,12 +12,16 @@ const [lead, ...rest] = items;
   <div class="wrap lead-text">
     <h1 class="blog-name">Working notes on statistics, biology and the environment</h1>
     <h2 class="no-anchor display"><a href="<%- lead.path %>"><%= lead.title %></a></h2>
-    <p class="summary"><%= lead.description %></p>
-    <p class="when"><%= when(lead) %></p>
-    <p class="art-now"></p>
+    <div class="lead-more">
+      <p class="summary"><%= lead.description %></p>
+      <p class="when"><%= when(lead) %></p>
+      <p class="art-now"></p>
+    </div>
   </div>
   <img class="art-still" src="<%- dir(lead) %>card.png" alt="<%- lead["image-alt"] %>">
 </header>
+<section class="earlier">
+<h2 class="no-anchor earlier-title">Earlier posts</h2>
 <div class="rows list">
 <% for (const item of rest) { %>
   <article class="row-post<% if (item.art) { %> has-art<% } %>" <%= metadataAttrs(item) %>>
@@ -26,7 +30,7 @@ const [lead, ...rest] = items;
       <div class="art-still"><img class="only-light" src="<%- dir(item) %>plate.png" alt="<%- item["image-alt"] %>" loading="lazy"><img class="only-dark" src="<%- dir(item) %>plate-dark.png" alt="<%- item["image-alt"] %>" loading="lazy"></div>
     </div>
     <div class="row-text">
-      <h2 class="no-anchor"><a href="<%- item.path %>"><%= item.title %></a></h2>
+      <h3 class="no-anchor"><a href="<%- item.path %>"><%= item.title %></a></h3>
       <p class="summary"><%= item.description %></p>
       <% if (item["art-note"]) { %><p class="art-note"><%= item["art-note"] %></p><% } %>
       <p class="when"><%= when(item) %></p>
@@ -34,10 +38,10 @@ const [lead, ...rest] = items;
   </article>
 <% } %>
 </div>
-<figure class="seasons">
-  <div class="seasons-half"><div class="art" data-art="jurema-dry" role="img" aria-label="Two ink drawings of the same tree: bare in front of an orange sun, then with a few leaves and many white flower spikes."></div><p><span>Dry season</span><span>In flower</span></p></div>
-  <div class="seasons-half"><div class="art" data-art="jurema-wet" role="img" aria-label="The same tree twice more: under rain with pale young leaves, then with a full dark canopy."></div><p><span>First rain</span><span>Full leaf</span></p></div>
-  <figcaption>One tree of the Caatinga, the jurema-preta (<i>Mimosa tenuiflora</i>), in four moments of the year. It flowers while still dry, with few leaves left. Drawn after the field notes of <a href="https://www.redalyc.org/articulo.oa?id=119030125017">Azevêdo et al. (2014)</a>.</figcaption>
+</section>
+<figure class="season">
+  <div class="art" data-art="jurema" role="img" aria-label="Ink drawing of a jurema tree."></div>
+  <figcaption><a href="jurema/index.html">Jurema-preta <span class="season-now"></span></a></figcaption>
 </figure>
 <script src="assets/ink.js" defer></script>
 <script src="assets/home-data.js" defer></script>

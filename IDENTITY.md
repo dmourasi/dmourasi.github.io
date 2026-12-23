@@ -79,7 +79,7 @@ Nenhuma passagem de texto leva barra colorida ao lado (testado e descartado pelo
 
 Três elementos: linha horizontal (concreto), traço de pincel que nasce dela, ponto laranja.
 
-**Escolhida: Mandacaru.** Os desenhos ficam em `blog/_brand/`; `Rscript _R/brand_page.R`, dentro de `blog/`, gera o favicon, a marca do topo e a página de comparação.
+**Escolhida: Mandacaru.** Os desenhos ficam em `blog/_brand/`; `Rscript _R/brand_page.R`, dentro de `blog/`, gera o favicon e a página de comparação. A marca aparece na aba do navegador; no cabeçalho fica só o nome.
 
 Entregar três variações que difiram na estrutura, não em detalhe:
 
@@ -191,9 +191,11 @@ Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vê
 
 ### Home em tinta (em teste desde 22/12/2026)
 
-- **Abertura:** uma serra em pincel seco, com sol em aguada, névoa, mandacaru e um vaqueiro pequeno. O contorno é a duração do dia em Sapporo, do equinócio de março ao de setembro. É a mesma cena para qualquer post; o título muda, o desenho não. Substitui os 52 traços de luz do dia, que ficam para quando esse post descer para a lista.
-- **Texto e serra:** em tela larga o desenho ocupa toda a largura e fica vazio do lado do texto. A regra 4 continua valendo: nenhum traço passa atrás de letra.
-- **Fim da página:** a mesma jurema-preta (*Mimosa tenuiflora*) seca, em flor, na primeira chuva e com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB): são quatro coletas em um lugar, por isso a legenda traz o estado e não o mês. A flor vem na seca.
+- **Abertura:** uma faixa alongada no topo, acima do título, com a serra em pincel seco, sol em aguada, névoa, mandacaru e um vaqueiro pequeno. O contorno é a duração do dia em Sapporo, do equinócio de março ao de setembro. É a mesma cena para qualquer post; o título muda, o desenho não. Substitui os 52 traços de luz do dia, que ficam para quando esse post descer para a lista.
+- **Posts anteriores:** grade de duas colunas iguais, nas mesmas margens do resto da página; uma coluna no celular.
+- **Rodapé:** uma cena só. Foto, nome e bio ficam sobre o chão, à esquerda; a jurema-preta (*Mimosa tenuiflora*) nasce do mesmo chão, à direita. Em telas menores que 992 px, um fica abaixo do outro.
+- **Estação:** a jurema muda com o mês (`CALENDAR`, em `home-art.js`): seca, em flor, na primeira chuva ou com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB), quatro coletas em um lugar. Agosto a novembro (flor) vem do artigo; **janeiro a março e maio a julho são dedução e precisam da validação do autor antes de publicar**. Para ver um mês: `index.html?month=9`.
+- **Página da jurema:** a legenda, embaixo do chão, no canto direito, é só um link pequeno (12 px) para `blog/jurema/`, que traz a árvore, a tabela de coletas e os tipos de caatinga, com fontes.
 - **Chão:** pincelada fina que seca nas pontas; ondula, menos onde a linha é o zero do gráfico.
 
 Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/assets/home-art.js`. As cores vêm dos tokens do CSS.

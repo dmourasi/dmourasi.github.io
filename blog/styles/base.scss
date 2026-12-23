@@ -99,50 +99,61 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--sun); outline-o
 /* ---------- página inicial ---------- */
 body.home #quarto-content, body.home #quarto-content > *, body.home #posts { margin-top: 0 !important; padding-top: 0 !important; }
 body.quarto-dark .only-light, body.quarto-light .only-dark { display: none !important; }
-.lead-text { position: relative; padding-top: clamp(1.6rem, 3vw, 2.6rem); }
-.home-lead .blog-name { margin-bottom: 1.4rem; }
-.home-lead .display { font-size: clamp(2.4rem, 4.8vw, 4.3rem); max-width: 9.2em; }
-.home-lead .summary { max-width: 25em; margin-top: 1.2rem; font-size: 1.05rem; }
+/* faixa da serra no alto; embaixo, título de um lado e resumo do outro */
+.lead-text { padding-top: clamp(1.4rem, 2.4vw, 2rem); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(2rem, 5vw, 4.5rem); }
+.home-lead .blog-name { grid-column: 1 / -1; margin-bottom: 1rem; }
+.home-lead .display { font-size: clamp(2.3rem, 4.4vw, 3.9rem); }
+.home-lead .summary { margin-top: .3rem; font-size: 1.05rem; }
 .art canvas { display: block; width: 100%; height: 100%; }
 .art-still img, img.art-still { display: block; width: 100%; height: auto; }
 .art-now { margin-block: 0; font-size: .87rem; line-height: 1.5; }
 .art-now b { font-weight: 600; color: var(--sun-text); } .art-now span { white-space: nowrap; }
 @media (scripting: enabled) {
   .has-art .art-still { display: none; }
-  /* a serra ocupa a largura toda e deixa vazio o lado do texto */
-  .home-lead.has-art { position: relative; min-height: clamp(660px, 50vw, 900px); }
-  .home-lead .art { position: absolute; inset: 0; }
+  .home-lead .art { margin: .6rem var(--edge) 0; aspect-ratio: 1240 / 285; }
 }
-.home-lead .art-now { max-width: 25em; margin-top: 1.6rem; color: var(--ink-muted); }
-body.home .seasons { margin: 0 var(--edge) clamp(3rem, 6vw, 6rem); display: grid; grid-template-columns: 911fr 889fr; }
-.seasons .art { aspect-ratio: 911 / 510; } .seasons-half + .seasons-half .art { aspect-ratio: 889 / 510; }
-.seasons p { display: grid; grid-template-columns: 1fr 1fr; margin: .4rem 0 0; text-align: center; font-size: .95rem; }
-.seasons figcaption { grid-column: 1 / -1; max-width: 36em; margin-top: 1.6rem; font-size: .87rem; line-height: 1.5; color: var(--ink-muted); }
-@media (scripting: none) { body.home .seasons { display: none; } }
-.rows { padding: clamp(4rem, 8vw, 8rem) var(--edge); display: grid; gap: clamp(5rem, 11vw, 10rem); }
-.row-post { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 2.2rem; align-items: end; }
-.row-post > * { grid-row: 1; }
-.row-figure { grid-column: 5 / -1; } .row-text { grid-column: 1 / 5; }
-.row-post:nth-child(even) .row-figure { grid-column: 1 / 8; margin-left: calc(-1 * var(--edge)); }
-.row-post:nth-child(even) .row-text { grid-column: 8 / -1; }
-.row-figure .art { height: clamp(320px, 44vw, 600px); }
-.row-text h2 { margin: 0; padding: 0; border: 0; opacity: 1; font-size: clamp(1.7rem, 2.9vw, 2.45rem); line-height: 1.1; letter-spacing: -.014em; text-wrap: balance; }
-.row-text h2 a { color: var(--ink); font-weight: 400; text-decoration: none; }
-.row-text h2 a::after { content: ""; position: absolute; inset: 0; }
-.row-text h2 a:hover { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 2px; text-underline-offset: .14em; }
-.row-text .summary { margin: .8rem 0 0; }
-.row-text .art-note { margin: .8rem 0 0; font-size: .87rem; line-height: 1.5; color: var(--ink-muted); }
-.row-text .when { margin: .8rem 0 0; font-size: .87rem; color: var(--ink-muted); }
-@media (max-width: 991px) {
-  .home-lead.has-art { display: flex; flex-direction: column; }
-  .home-lead .lead-text { order: -1; } .home-lead .art { position: static; height: auto; aspect-ratio: 640 / 560; margin-top: 1.4rem; }
-  .home-lead :is(.display, .summary, .art-now) { max-width: 32em; }
+.home-lead .art-now { margin-top: 1.1rem; color: var(--ink-muted); }
+/* rodapé da página inicial: o chão da jurema sustenta também a apresentação do autor */
+body.home .season { margin: clamp(3.5rem, 6vw, 5.5rem) var(--edge) 0; }
+.season .art { aspect-ratio: 560 / 320; }
+body.home .season figcaption { width: fit-content; margin: .6rem 0 0 auto; font-size: 12px; line-height: 1.6; white-space: nowrap; }
+body.home .season figcaption a { font-size: 12px; color: var(--ink-muted); text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+@media (scripting: enabled) {
+  body.home .nav-footer { margin-top: 0; }
+  body.home .nav-footer::before, body.home .nav-footer::after { display: none; }
 }
+@media (scripting: none) { body.home .season { display: none; } }
+@media (scripting: enabled) and (min-width: 992px) {
+  body.home { --foot: calc(min(1240px, 100vw - 2.5rem) * .242); }
+  body.home .season { position: relative; } .season .art { aspect-ratio: 1240 / 300; }
+  body.home .season figcaption { position: absolute; right: 0; top: calc(100% + .9rem); margin: 0; }
+  body.home .nav-footer { position: relative; flex-wrap: wrap; margin-top: calc(-1 * var(--foot)); padding-top: 0 !important; background: none; pointer-events: none; }
+  body.home .nav-footer :is(a, .author) { pointer-events: auto; }
+  body.home .nav-footer .nav-footer-left { flex: 1 0 100%; display: flex; align-items: flex-end; height: calc(var(--foot) * .81); }
+  body.home .nav-footer .author { grid-template-columns: 5.2rem minmax(0, 21em); }
+  body.home .nav-footer .nav-footer-right { flex: none; margin-top: calc(var(--foot) * .19 - .25rem); }
+  body.home .nav-footer .nav-footer-right .nav-item:first-child .nav-link { padding-left: 0; }
+}
+/* desenho largo dentro de um texto */
+main.content .drawing p { max-width: none; margin: 1.5rem 0; } .drawing img { display: block; width: 100%; height: auto; }
+.table + p { margin-top: 1.6rem; }
+/* posts anteriores: mesma grade, mesma altura de desenho, texto sempre embaixo */
+.earlier { margin: clamp(3rem, 6vw, 5.5rem) var(--edge) 0; }
+.earlier-title { margin: 0 0 2rem; padding: 0; border: 0; opacity: 1; font-size: 1.3rem; font-weight: 600; }
+.rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(3rem, 5vw, 4.5rem) clamp(2rem, 5vw, 4.5rem); }
+.row-post { position: relative; }
+.row-figure .art { aspect-ratio: 4 / 3; }
+.row-text { margin-top: 1.4rem; max-width: 32em; }
+.row-text h3 { margin: 0; opacity: 1; font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.15; letter-spacing: -.012em; text-wrap: balance; }
+.row-text h3 a { color: var(--ink); font-weight: 400; text-decoration: none; }
+.row-text h3 a::after { content: ""; position: absolute; inset: 0; }
+.row-text h3 a:hover { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 2px; text-underline-offset: .14em; }
+.row-text .summary { margin: .7rem 0 0; }
+.row-text .art-note { margin: .7rem 0 0; font-size: .87rem; line-height: 1.5; color: var(--ink-muted); }
+.row-text .when { margin: .7rem 0 0; font-size: .87rem; color: var(--ink-muted); }
 @media (max-width: 767px) {
-  .row-post { display: block; } .row-text { margin-top: 1.4rem; }
-  .row-post:nth-child(even) .row-figure { margin-right: calc(-1 * var(--edge)); }
-  .row-figure .art { height: 330px; }
-  body.home .seasons { display: block; } .seasons-half + .seasons-half { margin-top: 1.6rem; }
+  .rows, .lead-text { grid-template-columns: minmax(0, 1fr); }
+  .home-lead .art { aspect-ratio: 620 / 300; } .home-lead .summary { margin-top: 1rem; }
 }
 
 /* ---------- post ---------- */
@@ -231,6 +242,7 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
 .author { display: grid; grid-template-columns: 5.2rem minmax(0, 30em); gap: 1.4rem; align-items: center; text-align: left; line-height: 1.5; }
 .author img { width: 5.2rem; height: 5.2rem; object-fit: cover; object-position: 50% 22%; border-radius: 50%; }
 .author strong { display: block; font-size: 1.35rem; font-weight: 400; color: var(--ink); }
+.author .degree { font-size: 11px; color: var(--ink-muted); }
 .nav-footer a { color: var(--ink); }
 
 @media (max-width: 991px) {

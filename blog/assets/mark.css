@@ -1,13 +1,3 @@
-/* Marca no topo. As cores estão nos SVG, gerados por _R/brand_page.R. */
-.navbar .nav-item:first-child .nav-link::before {
-  content: ""; display: inline-block; width: 36px; height: 36px; margin-right: .5rem; vertical-align: -.42rem;
-  background: url("mark.svg") center / contain no-repeat;
-}
-body.quarto-dark .navbar .nav-item:first-child .nav-link::before { background-image: url("mark-dark.svg"); }
-@media (max-width: 767px) {
-  .navbar .nav-item:first-child .nav-link::before { width: 26px; height: 26px; margin-right: .25rem; vertical-align: -.28rem; }
-}
-@media (max-width: 350px) { .navbar .nav-item:first-child .nav-link::before { display: none; } }
 @media (max-width: 374px) { #quarto-header .navbar .navbar-nav { gap: .5rem; } }
 
 /* Rodapé: o chão da marca, em pincel, com o mandacaru no vão. As formas são máscaras; a cor vem dos tokens. */

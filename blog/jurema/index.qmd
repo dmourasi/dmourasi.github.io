@@ -1,0 +1,43 @@
+---
+title: "The tree at the foot of the page"
+description: "The jurema-preta on the home page of this blog changes through the year, as it does in the Caatinga."
+image: seasons.png
+image-alt: "The same tree four times: bare, in flower, under the first rain and in full leaf."
+title-block-banner: true
+toc: false
+template-partials:
+  - ../_templates/title-block.html
+---
+
+The jurema-preta (*Mimosa tenuiflora*) is a prickly tree of the Brazilian semi-arid. It reaches about 7 m, branches from low on the trunk and has an open crown, and its small white flowers grow in spikes [(Embrapa)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140012/1/Especies-Arboreas-Brasileiras-vol-4-Jurema-Preta.pdf). In some areas of the Caatinga that were altered again and again, it is almost the only species present.
+
+## One tree, four moments
+
+::: {.drawing}
+![](seasons.png){.only-light fig-alt="The same tree four times: bare in front of an orange sun, with white flower spikes, under the first rain with pale leaves, and in full leaf."}
+![](seasons-dark.png){.only-dark fig-alt="The same tree four times: bare in front of an orange sun, with white flower spikes, under the first rain with pale leaves, and in full leaf."}
+:::
+
+From left to right: dry season, in flower, first rain and full leaf. The drawings follow four field visits to Santa Teresinha, in Paraíba, by [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
+
+| Visit | Green leaves | Flowers |
+|:--|--:|--:|
+| August 2008, dry | 30% | 0% |
+| December 2008, start of the rains | 80% | 0% |
+| April 2009, end of the rains | 100% | 10% |
+| August 2009, dry again | 20% | 40% |
+
+The tree blooms in the dry season, when it has few leaves. The same paper gives August to November as its usual flowering period.
+
+On the home page the month decides which drawing you see. Four visits to one place do not make a calendar for the whole region, so the months between them are my estimate.
+
+## More than one Caatinga
+
+The name comes from Old Tupi and means "white forest" [(Wikipedia)](https://en.wikipedia.org/wiki/Caatinga). It covers very different landscapes. One proposal sorts them by the height of the woody plants and by how much ground they cover [(Sá and Cavalcanti)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1173096/1/Proposta-Classificacao-fisionomica-caatingas.2024.pdf).
+
+::: {.drawing}
+![](caatingas.png){.only-light fig-alt="Three landscapes at the same scale: tall trees whose crowns touch, scattered shrubs, and low sparse bushes with a rider on horseback."}
+![](caatingas-dark.png){.only-dark fig-alt="Three landscapes at the same scale: tall trees whose crowns touch, scattered shrubs, and low sparse bushes with a rider on horseback."}
+:::
+
+Three of the twenty classes, at the same scale: dense trees above 5\ m, open shrubs of 2 to 3.5 m, and sparse low shrubs under 2 m.

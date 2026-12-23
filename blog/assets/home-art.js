@@ -152,7 +152,7 @@
     // Capim que nasce do vão no chão: cada folha é a curva de rarefação de uma parcela
     curves(g, W, H, pal) {
       const { curves, n, small, large } = window.homeData.rare, r = rng(17), phone = W < 500, base = H - 58, x0 = W * (phone ? 0.1 : 0.12), size = phone ? 14 : 16;
-      const X = (t) => x0 + (t / 620) * (W * 0.96 - x0), Y = (s) => base + 2 - (s / 112) * (base - 6), last = (i) => curves[i][curves[i].length - 1];
+      const X = (t) => x0 + (t / 620) * (W * 0.96 - x0), Y = (s) => base + 2 - (s / 112) * (base - (phone ? 20 : 6)), last = (i) => curves[i][curves[i].length - 1];
       ground(g, 0, W, base, [[x0 + 2, phone ? 10 : 14]], pal.ink, r);
       g.strokeStyle = css(pal.muted); g.lineWidth = 1; g.beginPath(); g.moveTo(X(n), Y(last(small)[1]) + 6); g.lineTo(X(n), base); g.stroke();
       const draw = (i, w, color, o) => brush(g, curves[i].map(([t, s]) => [X(t), Y(s)]), w, color, r, o);
@@ -165,45 +165,56 @@
     },
   };
 
+  // Calendário da jurema-preta, um estado por mês. Fonte: Azevêdo et al. (2014), Rev. Bras. Ciênc. Agrár. 9(1), Santa Teresinha, PB.
+  // Do artigo: agosto seco, dezembro com folhas novas, abril com a copa cheia; floração normal de agosto a novembro (Maia, 2004, citado nele).
+  // Deduzidos entre essas datas, a conferir: janeiro a março, maio, junho e julho.
+  // Para ver outro mês: index.html?month=6
+  const SEASONS = {
+    seca: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."],
+    flor: ["in flower", "A jurema tree with a few leaves and many white flower spikes."],
+    "primeira-chuva": ["at the first rain", "A jurema tree with pale young leaves under the rain."],
+    chuva: ["in full leaf", "A jurema tree with a full dark canopy and grass around it."],
+  };
+  const CALENDAR = ["primeira-chuva", "chuva", "chuva", "chuva", "chuva", "seca", "seca", "flor", "flor", "flor", "flor", "primeira-chuva"];
+  const asked = Number(new URLSearchParams(location.search).get("month")), state = CALENDAR[asked >= 1 && asked <= 12 ? Math.floor(asked) - 1 : month];
+  const season = { state, text: SEASONS[state] };
+
   // Cenas em tinta, com os pincéis de ink.js. Cada uma devolve a escala, o tamanho em unidades de cena e o desenho
   const SCENES = {
-    // Abertura. O contorno da serra é a duração do dia em Sapporo, do equinócio de março ao de setembro
+    // Faixa do alto. O contorno da serra é a duração do dia em Sapporo, do equinócio de março ao de setembro
     mountain(W, H) {
-      const wide = W >= 992, k = wide ? H / 720 : W / 640, w = W / k, h = H / k;
-      const cx = wide ? w * 0.735 : w * 0.54, base = wide ? 548 : h - 128, tall = wide ? 357 : 300, half = wide ? 225 : 190, R = wide ? 88 : 74, x0 = wide ? cx - 423 : 16, x1 = wide ? Math.min(w - 20, cx + 360) : w - 16, s = wide ? 1 : 0.85;
+      const wide = W >= 700, w = wide ? 1240 : 620, k = W / w, h = H / k, base = h - 62, tall = h - (wide ? 82 : 100), cx = w * (wide ? 0.6 : 0.56), half = tall * (wide ? 1.15 : 0.92), R = tall * 0.27;
       const light = (u) => Math.max(0, (hours(SAPPORO, 172 + u * 93) - 12) / (hours(SAPPORO, 172) - 12));
       return { k, size: [w, h], draw(T) {
-        T.sol(cx + R * 1.42, base - tall + R * 0.28, R);
-        T.nevoa({ base, altura: tall, x0: cx - half * 1.45, x1: w + 10, some: [0.38, 0] });
+        T.sol(cx + half * 0.52, base - tall + R * 0.62, R);
+        T.nevoa({ base, altura: tall * 1.25, x0: 0, x1: w, some: [0.3, 0.2], forca: 0.22 });
         T.serra({ cx, base, largura: half * 2, altura: tall, perfil: light });
-        T.chao({ x0, x1, y: base, escala: s, entre(n, Y) {
-          if (n === 1) T.figura(cx + 78 * s, Y(cx + 78 * s) + 1, 42 * s, Tinta.FIGURAS.vaqueiro, { espelha: true });
-          if (n === 2) { const x = wide ? cx - 300 : 118; T.mandacaru(x, Y(x) + 2, 86 * s); T.capim(x + 17, Y, { escala: 0.8 }); }
-          if (n === 3) T.capim(x0 + (x1 - x0) * 0.8, Y, { escala: 1.05, n: 9 });
+        T.chao({ x0: 0, x1: w, y: base - 6, escala: wide ? 0.62 : 0.55, entre(n, Y) {
+          const rider = cx - half * (wide ? 1.0 : 0.1), cactus = w * (wide ? 0.13 : 0.14);
+          if (n === 1) T.figura(rider, Y(rider) + 1, wide ? 34 : 36, Tinta.FIGURAS.vaqueiro);
+          if (n === 2) { T.mandacaru(cactus, Y(cactus) + 2, wide ? 74 : 72); T.capim(cactus + 15, Y, { escala: 0.7 }); }
+          if (n === 3) T.capim(w * 0.92, Y, { escala: 0.8, n: 9 });
         } });
       } };
     },
-    "jurema-dry": (W, H) => jurema(W, H, 0, 911),
-    "jurema-wet": (W, H) => jurema(W, H, 911, 889),
+    // Rodapé: a jurema-preta como está neste mês. Em tela larga a esquerda fica vazia para a apresentação do autor
+    jurema(W, H) {
+      const wide = W >= 900, w = wide ? 1240 : 560, k = W / w, h = H / k, base = h - 40, x0 = w * (wide ? 0.72 : 0.56), far = w * (wide ? 0.53 : 0.14), tall = 225, { state } = season, r = rng(4);
+      const Y = (x) => base + 7 * Math.sin(x / 150) + 4 * Math.sin(x / 61 + 1);
+      return { k, size: [w, h], draw(T) {
+        const band = (a, b, d, sw, o) => T.pincel(Array.from({ length: 12 }, (_, i) => { const x = a + ((b - a) * i) / 11; return [x, Y(x) + d]; }), sw, { duplo: true, seco: 0.8, ...o });
+        if (state === "seca") T.sol(x0 + 74, base - 178, 46);
+        T.nevoa({ base: base + 6, altura: 150, x0: wide ? w * 0.42 : 0, x1: w, some: [0.35, 0.25], forca: state === "chuva" || state === "primeira-chuva" ? 0.2 : 0.12 });
+        if (state === "primeira-chuva") for (let i = 0; i < 24; i++) { const x = x0 - 130 + r() * 290, y = 6 + r() * 70, l = 22 + r() * 36; T.pincel([[x, y], [x - l * 0.22, y + l]], 0.9, { opaco: 0.42, seco: 0, duplo: true, semente: i }); }
+        T.jurema(far, Y(far) + 1, 58, { estacao: state, semente: 8, espelha: true });
+        T.jurema(x0, Y(x0) + 2, tall, { estacao: state });
+        band(0, w * 0.62, 3, 4); band(w * 0.45, w, 4, 4.6, { semente: 3 }); band(far + 20, x0 - 60, 20, 2.2, { opaco: 0.5 }); band(x0 + 20, w * 0.95, 21, 2.4, { opaco: 0.55, semente: 7 });
+        if (state === "seca") for (let i = 0; i < 16; i++) { const x = x0 - 120 + r() * 230, y = Y(x) + 8 + r() * 13; T.pincel([[x, y], [x + 5 + 4 * r(), y - 1.5 + 3 * r()]], 1.7, { opaco: 0.7, duplo: true, semente: i }); }
+        if (state === "chuva") for (const q of [-170, 95, 150]) T.capim(x0 + q, Y, { n: 8, escala: 0.8, semente: q + 200 });
+        if (state === "primeira-chuva") T.capim(x0 + 120, Y, { n: 5, escala: 0.55 });
+      } };
+    },
   };
-  // A mesma jurema-preta em quatro estados: seca, em flor, primeira chuva e folha cheia. Uma cena só, cortada em duas metades que no telefone se empilham.
-  // Folhas e flores: Azevêdo et al. (2014), Rev. Bras. Ciênc. Agrár. 9(1), tabela 1. A flor vem na seca
-  function jurema(W, H, from, width) {
-    const k = W / width, h = H / k;
-    return { k, size: [width, h], draw(T) {
-      const base = h - 78, dry = !from;
-      if (!dry) T.nevoa({ base: base + 8, altura: 170, x0: -11, x1: 879, some: [0.4, 0.2], forca: 0.17 });
-      T.g.translate(-from, 0);
-      const Y = (x) => base + 9 * Math.sin(x / 210) + 5 * Math.sin(x / 83 + 1), r = T.rng(4);
-      const band = (a, b, d, w, o) => T.pincel(Array.from({ length: 12 }, (_, i) => { const x = a + ((b - a) * i) / 11; return [x, Y(x) + d]; }), w, { duplo: true, seco: 0.8, ...o });
-      if (dry) T.sol(372, base - 218, 58);
-      if (!dry) for (let i = 0; i < 26; i++) { const x = 990 + r() * 330, y = base - 425 + r() * 130, l = 30 + r() * 50; T.pincel([[x, y], [x - l * 0.22, y + l]], 0.9, { opaco: 0.4, seco: 0, duplo: true, semente: i }); }
-      (dry ? [[285, "seca"], [710, "flor"]] : [[1135, "primeira-chuva"], [1560, "chuva"]]).forEach(([x, estacao]) => T.jurema(x, Y(x) + 2, 262, { estacao }));
-      band(50, 1120, 4, 5); band(820, 1760, 5, 6, { semente: 3 }); band(150, 620, 24, 2.5, { opaco: 0.5 }); band(1180, 1700, 26, 3, { opaco: 0.6, semente: 7 });
-      if (dry) for (let i = 0; i < 16; i++) { const x = 160 + r() * 260, y = Y(x) + 9 + r() * 16; T.pincel([[x, y], [x + 5 + 5 * r(), y - 1.5 + 3 * r()]], 1.8, { opaco: 0.7, duplo: true, semente: i }); }
-      else { T.capim(1060, Y, { n: 5, escala: 0.7 }); for (const x of [1430, 1640, 1690]) T.capim(x, Y, { n: 9, semente: x }); }
-    } };
-  }
 
   const paint = (el, force) => {
     const W = el.clientWidth, H = el.clientHeight, key = `${W}x${H}`;
@@ -223,6 +234,12 @@
     el.replaceChildren(c);
   };
   const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
+  const footer = document.querySelector(".season");
+  if (footer) {
+    const [when, alt] = season.text;
+    footer.querySelector(".season-now").textContent = when;
+    footer.querySelector(".art").setAttribute("aria-label", alt);
+  }
   const note = document.querySelector(".art-now");
   if (note)
     note.innerHTML = `The outline of the mountain is the length of the day in Sapporo, from the March equinox to the September one. <b>Today</b>, <span>${hm(hours(RECIFE, today))}</span> in Recife and <span>${hm(hours(SAPPORO, today))}</span> in Sapporo.`;

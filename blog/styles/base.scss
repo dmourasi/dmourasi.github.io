@@ -58,6 +58,12 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--sun); outline-o
 .navbar .nav-item { margin: 0; padding: 0; }
 #quarto-header .quarto-navbar-tools { order: 2 !important; margin: 0 0 0 auto !important; padding: 0 !important; }
 
+/* idioma: o par PT/EN no menu e os textos em dobro da página inicial */
+.lang-switch { display: inline-flex; gap: .15rem; margin-right: .7rem; }
+.lang-switch button { min-width: 28px; min-height: 28px; padding: 0 .3rem; border: 0; background: none; color: var(--ink-muted); font: inherit; font-size: .85rem; }
+.lang-switch button:hover, .lang-switch [aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .45em; }
+html:not([data-ui="en"]) .tr[lang="en"], html[data-ui="en"] .tr[lang="pt"] { display: none; }
+
 /* ---------- abertura (página inicial e posts) ---------- */
 .opening { background: var(--paper); color: var(--ink); margin: 0; }
 .opening-text { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 2rem 4rem; align-items: end; padding-top: clamp(1.8rem, 4vw, 3.4rem); }
@@ -212,11 +218,13 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
 #quarto-appendix.default pre, #quarto-appendix.default pre code, #quarto-appendix.default .quarto-appendix-citeas { color: var(--ink) !important; background: var(--well) !important; border: 0 !important; border-radius: 0; }
 #quarto-appendix.default .quarto-appendix-citeas { padding: .9rem 1.1rem; }
 
+.opening .translation { margin: .5rem 0 0; font-size: .9rem; } .opening .translation a { color: var(--ink); text-decoration: underline !important; text-underline-offset: .2em; }
 .when .revised { margin-left: 1.2em; }
 
 
 /* foto sensível: só aparece com um clique */
 details.sensitive { margin: 1.6rem 0; } details.sensitive > summary { cursor: pointer; color: var(--ink) !important; padding: .8rem 1.1rem; background: var(--well); font-size: .95rem; }
+details.sensitive summary:lang(en)::after { content: " (show)" !important; } details.sensitive[open] summary:lang(en)::after { content: " (hide)" !important; }
 details.sensitive summary::after { content: " (mostrar)"; color: var(--ink-muted); } details.sensitive[open] summary::after { content: " (esconder)"; }
 /* foto mais estreita que o texto começa junto com a legenda */
 main .quarto-figure > figure > p { text-align: left; }
@@ -265,7 +273,8 @@ main .quarto-figure > figure > p { text-align: left; }
   .navbar .nav-item:first-child .nav-link { font-size: 1rem; }
   .navbar .navbar-container { flex-wrap: nowrap; }
   .navbar .navbar-collapse { flex-grow: 0; order: 1; }
-  .navbar .quarto-navbar-tools { order: 2 !important; }
+  .navbar .quarto-navbar-tools { order: 2 !important; display: flex; flex-wrap: nowrap; align-items: center; }
+  .lang-switch { margin-right: .2rem; } .lang-switch [aria-pressed="true"] { display: none; } /* no celular cabe só o outro idioma */
   .post-opening { margin-bottom: 2rem; }
   .lede p { font-size: 1.2rem; }
   .nav-footer { flex-direction: column; align-items: flex-start; gap: 1.6rem; }

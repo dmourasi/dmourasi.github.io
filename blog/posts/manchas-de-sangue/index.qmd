@@ -1,6 +1,10 @@
 ---
 title: "Padrões de mancha de sangue: os princípios básicos da hematologia forense"
 description: "A forma de uma mancha guarda o ângulo e a origem da gota. Para ler, usa-se mais física e trigonometria do que biologia."
+title-en: "Bloodstain patterns: the basic principles of forensic hematology"
+description-en: "The shape of a stain holds the angle and the origin of the drop. Reading it takes more physics and trigonometry than biology."
+translation: en.html
+translation-label: "Read in English"
 date: 2024-10-20
 lang: pt
 toc-title: "Neste texto"
@@ -14,17 +18,17 @@ Você consegue entender o que essas manchas de sangue acima indicam?
 
 Em uma análise do local de crime, especialmente em casos de crimes violentos que envolvem agressão ou homicídio, é comum encontrar sangue disperso pelo local. Essa distribuição segue padrões determinados pela origem de arremesso da gota. Essa dinâmica irá contar uma história a ser interpretada pelo perito criminal.
 
-Para compreender o mecanismo de formação das gotas e manchas de sangue exige-se muito mais conhecimento de física e trigonometria do que de biologia ou química. Uma das primeiras características da mancha a ser analisada é seu diâmetro.  Esta dimensão em um gotejamento perpendicular, ou seja, a 90° em relação ao solo, terá uma relação direta com a altura da queda (bem como a quantidade de sangue). Isso é causado pela conservação da **energia mecânica**, na qual quanto maior a queda, maior a energia potencial e consequentemente maior o diâmetro da gota de sangue. Contudo, devemos ter em mente que essa não é uma relação linear.
+Para compreender o mecanismo de formação das gotas e manchas de sangue é preciso muito mais conhecimento de física e trigonometria do que de biologia ou química. Uma das primeiras características da mancha a ser analisada é seu diâmetro. Esta dimensão em um gotejamento perpendicular, ou seja, a 90° em relação ao solo, terá uma relação direta com a altura da queda (bem como a quantidade de sangue). Isso é causado pela conservação da **energia mecânica**, na qual quanto maior a queda, maior a energia potencial e consequentemente maior o diâmetro da gota de sangue. Contudo, devemos ter em mente que essa não é uma relação linear.
 
-Outro detalhe que podemos perceber após o impacto e a dissipação de energia da gota é a formação de coroas na borda, em alguns momentos projeções espinhosas (acúleos). As gotas satélites são formadas pela dissipação de energia durante o impacto e tendem a se posicionarem convergentemente a mancha principal. Essas características evidenciam a velocidade do impacto e a altura.
+Outro detalhe que podemos perceber após o impacto e a dissipação de energia da gota é a formação de coroas na borda, em alguns momentos projeções espinhosas (acúleos). As gotas satélites são formadas pela dissipação de energia durante o impacto e tendem a se posicionar convergentemente à mancha principal. Essas características evidenciam a velocidade do impacto e a altura.
 
 ![À esquerda uma gota coroada e à direita uma gota com acúleos. Ambas possuem uma trajetória perpendicular em queda livre](foto-2.png){fig-alt="Duas gotas redondas vistas de cima: uma com borda ondulada, outra com pontas finas em toda a volta."}
 
-Em casos que o trajeto foi retilíneo, é fácil identificar a direção de convergência, devido a relação direta entre a altura e o diâmetro. Apesar da gota de sangue possuir uma forma esférica durante o percurso, quando existe uma variação do ângulo, a mesma adquire uma forma ovalada no impacto. A anatomia dessa mancha possui uma divisão em duas partes, determinadas como **cabeça** e **cauda**. A cabeça é a principal parte dessa marca de sangue, com o formato oval, e a cauda possui um formato irregular que determina a direção do trajeto percorrido.  A deformação da cabeça e da cauda varia de acordo com o ângulo de impacto, geralmente, quanto menor o ângulo, mais alongado é o formato. Sabendo a direção da gota de sangue, podemos reconstruir a trajetória bidimensional de sua origem.
+Em casos em que o trajeto foi retilíneo, é fácil identificar a direção de convergência, devido à relação direta entre a altura e o diâmetro. Apesar da gota de sangue possuir uma forma esférica durante o percurso, quando existe uma variação do ângulo, a mesma adquire uma forma ovalada no impacto. A anatomia dessa mancha possui uma divisão em duas partes, determinadas como **cabeça** e **cauda**. A cabeça é a principal parte dessa marca de sangue, com o formato oval, e a cauda possui um formato irregular que determina a direção do trajeto percorrido. A deformação da cabeça e da cauda varia de acordo com o ângulo de impacto, geralmente, quanto menor o ângulo, mais alongado é o formato. Sabendo a direção da gota de sangue, podemos reconstruir a trajetória bidimensional de sua origem.
 
 ![Da esquerda para direita, os ângulos são de 80º, 60º e 40º. Na parte inferior o ângulo é de 20º.](foto-3.png){fig-alt="Quatro manchas, da mais redonda à mais alongada; a última tem uma cauda longa e fina."}
 
-Para determinar o ângulo de origem, aplica-se as propriedades de trigonometria do triângulo retangular. A dimensão do comprimento da cabeça é equivalente à hipotenusa e a largura é equivalente ao cateto, sendo assim, o ângulo é o *arco seno* da largura pelo comprimento da mancha. Conhecendo a distância da mancha do ponto de origem da visão bidimensional e o ângulo de impacto da gota é possível calcular a origem tridimensional. Esse ponto de origem é a multiplicação entre a distância da mancha pela tangente do ângulo de impacto.
+Para determinar o ângulo de origem, aplicam-se as propriedades trigonométricas do triângulo retângulo. A dimensão do comprimento da cabeça é equivalente à hipotenusa e a largura é equivalente ao cateto, sendo assim, o ângulo é o *arco seno* da largura pelo comprimento da mancha. Conhecendo a distância da mancha do ponto de origem da visão bidimensional e o ângulo de impacto da gota é possível calcular a origem tridimensional. Esse ponto de origem é a multiplicação entre a distância da mancha pela tangente do ângulo de impacto.
 
 ![Representação esquemática de estimação do ponto de origem das gotas de sangue pela tangente do ângulo de impacto (tgθ) e da distância (d) entre a mancha de sangue e o ponto de origem bidimensional.](foto-4.jpg){fig-alt="Triângulo retângulo: a altura h da origem é a distância d vezes a tangente do ângulo teta."}
 

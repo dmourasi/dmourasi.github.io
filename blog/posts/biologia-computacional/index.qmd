@@ -1,6 +1,10 @@
 ---
 title: "Toda biologia é biologia computacional"
 description: "Tradução do ensaio de Florian Markowetz: o pensamento e os métodos computacionais já são centrais para entender a vida."
+title-en: "All biology is computational biology"
+description-en: "An essay by Florian Markowetz: computational thinking and methods are already central to understanding life."
+translation: https://doi.org/10.1371/journal.pbio.2002050
+translation-label: "Read the original in English"
 date: 2024-11-03
 author: "Florian Markowetz"
 citation: false
@@ -44,7 +48,7 @@ Ao combinar grandes coleções de dados com bancos de dados e estatísticas, a b
 
 Finalmente, os computadores remodelaram a biologia, tornando os conceitos difusos rigorosos e testáveis. Aqui está um exemplo de minha própria pesquisa: por décadas, pesquisadores de câncer discutiram a ideia de que a heterogeneidade genética entre células no mesmo tumor ajuda a tornar o câncer resistente à terapia\[[6](https://science.sciencemag.org/content/194/4260/23.long)\]. É uma ideia simples: quanto mais diversa for a população de células, mais provável será que um subconjunto de células seja resistente à terapia e possa voltar a crescer o tumor depois que todas as outras células forem mortas.
 
-Mas como exatamente você pode medir a “heterogeneidade genética” e quão grande é sua influência no desenvolvimento da resistência? Para responder a essas perguntas, tivemos que transformar a ideia em uma hipótese testável. Usamos abordagens genômicas para medir as mudanças nos genomas do câncer em diferentes locais de um paciente e, em seguida, definimos medidas quantitativas de heterogeneidade, que poderiam ser comparadas estatisticamente às informações clínicas sobre a resistência ao tratamento. E, de fato, encontramos evidências que sustentam a ideia inicial de que a heterogeneidade determina a resistência\[[7](https://science.sciencemag.org/content/194/4260/23.long)\].
+Mas como exatamente você pode medir a “heterogeneidade genética” e quão grande é sua influência no desenvolvimento da resistência? Para responder a essas perguntas, tivemos que transformar a ideia em uma hipótese testável. Usamos abordagens genômicas para medir as mudanças nos genomas do câncer em diferentes locais de um paciente e, em seguida, definimos medidas quantitativas de heterogeneidade, que poderiam ser comparadas estatisticamente às informações clínicas sobre a resistência ao tratamento. E, de fato, encontramos evidências que sustentam a ideia inicial de que a heterogeneidade determina a resistência\[[7](https://doi.org/10.1371/journal.pmed.1001789)\].
 
 Este é apenas um dos muitos exemplos em que uma abordagem computacional quantitativa foi necessária para transformar uma ideia difusa em uma hipótese testável. A biologia computacional se destaca em destilar grandes quantidades de dados complexos em algo testável em laboratório úmido, moldando e direcionando o acompanhamento experimental.
 

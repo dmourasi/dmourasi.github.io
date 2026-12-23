@@ -1,35 +1,39 @@
 ---
 title: "Uso de Óleo de girassol nas tatuagens ajudam a cicatrizar melhor?"
 description: "A recomendação é comum, mas os estudos sobre ácidos graxos em feridas são poucos e têm falhas de método."
+title-en: "Does sunflower oil help tattoos heal better?"
+description-en: "The advice is common, but studies of fatty acids in wounds are few and have flaws in their methods."
+translation: en.html
+translation-label: "Read in English"
 date: 2024-10-20
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"
 ---
 
-Provavelmente você já recebeu essa recomendação do tatuador ou de algum amigo que usou após ter riscado a pele. Tem se tornando um prática bem comum, mas  o que a ciência tem a dizer sobre isso?!
+Provavelmente você já recebeu essa recomendação do tatuador ou de algum amigo que usou após ter riscado a pele. Tem se tornado uma prática bem comum, mas o que a ciência tem a dizer sobre isso?!
 
 O óleo de girassol contém ácidos graxos na sua composição, compostos que não são sintetizados pelos animais, por isso se torna importante a sua participação na alimentação, principalmente a nossa, os seres humanos.
 
-Tem função de compor a membranas biológicas, são percussores mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve um ferir a esse órgão e gerar um processo inflamatório, iremos utilizar estudos sobre esses temas para entender. Desde a década de 70, começou a ter pesquisas sobre a aplicação de ácidos graxos em processo inflamatórios e cicatrização.
+Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório, iremos utilizar estudos sobre esses temas para entender. Desde a década de 70, começaram as pesquisas sobre a aplicação de ácidos graxos em processos inflamatórios e cicatrização.
 
-![Principais produtos que contém ácidos graxos, incluindo as frutas secas e óleos.](foto-1.jpg){fig-alt="Salmão, nozes, amêndoas, sementes, cápsulas e um frasco de óleo."}
+![Principais produtos que contêm ácidos graxos, incluindo as frutas secas e óleos.](foto-1.jpg){fig-alt="Salmão, nozes, amêndoas, sementes, cápsulas e um frasco de óleo."}
 
-Apesar desse tempo, existem poucos estudos utilizando eles em processos de cicatrização e quase nenhuma em humanos. E as revisões mostram que esses estudos tem metodologias falhas, sem controles da dose, dos componentes presentes no produto testado e no desenho experimental.
+Apesar desse tempo, existem poucos estudos utilizando eles em processos de cicatrização e quase nenhum em humanos. E as revisões mostram que esses estudos têm metodologias falhas, sem controles da dose, dos componentes presentes no produto testado e no desenho experimental.
 
-Sendo assim, os resultados são fracos sobre a eficácia do óleo e dos ácidos graxos. Logo, não existe evidências científicas para a indicação de uso tópico em humanos. Ainda é preciso um estudo randomizado controlado em seres humanos para que se entenda o real efeito nas feridas.
+Sendo assim, os resultados são fracos sobre a eficácia do óleo e dos ácidos graxos. Logo, não existem evidências científicas para a indicação de uso tópico em humanos. Ainda é preciso um estudo randomizado controlado em seres humanos para que se entenda o real efeito nas feridas.
 
 ![Artigo que fez análise de revisão da utilização de ácidos graxos em feridas.](foto-2.png){fig-alt="Título e autores do artigo Utilização dos ácidos graxos no tratamento de feridas: uma revisão integrativa da literatura nacional."}
 
 Além de que temos estudos que não indicam a melhoria da cicatrização utilizando os ácidos e combinados, o que pode sugerir um baixo potencial desse campo de estudo. A Cochrane diz não ter evidências sobre dietas baseadas nesses compostos para pessoas com eczemas.
 
-![Trecho do artigo da revisão sobre uso de ácidos graxos em feridas.](foto-3.png){fig-alt="Conclusão dos autores, em inglês: não há evidência convincente de benefício dos suplementos no eczema."}
+![Conclusões dos autores da revisão da Cochrane sobre suplementos alimentares no eczema.](foto-3.png){fig-alt="Conclusão dos autores, em inglês: não há evidência convincente de benefício dos suplementos no eczema."}
 
 **“Conclusões dos autores:**
 
 Não há evidências convincentes dos benefícios dos suplementos alimentares no tratamento do eczema, e eles não podem ser recomendados para o público em geral ou para a prática clínica no momento. Embora alguns possam argumentar que os suplementos, ao menos, não causam mal, doses elevadas de vitamina D podem provocar problemas médicos sérios, e o custo dos suplementos a longo prazo também pode se acumular.”
 
-“Mas então a falta de evidências não indicam que não funciona!”. Sim, porém não é legal recomendar produtos sem saber seus efeitos e riscos. Alguns autores dizem não ter contraindicações, mas aplicar esses óleos, podem causar obstrução dos poros que leva a inflamação da pele.
+“Mas então a falta de evidências não indica que não funciona!”. Sim, porém não é legal recomendar produtos sem saber seus efeitos e riscos. Alguns autores dizem não ter contraindicações, mas aplicar esses óleos pode causar obstrução dos poros, o que leva à inflamação da pele.
 
 ## Referências
 

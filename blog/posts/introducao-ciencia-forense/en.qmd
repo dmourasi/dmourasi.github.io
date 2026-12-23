@@ -1,0 +1,37 @@
+---
+title: "Introduction to forensic science"
+description: "The case of Jennifer Thompson shows why a witness's memory is not enough."
+date: 2024-10-19
+lang: en
+related: [estagios-da-decomposicao, manchas-de-sangue]
+translation: index.html
+translation-label: "Ler em português"
+---
+
+## The case of Jennifer Thompson
+
+In 1984 Jennifer Thompson went through a terrible experience: a man broke into her home, held a knife to her throat, threatened her life and violently raped her. Knowing that no help would come, Jennifer decided to memorize as many of the attacker's features as she could, to be a good eyewitness during the investigation. The police officer who interviewed her was Mike Gauldin, who expected Jennifer to be sad or in shock, like any rape victim. Instead, he said that she showed great focus and determination to find the suspect, something he had never seen in any other rape case. They were able to work on every detail of the suspect's face, such as the lips, the cheeks, the nose and the ears, everything she could remember, and put together a composite sketch.
+
+Several suspects were brought to the police station after tips and were gradually ruled out by Jennifer's visual identification, until she came across a young man named Ronald Cotton. She began to shake and break into a cold sweat, and her heart raced. Based on the victim's visual identification, Ronald was sentenced to life in prison plus 54 years. He never admitted to the crime, however, and after some time in prison he met Bobby Poole there, who was accused of a series of rapes. Incredibly, the two looked very much alike, and Bobby bragged to other inmates about having raped Jennifer Thompson. Cotton was only cleared by DNA analysis, but it cost him more than 10 years of freedom.
+
+![Photo showing the resemblance between Bobby Poole and Ronald Cotton.](foto-1.jpg){fig-alt="Two police portraits side by side, Poole and Cotton, with similar features."}
+
+## The importance of forensic science
+
+This case shows that visual identification can be extremely flawed and should not be treated as solid proof, but as an aid to the investigation. Mistaken identification by victims is one of the main causes of wrongful convictions.
+
+In a crime, or even an accident, it is extremely hard for a witness to remember every detail of the place, the event or the suspect. If you have ever played those memory games in which you have a few seconds to memorize the objects in a picture, now imagine having to use your memory for something totally unexpected, which often leaves the witness (or the victim) psychologically shaken, under stress and subject to emotional factors that vary from person to person and can even affect their sanity.
+
+This is why forensic analysis is so necessary: it uses science to conduct investigations, and even to convict a suspect or not, through evidence. It creates a neutral (or nearly neutral) perspective on the investigation and the trial. This is considered one of the main traits of a good crime scene investigator (CSI), along with defending the validity of the evidence when opposing lawyers try to discredit the science before the jury. For this reason, and for the ability to explain a complex process simply enough for lay people to understand, the forensic expert is called a public scientist.
+
+This applied science has a very important moral value through the system of laws in each country, imposing punishment on the guilty and upholding the value of human life within a social order for the common good. Without it we would live in chaos, which the philosopher Thomas Hobbes described as a war of all against all that makes life nasty, brutish and short.
+
+## What is it like to be a forensic scientist?
+
+A scientist in the laboratory runs experiments in an environment where the variables needed to test a hypothesis are controlled. That does not happen at a crime scene, where the expert must be ready for a chaos of unclear and contaminated evidence, such as half a fingerprint on a glass, or the site of an explosion with burned traces and evidence that is practically destroyed. Because of this, deduction becomes a very useful tool, applied together with laws of nature such as Fick's law, Fourier's law, Newton's laws, Ohm's law and Mendel's laws, among others. The expert basically has to work with disorder, chaos, contamination, specific explanations, approximations of the laws of nature and uncertainty.
+
+Because situations are complex, with many variables, and call for a wide range of knowledge, forensic science is divided into several fields, in which professionals try to understand their own area as well as possible to obtain evidence from a scene. They include Pathology, Nursing, Toxicology, Traumatic Death Investigation, Odontology, Anthropology, Taphonomy, Entomology, Bloodstain Patterns, Genetics, Fingerprints, Computing, Engineering, Accident Reconstruction (vehicles and aircraft), Psychology, Psychiatry and Criminal Profiling, among others.
+
+## Further information
+
+The case of Jennifer Thompson: [http://nersp.osg.ufl.edu/\~malavet/evidence/notes/thompson\_cotton.htm](http://nersp.osg.ufl.edu/~malavet/evidence/notes/thompson_cotton.htm)

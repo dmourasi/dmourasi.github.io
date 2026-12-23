@@ -7,7 +7,7 @@ project:
   execute-dir: project
   render:
     - index.qmd
-    - jurema/index.qmd
+    - "jurema/*.qmd"
     - "posts/**/*.qmd"
   resources:
     - "/posts/**/plate*.png"
@@ -22,7 +22,7 @@ lang: en
 website:
   title: "Daniel Moura"
   site-url: https://www.dmoura.tech/blog
-  description: "Working notes on statistics, biology and the environment."
+  description: "Notas de trabalho sobre estatística, biologia e meio ambiente."
   favicon: assets/favicon.svg
   open-graph: true
   twitter-card: true
@@ -67,8 +67,12 @@ format:
     code-copy: true
     code-overflow: scroll
     fig-responsive: true
+    include-in-header:
+      - text: |
+          <script>/* idioma do menu, da home e do rodapé: escolha salva, depois Brasil pelo fuso horário ou navegador em português */(() => { let l = new URLSearchParams(location.search).get("lang"); try { l = l || localStorage.getItem("lang"); } catch {} if (l !== "pt" && l !== "en") { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; l = /^(Brazil\/|America\/(Sao_Paulo|Recife|Bahia|Fortaleza|Belem|Maceio|Araguaina|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Santarem|Rio_Branco|Porto_Acre|Eirunepe|Noronha)$)/.test(z) || /^pt/i.test(navigator.language) ? "pt" : "en"; } document.documentElement.dataset.ui = l; })();</script>
     include-after-body:
       - text: |
+          <script src="/assets/lang.js" defer></script>
           <script src="/assets/ink.js" defer></script>
           <script src="/assets/home-art.js" defer></script>
 

@@ -1,43 +1,46 @@
 ---
-title: "The tree at the foot of the page"
-description: "The jurema-preta on the home page of this blog changes through the year, as it does in the Caatinga."
+title: "A árvore no pé da página"
+description: "A jurema-preta do rodapé deste blog muda ao longo do ano, como na Caatinga."
 image: seasons.png
-image-alt: "The same tree four times: bare, in flower, under the first rain and in full leaf."
+image-alt: "A mesma árvore quatro vezes: sem folhas, em flor, sob a primeira chuva e com a copa cheia."
 title-block-banner: true
 toc: false
+lang: pt
+translation: en.html
+translation-label: "Read in English"
 template-partials:
   - ../_templates/title-block.html
 ---
 
-The jurema-preta (*Mimosa tenuiflora*) is a prickly tree of the Brazilian semi-arid. It reaches about 7 m, branches from low on the trunk and has an open crown, and its small white flowers grow in spikes [(Embrapa)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140012/1/Especies-Arboreas-Brasileiras-vol-4-Jurema-Preta.pdf). In some areas of the Caatinga that were altered again and again, it is almost the only species present.
+A jurema-preta (*Mimosa tenuiflora*) é uma árvore espinhosa do semiárido brasileiro. Chega a cerca de 7 m, ramifica desde baixo no tronco e tem a copa aberta, e suas flores pequenas e brancas crescem em espigas [(Embrapa)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140012/1/Especies-Arboreas-Brasileiras-vol-4-Jurema-Preta.pdf). Em algumas áreas da Caatinga alteradas repetidas vezes, é quase a única espécie presente.
 
-## One tree, four moments
+## Uma árvore, quatro momentos
 
 ::: {.drawing}
-![](seasons.png){.only-light fig-alt="The same tree four times: bare in front of an orange sun, with white flower spikes, under the first rain with pale leaves, and in full leaf."}
-![](seasons-dark.png){.only-dark fig-alt="The same tree four times: bare in front of an orange sun, with white flower spikes, under the first rain with pale leaves, and in full leaf."}
+![](seasons.png){.only-light fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores brancas, sob a primeira chuva com folhas claras, e com a copa cheia."}
+![](seasons-dark.png){.only-dark fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores brancas, sob a primeira chuva com folhas claras, e com a copa cheia."}
 :::
 
-From left to right: dry season, in flower, first rain and full leaf. The drawings follow four field visits to Santa Teresinha, in Paraíba, by [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
+Da esquerda para a direita: seca, em flor, primeira chuva e copa cheia. Os desenhos seguem quatro visitas de campo a Santa Teresinha, na Paraíba, feitas por [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
 
-| Visit | Green leaves | Flowers |
+| Visita | Folhas verdes | Flores |
 |:--|--:|--:|
-| August 2008, dry | 30% | 0% |
-| December 2008, start of the rains | 80% | 0% |
-| April 2009, end of the rains | 100% | 10% |
-| August 2009, dry again | 20% | 40% |
+| Agosto de 2008, seca | 30% | 0% |
+| Dezembro de 2008, início das chuvas | 80% | 0% |
+| Abril de 2009, fim das chuvas | 100% | 10% |
+| Agosto de 2009, seca de novo | 20% | 40% |
 
-The tree blooms in the dry season, when it has few leaves. The same paper gives August to November as its usual flowering period.
+A árvore floresce na seca, quando tem poucas folhas. O mesmo artigo dá agosto a novembro como o período normal de floração.
 
-On the home page the month decides which drawing you see. Four visits to one place do not make a calendar for the whole region, so the months between them are my estimate.
+No rodapé, o mês decide qual desenho aparece. Quatro visitas a um só lugar não fazem um calendário para a região inteira, então os meses entre elas são estimativa minha.
 
-## More than one Caatinga
+## Mais de uma Caatinga
 
-The name comes from Old Tupi and means "white forest" [(Wikipedia)](https://en.wikipedia.org/wiki/Caatinga). It covers very different landscapes. One proposal sorts them by the height of the woody plants and by how much ground they cover [(Sá and Cavalcanti)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1173096/1/Proposta-Classificacao-fisionomica-caatingas.2024.pdf).
+O nome vem do tupi antigo e significa "mata branca" [(Wikipédia)](https://en.wikipedia.org/wiki/Caatinga). A Caatinga reúne paisagens muito diferentes. Uma proposta as classifica pela altura das plantas lenhosas e por quanto do chão elas cobrem [(Sá e Cavalcanti)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1173096/1/Proposta-Classificacao-fisionomica-caatingas.2024.pdf).
 
 ::: {.drawing}
-![](caatingas.png){.only-light fig-alt="Three landscapes at the same scale: tall trees whose crowns touch, scattered shrubs, and low sparse bushes with a rider on horseback."}
-![](caatingas-dark.png){.only-dark fig-alt="Three landscapes at the same scale: tall trees whose crowns touch, scattered shrubs, and low sparse bushes with a rider on horseback."}
+![](caatingas.png){.only-light fig-alt="Três paisagens na mesma escala: árvores altas com as copas se tocando, arbustos espalhados, e arbustos baixos e ralos com um vaqueiro a cavalo."}
+![](caatingas-dark.png){.only-dark fig-alt="Três paisagens na mesma escala: árvores altas com as copas se tocando, arbustos espalhados, e arbustos baixos e ralos com um vaqueiro a cavalo."}
 :::
 
-Three of the twenty classes, at the same scale: dense trees above 5\ m, open shrubs of 2 to 3.5 m, and sparse low shrubs under 2 m.
+Três das vinte classes, na mesma escala: árvores densas acima de 5\ m, arbustos abertos de 2 a 3,5 m e arbustos baixos e ralos com menos de 2 m.

@@ -1,6 +1,10 @@
 ---
 title: "Qual o animal mais compreendido pela Ciência?"
 description: "Não é o rato nem o camundongo. É um verme de vida livre, do mesmo filo das lombrigas."
+title-en: "Which animal does science understand best?"
+description-en: "Not the rat, nor the mouse. It is a free-living worm from the same phylum as intestinal roundworms."
+translation: en.html
+translation-label: "Read in English"
 date: 2025-05-23
 lang: pt
 toc-title: "Neste texto"
@@ -16,21 +20,21 @@ Caso não se lembre das aulas de biologia, esse é um filo que é popularmente c
 
 ## Mas por que um nematóide se tornou um organismo modelo?
 
-O filo nematoda possui uma diversidade impressionante de espécies e com diferentes aspectos da sua biologia. Principalmente, por terem vermes de vida livre, parasita de animais e também de plantas, muitas vezes sendo extremamente adaptado a um ambiente especifico. Apesar da espécie *Ascaris suum* ser um modelo de estudo para estudos médicos, não se convém a ser um bom modelo para estudos mais gerais.
+O filo nematoda possui uma diversidade impressionante de espécies e com diferentes aspectos da sua biologia. Principalmente, por terem vermes de vida livre, parasitas de animais e também de plantas, muitas vezes extremamente adaptados a um ambiente específico. Apesar da espécie *Ascaris suum* ser um modelo de estudo para estudos médicos, não é um bom modelo para estudos mais gerais.
 
-A história do *C. elegans* na ciência começou através de Sydney Brenner, em torno de 1962. Brenner era um Sul-Africano com o PhD na Universidade de Oxford em Biologia Molecular, trabalhava junto com Francis Crick no Medical Research Council Laboratory of Molecular Biology em Cambridge. Eles acreditavam que era necessário ter um crescimento de estudos em desenvolvimento celular e sistema nervoso. Apesar disso, a maioria dos pesquisadores não apoiavam e afirmavam que fugia muito do foco do laboratório. Brenner insistiu em sua ideia e submeteu uma proposta em outubro de 1963 e foi aceita.
+A história do *C. elegans* na ciência começou através de Sydney Brenner, em torno de 1962. Brenner era um Sul-Africano com o PhD na Universidade de Oxford em Biologia Molecular, trabalhava junto com Francis Crick no Medical Research Council Laboratory of Molecular Biology em Cambridge. Eles acreditavam que era necessário ter um crescimento de estudos em desenvolvimento celular e sistema nervoso. Apesar disso, a maioria dos pesquisadores não apoiava e afirmava que fugia muito do foco do laboratório. Brenner insistiu em sua ideia e submeteu uma proposta em outubro de 1963 e foi aceita.
 
 ![*Caenorhabditis elegans* com proteína verde fluorescente (GFP)](foto-2.jpg){fig-alt="O mesmo verme em verde brilhante sobre fundo preto."}
 
-Nessa proposta, ele descrevia o nematóide *Caenorhabditis briggsae* como um possível potencial de estudo para desenvolvimento de processos multicelulares. Tardiamente, foi mudado para *C. elegans.* Sua justificativa era de que os estudos de genética molecular foram bem-sucedidos devido aos organismos como bactérias ou vírus eram extremamente simples. Porém são limitados por terem quase nenhum (ou reduzido) desenvolvimento celular, por isso era mais adequado usar um organismo multicelular, com o ciclo de vida curto e fácil manuseio e cultivo em laboratório.  Assim poderia se estudar poucas células, linhagens e fenótipos.
+Nessa proposta, ele descrevia o nematóide *Caenorhabditis briggsae* como um possível potencial de estudo para desenvolvimento de processos multicelulares. Tardiamente, foi mudado para *C. elegans.* Sua justificativa era de que os estudos de genética molecular foram bem-sucedidos porque organismos como bactérias ou vírus eram extremamente simples. Porém são limitados por terem quase nenhum (ou reduzido) desenvolvimento celular, por isso era mais adequado usar um organismo multicelular, com o ciclo de vida curto e fácil manuseio e cultivo em laboratório. Assim poderia se estudar poucas células, linhagens e fenótipos.
 
-O seu primeiro trabalho com *C. elegans* foi publicado em 1974 (The Genetics of *Caenorhabditis elegans*). Isso atraiu diversos estudantes a trabalharem com Brenner e que voltaram em seus laboratórios e em sequências seus estudantes, elevando o número de pesquisadores e publicações com *C. elegans*. Em 1988 aconteceu a primeira conferencia *C. elegans* com 75 cientistas, discutindo o futuro das pesquisas utilizando o nematóide como modelo. Hoje este evento é bianual e já conta com mais de 2 mil participantes.
+O seu primeiro trabalho com *C. elegans* foi publicado em 1974 (The Genetics of *Caenorhabditis elegans*). Isso atraiu diversos estudantes a trabalharem com Brenner e depois voltarem aos seus laboratórios e formarem seus próprios estudantes, elevando o número de pesquisadores e publicações com *C. elegans*. Em 1988 aconteceu a primeira conferência *C. elegans* com 75 cientistas, discutindo o futuro das pesquisas utilizando o nematóide como modelo. Hoje este evento é bienal e já conta com mais de 2 mil participantes.
 
 ![Esquema simples da linhagem do desenvolvimento embrionário celular de *C. elegans*](foto-3.png){fig-alt="Árvore que parte do zigoto e se divide em linhagens: hipoderme, neurônio, músculo, intestino e linhagem germinativa."}
 
-Inicialmente o foco de estudos com *C. elegans* era no desenvolvimento nervoso, mas agora também é utilizado em outros campos como morfologia, genética, biologia experimental e entre outros. Seus estudos foram tão importantes que diversas pessoas já foram premiadas com o Nobel, como Sydney Brenner, Howard Robert Horvitz e John Sulston em 2002 (Fisiologia e Medicina) pelos trabalhos de desenvolvimento genético de órgãos e apoptose (morte celular programada), os trabalhos foram tão minuciosos que todas as células embrionárias foram mapeadas. Andrew Fire e Craig Cameron Mello em 2006 (Fisiologia e Medicina) pela descoberta do mecanismo de RNAi (RNA de interferência) e em 2008 por Martin Chalfie (Química) pelo trabalho com a proteína verde fluorescente (GFP).
+Inicialmente o foco de estudos com *C. elegans* era no desenvolvimento nervoso, mas agora também é utilizado em outros campos como morfologia, genética, biologia experimental, entre outros. Seus estudos foram tão importantes que diversas pessoas já foram premiadas com o Nobel, como Sydney Brenner, Howard Robert Horvitz e John Sulston em 2002 (Fisiologia e Medicina) pelos trabalhos de desenvolvimento genético de órgãos e apoptose (morte celular programada), os trabalhos foram tão minuciosos que todas as células embrionárias foram mapeadas. Andrew Fire e Craig Cameron Mello em 2006 (Fisiologia e Medicina) pela descoberta do mecanismo de RNAi (RNA de interferência) e em 2008 por Martin Chalfie (Química) pelo trabalho com a proteína verde fluorescente (GFP).
 
-Além de todos esses importantes trabalhos que facilitam mais estudos, a *C. elegans* basicamente é um organismo muito simples pelo seu curto ciclo de vida, fácil manuseio, cultivo em altas densidades e podem ser armazenados em nitrogênio líquido. Por isso as propriedades desse verme são muito atrativas para pesquisadores e para professores em suas aulas de biologia e química.
+Além de todos esses importantes trabalhos que facilitam mais estudos, o *C. elegans* basicamente é um organismo muito simples pelo seu curto ciclo de vida, fácil manuseio, cultivo em altas densidades e pode ser armazenado em nitrogênio líquido. Por isso as propriedades desse verme são muito atrativas para pesquisadores e para professores em suas aulas de biologia e química.
 
 ## Importância em outras áreas
 

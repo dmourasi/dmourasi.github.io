@@ -7,8 +7,10 @@ function Pandoc(doc)
   local items = pandoc.Blocks({})
   for _, s in ipairs(slugs) do
     local slug = pandoc.utils.stringify(s)
-    local path = "../" .. slug .. "/index.qmd"
+    local en = doc.meta.lang and pandoc.utils.stringify(doc.meta.lang) == "en"
+    local path = "../" .. slug .. (en and "/en.qmd" or "/index.qmd")
     local file = io.open(path, "r")
+    if not file and en then path = "../" .. slug .. "/index.qmd"; file = io.open(path, "r") end
     if not file then
       quarto.log.warning("related: post not found: " .. slug)
     else

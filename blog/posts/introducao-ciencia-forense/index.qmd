@@ -1,6 +1,10 @@
 ---
 title: "Introdução à Ciência Forense"
 description: "O caso de Jennifer Thompson mostra por que a memória de uma testemunha não basta."
+title-en: "Introduction to forensic science"
+description-en: "The case of Jennifer Thompson shows why a witness's memory is not enough."
+translation: en.html
+translation-label: "Read in English"
 date: 2024-10-19
 lang: pt
 toc-title: "Neste texto"
@@ -18,19 +22,19 @@ Diversos suspeitos foram levados à delegacia através de denúncias, aos poucos
 
 ## Importância da Ciência forense
 
-Este caso mostra que identificação visual pode ser extremamente falha e não deve ser considerado como uma prova consistente e mas, sim, como um auxílio na investigação. Inclusive, erros de identificação visual pela vítima é uma das maiores causas de erro de condenação da justiça.
+Este caso mostra que identificação visual pode ser extremamente falha e não deve ser considerada como uma prova consistente, mas sim como um auxílio na investigação. Inclusive, erros de identificação visual pela vítima são uma das maiores causas de erro de condenação da justiça.
 
-Diante de uma situação de crime ou até mesmo um acidente, a testemunha se coloca em uma situação extremamente difícil de lembrar de cada detalhe do ambiente, do ocorrido ou até mesmo do suspeito. Se já tentou jogar aqueles jogos de memorização em que você tem poucos segundos para decorar os objetos em uma certa imagem, agora imagine você ter que usar sua memória para algo totalmente inesperado, que muitas vezes deixa a testemunha (ou a vítima) abalada psicologicamente, da situação de estresse em que é colocada (como vítima ou testemunha) e outros fatores como emocionais que podem variam de pessoa para pessoa, chegando até a afetar a sanidade.
+Diante de uma situação de crime ou até mesmo um acidente, a testemunha se coloca em uma situação extremamente difícil de lembrar de cada detalhe do ambiente, do ocorrido ou até mesmo do suspeito. Se já tentou jogar aqueles jogos de memorização em que você tem poucos segundos para decorar os objetos em uma certa imagem, agora imagine você ter que usar sua memória para algo totalmente inesperado, que muitas vezes deixa a testemunha (ou a vítima) abalada psicologicamente, da situação de estresse em que é colocada (como vítima ou testemunha) e outros fatores como emocionais que podem variar de pessoa para pessoa, chegando até a afetar a sanidade.
 
 Assim podemos entender a grande necessidade da análise forense, em utilizar a ciência para conduzir investigações ou até mesmo condenar ou não um suspeito através das evidências. Isso cria uma perspectiva neutra (ou quase) do processo investigativo e do julgamento. Isso é considerado uma das características principais de um bom perito criminal (CSI — Crime Scene Investigator), além de defender a validez de suas evidências, no momento em que os advogados de oposição irão tentar desmerecer a ciência diante do júri. Por esse motivo e a habilidade de explicar um processo complexo em uma forma simples para o entendimento de leigos o Perito é chamado de Cientista público.
 
-Está Ciência aplicada possui um valor moral muito importante através do sistema de leis que existe em cada país, impondo a punição para os acusados e exaltando a nós o valor da vida humana diante da ordem social para o bem comum. Sem isso, viveríamos em um caos, dito pelo Filosofo Thomas Hobbes “A guerra de todos contra todos, tonando a vida desagradável, bruta e curta.”
+Esta Ciência aplicada possui um valor moral muito importante através do sistema de leis que existe em cada país, impondo a punição para os acusados e exaltando a nós o valor da vida humana diante da ordem social para o bem comum. Sem isso, viveríamos em um caos, dito pelo filósofo Thomas Hobbes “A guerra de todos contra todos, tornando a vida desagradável, bruta e curta.”
 
 ## Como é ser um Cientista Forense?
 
-Um cientista em seu laboratório irá trabalhar em diversos experimentos em um ambiente controlado das variáveis necessárias para testar a sua hipótese. O que não acontece em uma cena de crime, onde o perito precisa estar preparado para o caos de evidências não claras e contaminadas. Quando irá se deparar com meia impressão digital em um copo ou um ambiente de explosão com os rastros queimados e de evidências praticamente destruídas. Devido a essa problemática, a dedução se torna uma ferramenta muito útil, sendo aplicada nas leis da natureza como a lei de Fick, Lei de Fourier, Lei de Newton, Lei de Ohm, Lei de Mendel e entre outros. O perito basicamente terá que trabalhar em uma situação de desordem, caos, contaminação, explicações especificas, aproximação de leis da natureza e incertezas.
+Um cientista em seu laboratório irá trabalhar em diversos experimentos em um ambiente controlado das variáveis necessárias para testar a sua hipótese. O que não acontece em uma cena de crime, onde o perito precisa estar preparado para o caos de evidências não claras e contaminadas. Quando irá se deparar com meia impressão digital em um copo ou um ambiente de explosão com os rastros queimados e de evidências praticamente destruídas. Devido a essa problemática, a dedução se torna uma ferramenta muito útil, sendo aplicada nas leis da natureza como a lei de Fick, Lei de Fourier, Lei de Newton, Lei de Ohm, Lei de Mendel, entre outras. O perito basicamente terá que trabalhar em uma situação de desordem, caos, contaminação, explicações específicas, aproximação de leis da natureza e incertezas.
 
-Por causa da complexidade das situações, variáveis e necessidade de uma grande diversidade de conhecimento, a Ciência forense é dividida em diversas área de domínio, onde os profissionais tentam ao máximo compreender este campo em particular para obter evidências de uma cena. Tais como Patologia, Enfermagem, Toxicologia, Investigação de Mortes Traumáticas, Odontologia, Antropologia, Tafonomia, Entomologia, Padrão de Mancha de Sangue (Bloodstain), Genética, Impressão digital, Informática, Engenharia, Reconstrução de acidentes (veiculares e Aéreos), Psicologia, Psiquiatria, Perfil Criminal e entre outros.
+Por causa da complexidade das situações, variáveis e necessidade de uma grande diversidade de conhecimento, a Ciência forense é dividida em diversas áreas de domínio, onde os profissionais tentam ao máximo compreender este campo em particular para obter evidências de uma cena. Tais como Patologia, Enfermagem, Toxicologia, Investigação de Mortes Traumáticas, Odontologia, Antropologia, Tafonomia, Entomologia, Padrão de Mancha de Sangue (Bloodstain), Genética, Impressão digital, Informática, Engenharia, Reconstrução de acidentes (veiculares e Aéreos), Psicologia, Psiquiatria, Perfil Criminal, entre outros.
 
 ## Mais informações
 

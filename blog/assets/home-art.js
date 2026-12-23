@@ -171,10 +171,10 @@
   // Deduzidos entre essas datas e conferidos pelo autor em 22/12/2026: janeiro a março, maio, junho e julho.
   // Para ver outro mês, em qualquer página: ?month=6
   const SEASONS = {
-    seca: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."],
-    flor: ["in flower", "A jurema tree with a few leaves and many white flower spikes."],
-    "primeira-chuva": ["at the first rain", "A jurema tree with pale young leaves under the rain."],
-    chuva: ["in full leaf", "A jurema tree with a full dark canopy and grass around it."],
+    seca: { en: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."], pt: ["na seca", "Uma jurema sem folhas diante de um sol alaranjado, com folhas caídas no chão."] },
+    flor: { en: ["in flower", "A jurema tree with a few leaves and many white flower spikes."], pt: ["em flor", "Uma jurema com poucas folhas e muitas espigas de flores brancas."] },
+    "primeira-chuva": { en: ["at the first rain", "A jurema tree with pale young leaves under the rain."], pt: ["na primeira chuva", "Uma jurema com folhas novas e claras sob a chuva."] },
+    chuva: { en: ["in full leaf", "A jurema tree with a full dark canopy and grass around it."], pt: ["com a copa cheia", "Uma jurema com a copa cheia e escura e capim em volta."] },
   };
   const CALENDAR = ["primeira-chuva", "chuva", "chuva", "chuva", "chuva", "seca", "seca", "flor", "flor", "flor", "flor", "primeira-chuva"];
   const asked = Number(new URLSearchParams(location.search).get("month")), state = CALENDAR[asked >= 1 && asked <= 12 ? Math.floor(asked) - 1 : month];
@@ -237,14 +237,28 @@
   // a jurema entra antes da apresentação do autor. Sem JavaScript, fica o rodapé com o mandacaru (mark.css)
   const author = document.querySelector(".nav-footer");
   if (author) {
-    const [when, alt] = season.text, page = new URL("../jurema/index.html", HERE), dir = (p) => p.replace(/index\.html$/, "");
-    const name = `Jurema-preta ${when}`, own = dir(page.pathname) === dir(location.pathname);
-    author.insertAdjacentHTML("beforebegin", `<figure class="season"><div class="art" data-art="jurema" role="img" aria-label="${alt}"></div><figcaption>${own ? `<span>${name}</span>` : `<a href="${page.href}">${name}</a>`}</figcaption></figure>`);
+    const page = new URL("../jurema/index.html", HERE), dir = (p) => p.replace(/(index|en)\.html$/, "");
+    const own = dir(page.pathname) === dir(location.pathname);
+    author.insertAdjacentHTML("beforebegin", `<figure class="season"><div class="art" data-art="jurema" role="img"></div><figcaption>${own ? "<span></span>" : `<a></a>`}</figcaption></figure>`);
   }
   const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
   const note = document.querySelector(".art-now");
-  if (note)
-    note.innerHTML = `The outline of the mountain is the length of the day in Sapporo, from the March equinox to the September one. <b>Today</b>, <span>${hm(hours(RECIFE, today))}</span> in Recife and <span>${hm(hours(SAPPORO, today))}</span> in Sapporo.`;
+  // textos que mudam com o idioma escolhido (assets/lang.js)
+  const words = () => {
+    const pt = document.documentElement.dataset.ui !== "en", figure = document.querySelector(".season"), rec = `<span>${hm(hours(RECIFE, today))}</span>`, sap = `<span>${hm(hours(SAPPORO, today))}</span>`;
+    if (figure) {
+      const [when, alt] = season.text[pt ? "pt" : "en"], caption = figure.querySelector("figcaption > *");
+      figure.querySelector(".art").setAttribute("aria-label", alt);
+      caption.textContent = `Jurema-preta ${when}`;
+      if (caption.tagName === "A") caption.href = new URL(pt ? "../jurema/index.html" : "../jurema/en.html", HERE).href;
+      figure.lang = pt ? "pt" : "en";
+    }
+    if (note) note.innerHTML = pt
+      ? `O contorno da serra é a duração do dia em Sapporo, do equinócio de março ao de setembro. <b>Hoje</b>, ${rec} no Recife e ${sap} em Sapporo.`
+      : `The outline of the mountain is the length of the day in Sapporo, from the March equinox to the September one. <b>Today</b>, ${rec} in Recife and ${sap} in Sapporo.`;
+  };
+  words();
+  document.addEventListener("ui-lang", words);
   document.fonts.load(`15px ${FONT}`).finally(() => {
     const ro = new ResizeObserver((entries) => entries.forEach((e) => paint(e.target)));
     all.forEach((el) => ro.observe(el));

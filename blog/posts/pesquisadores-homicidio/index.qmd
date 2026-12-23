@@ -1,6 +1,10 @@
 ---
 title: "Pesquisadores auxiliam investigação de uma suspeita de homicídio"
 description: "Na Suíça, ácaros, nematoides e outros organismos do solo ajudaram a estimar há quanto tempo um corpo estava na floresta."
+title-en: "Researchers help investigate a suspected homicide"
+description-en: "In Switzerland, mites, nematodes and other soil organisms helped estimate how long a body had been in the forest."
+translation: en.html
+translation-label: "Read in English"
 date: 2024-10-20
 lang: pt
 toc-title: "Neste texto"
@@ -8,15 +12,15 @@ date-format: "D [de] MMMM [de] YYYY"
 related: [acarologia-forense, entomologia-forense]
 ---
 
-Restos mortais humanos foram encontrados em uma região da Suíça. Esse tipo de caso tende a ser de difícil investigação devido às informações escassas da cena, inclusive para fazer a estimativa de morte.
+Restos mortais humanos foram encontrados em uma região da Suíça. Esse tipo de caso tende a ser de difícil investigação devido às informações escassas da cena, inclusive para estimar o tempo desde a morte.
 
-Um artigo publicado no mês de janeiro na *Scientific Reports* por pesquisadores da Universidade de Reading, na Inglaterra, e da Universidade de Neuchâtel, na Suíça, estudaram o solo e outros organismos presentes nesse local.
+Um artigo publicado no mês de janeiro na *Scientific Reports* por pesquisadores da Universidade de Reading, na Inglaterra, e da Universidade de Neuchâtel, na Suíça, estudou o solo e outros organismos presentes nesse local.
 
 No solo de um corpo em decomposição podemos encontrar diversos organismos se alimentando desse processo, como bactérias, fungos, nematoides, ácaros, moscas, besouros e diversos outros eucariotos microscópicos. O grupo de especialistas analisou somente microrganismos. Eles acreditam que só olhando para esses componentes biológicos é possível obter informações que irão conduzir às investigações criminais.
 
 ![Restos mortais humanos encontrados na floresta da Suíça. As partes queimadas não estão na imagem.](foto-1.jpg){fig-alt="Ossos encontrados dispostos sobre o contorno de um esqueleto: crânio, costelas, vértebras, bacia e parte de um fêmur."}
 
-O corpo foi localizado em uma floresta no interior do país, sua decomposição estava tão avançada que somente ossos, cabelos e pele estavam presentes. Poucos ou quase nenhum dos insetos são encontrados nesse estágio, dificultando os investigadores determinarem quando o individuo morreu. Por isso, a equipe passou a analisar o solo e entender como era a comunidade que está vivendo sob o corpo e comparando com a diversidade local.
+O corpo foi localizado em uma floresta no interior do país, sua decomposição estava tão avançada que somente ossos, cabelos e pele estavam presentes. Poucos ou quase nenhum dos insetos são encontrados nesse estágio, o que torna difícil para os investigadores determinar quando o indivíduo morreu. Por isso, a equipe passou a analisar o solo e entender como era a comunidade que está vivendo sob o corpo e comparando com a diversidade local.
 
 Ossos e cabelos foram coletados para análise de DNA e análise morfológica. Foi revelado que o indivíduo era do sexo masculino com idade aproximada de 18-25 anos de idade, também existiam sinais de queimadura nos ossos, principalmente nas pernas e braços.
 
@@ -24,11 +28,11 @@ Uma maior densidade de nematoides foi encontrada sob a parte superior do corpo e
 
 ![Larva do ácaro *Sancassania berlesei* encontrado na parte superior dos restos mortais que auxiliou na investigação.](foto-2.jpg){fig-alt="Ácaro translúcido visto ao microscópio, com escala de 200 micrômetros."}
 
-Uma diversidade de ácaros foi encontrada no cadáver, os quais, não pertencem à diversidade da floresta. Sendo ela associada a fazendas de aves e porcos, pouco frequente em áreas agrícolas de cereais. Está mesma fauna indicou pelo seu desenvolvimento que o corpo esteve escondido por um determinado tempo em algum local úmido, talvez coberto por algum saco, roupas ou mesmo dentro de algum container.
+Uma diversidade de ácaros foi encontrada no cadáver, os quais não pertencem à diversidade da floresta. Eles são associados a fazendas de aves e porcos e pouco frequentes em áreas agrícolas de cereais. Esta mesma fauna indicou pelo seu desenvolvimento que o corpo esteve escondido por um determinado tempo em algum local úmido, talvez coberto por algum saco, roupas ou mesmo dentro de algum container.
 
 Através dos microeucariotos, ácaros e nematoides, o intervalo de tempo do transporte do corpo para a floresta foi estimado em torno de um ano. Traços de queimadura indicaram uma tentativa de queimar o corpo no local.
 
-A análise com o banco de dados da Suíça identificou a vítima, a qual, estava desaparecida a 22 meses até o encontro do corpo, suportando os dados encontrados na pesquisa. Todas as informações obtidas auxiliaram as investigações da polícia suíça.
+A análise com o banco de dados da Suíça identificou a vítima, a qual estava desaparecida há 22 meses até o encontro do corpo, suportando os dados encontrados na pesquisa. Todas as informações obtidas auxiliaram as investigações da polícia suíça.
 
 ## Referência
 

@@ -13,14 +13,17 @@ const day = (item, l) => { const ms = sorted(item, "date"); if (!ms) return item
 const away = (item) => /^https?:/.test(item.translation || "");
 const link = (item) => item.translation ? `<a class="tr" lang="pt" href="${item.path}">${item.title}</a><a class="tr" lang="en" href="${away(item) ? "" : dir(item)}${item.translation}">${item["title-en"]}</a>` : `<a href="${item.path}">${title(item)}</a>`;
 const when = (item) => { const pt = !!item["title-en"], min = sorted(item, "reading-time"); return t([day(item, "pt"), min && min + " min de leitura", !pt && "em inglês"].filter(Boolean).join(", "), [day(item, "en"), min && min + " min read", away(item) ? "in PLOS Biology" : pt && !item.translation && "in Portuguese"].filter(Boolean).join(", ")); };
+// imagem principal, em dia e noite, com a descrição no idioma escolhido
+const ink = (item, lazy) => [["pt", item["image-alt"]], ["en", item["image-alt-en"]]].flatMap(([l, alt]) => [["light", "ink"], ["dark", "ink-dark"]].map(([mode, file]) => `<img class="tr ink only-${mode}" lang="${l}" src="${dir(item)}${file}.webp" width="1200" height="900" alt="${alt}"${lazy ? ' loading="lazy"' : ""}>`)).join("");
 const [lead, ...rest] = items;
 %>
 
 ```{=html}
 <header class="opening home-lead has-art">
   <div class="art" data-art="mountain" role="img" aria-label="Desenho em tinta de uma serra na névoa, com um sol alaranjado atrás, um mandacaru e um pequeno vaqueiro a cavalo." data-label-en="Ink drawing of a mountain in the mist with an orange sun behind it, a mandacaru cactus and a small rider on horseback."></div>
-  <div class="wrap lead-text">
+  <div class="wrap lead-text<% if (lead.ink) { %> with-figure<% } %>">
     <h1 class="blog-name"><%= t("Notas de trabalho sobre estatística, biologia e meio ambiente", "Working notes on statistics, biology and the environment") %></h1>
+    <% if (lead.ink) { %><div class="lead-figure"><%= ink(lead) %></div><% } %>
     <h2 class="no-anchor display"><%= link(lead) %></h2>
     <div class="lead-more">
       <p class="summary"><%= summary(lead) %></p>
@@ -39,10 +42,7 @@ const [lead, ...rest] = items;
       <div class="art" data-art="<%- item.art %>" role="img" aria-label="<%- item["image-alt"] %>"></div>
       <div class="art-still"><img class="only-light" src="<%- dir(item) %>plate.png" alt="<%- item["image-alt"] %>" loading="lazy"><img class="only-dark" src="<%- dir(item) %>plate-dark.png" alt="<%- item["image-alt"] %>" loading="lazy"></div>
     </div><% } %>
-    <% if (item.ink) { %><div class="row-figure"><%
-      for (const [l, alt] of [["pt", item["image-alt"]], ["en", item["image-alt-en"]]]) for (const [mode, file] of [["light", "ink"], ["dark", "ink-dark"]]) {
-      %><img class="tr ink only-<%- mode %>" lang="<%- l %>" src="<%- dir(item) + file %>.webp" width="1200" height="900" alt="<%- alt %>" loading="lazy"><%
-    } %></div><% } %>
+    <% if (item.ink) { %><div class="row-figure"><%= ink(item, true) %></div><% } %>
     <div class="row-text">
       <h3 class="no-anchor"><%= link(item) %></h3>
       <p class="summary"><%= summary(item) %></p>

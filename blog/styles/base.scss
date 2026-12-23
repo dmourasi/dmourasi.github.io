@@ -122,12 +122,19 @@ body.quarto-dark .only-light, body.quarto-light .only-dark { display: none !impo
 /* desenho largo dentro de um texto */
 main.content .drawing p { max-width: none; margin: 1.5rem 0; } .drawing img { display: block; width: 100%; height: auto; }
 .table + p { margin-top: 1.6rem; }
+/* o post mais recente: texto à esquerda e a imagem dele à direita; no celular, a imagem vem acima do título */
+@media (min-width: 768px) {
+  .with-figure { grid-template-rows: auto auto 1fr; }
+  .with-figure > .display, .with-figure > .lead-more { grid-column: 1; }
+  .with-figure > .lead-figure { grid-column: 2; grid-row: 2 / 4; align-self: start; }
+  .with-figure .summary { margin-top: 1.4rem; }
+}
 /* posts anteriores: mesma grade, mesma altura de desenho, texto sempre embaixo */
 .earlier { margin: clamp(3rem, 6vw, 5.5rem) var(--edge) 0; }
 .earlier-title { margin: 0 0 2rem; padding: 0; border: 0; opacity: 1; font-size: 1.3rem; font-weight: 600; }
 .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(3rem, 5vw, 4.5rem) clamp(2rem, 5vw, 4.5rem); }
 .row-post { position: relative; }
-.row-figure .art { aspect-ratio: 4 / 3; } .row-figure .ink { display: block; width: 100%; height: auto; }
+.row-figure .art { aspect-ratio: 4 / 3; } :is(.row-figure, .lead-figure) .ink { display: block; width: 100%; height: auto; }
 .row-text { margin-top: 1.4rem; max-width: 32em; }
 .row-text h3 { margin: 0; opacity: 1; font-size: clamp(1.5rem, 2.2vw, 1.9rem); line-height: 1.15; letter-spacing: -.012em; text-wrap: balance; }
 .row-text h3 a { color: var(--ink); font-weight: 400; text-decoration: none; }

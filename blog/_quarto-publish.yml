@@ -1,5 +1,7 @@
 # Versão que vai ao ar (npm run build:blog). Os rascunhos (draft: true) ficam de fora.
 project:
   output-dir: _publish
+  resources:
+    - CNAME   # endereço do blog no GitHub Pages
 website:
   draft-mode: gone

@@ -1,4 +1,4 @@
-# Blog de www.dmoura.tech/blog
+# Blog de blog.dmoura.tech
 #   prévia:  quarto preview blog
 #   capas:   Rscript _R/covers.R   (rodar dentro de blog/, ao criar ou mudar um post)
 project:
@@ -23,7 +23,7 @@ lang: en
 
 website:
   title: "Daniel Moura"
-  site-url: https://www.dmoura.tech/blog
+  site-url: https://blog.dmoura.tech
   description: "Notas de trabalho sobre estatística, biologia e meio ambiente."
   favicon: assets/favicon.svg
   open-graph: true
@@ -55,7 +55,7 @@ website:
       - text: ORCID
         href: https://orcid.org/0000-0002-5800-8190
       - text: RSS
-        href: https://www.dmoura.tech/blog/index.xml
+        href: https://blog.dmoura.tech/index.xml
 
 format:
   html:

@@ -147,6 +147,10 @@ main.content .drawing p { max-width: none; margin: 1.5rem 0; } .drawing img { di
 .post-opening .field-plot { height: clamp(250px, 28vw, 430px); }
 .with-plate .opening-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); align-items: end; }
 .with-plate .display { font-size: clamp(2.3rem, 4.5vw, 3.7rem); }
+/* imagem principal acima do título */
+.opening-ink img { display: block; width: min(100%, 35rem); height: auto; }
+.with-ink .opening-text { grid-template-columns: minmax(0, 1fr); padding-top: 1rem; }
+.with-ink .display { max-width: 15em; font-size: clamp(2.3rem, 4.5vw, 3.7rem); }
 .opening-plate { width: 100%; height: auto; max-height: 32rem; object-fit: contain; }
 
 .lede p { font-size: 1.32rem; line-height: 1.45; letter-spacing: -.004em; }
@@ -163,6 +167,8 @@ main.content a.cite-ref, main.content a.note-label[href*="citeref"] { color: var
 main.content a.footnote-ref, main.content a.note-label[href*="noteref"] { color: var(--leaf); }
 main.content a:hover, main.content a:focus-visible { color: var(--sun-text); }
 main.content a:is(.quarto-xref, .footnote-ref, .note-label[href*="noteref"]):is(:hover, :focus-visible) { color: var(--leaf); }
+/* endereço longo quebra em vez de alargar a página no celular */
+main.content { overflow-wrap: anywhere; } main.content table { overflow-wrap: normal; }
 main.content section { margin-bottom: 0; }
 nav[role="doc-toc"] > h2 { font-size: .9rem !important; font-style: italic; font-weight: 400; }
 .sidebar nav[role="doc-toc"] ul a.nav-link { border-left-color: var(--rule); }

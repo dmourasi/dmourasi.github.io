@@ -28,7 +28,6 @@ const [lead, ...rest] = items;
     <div class="lead-more">
       <p class="summary"><%= summary(lead) %></p>
       <p class="when"><%= when(lead) %></p>
-      <p class="art-now"></p>
     </div>
   </div>
   <% if (lead.art) { %><img class="art-still" src="<%- dir(lead) %>card.png" alt="<%- lead["image-alt"] %>"><% } %>

@@ -176,7 +176,7 @@ Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vê
 
 ### Home em tinta (em teste desde 22/12/2026)
 
-- **Abertura:** uma faixa alongada no topo, acima do título, com a serra em pincel seco, sol em aguada, névoa, mandacaru e um vaqueiro pequeno. O contorno é a duração do dia em Sapporo, do equinócio de março ao de setembro. É a mesma cena para qualquer post; o título muda, o desenho não. Substitui os 52 traços de luz do dia, que ficam para quando esse post descer para a lista.
+- **Abertura:** uma faixa alongada no topo, acima do título, com a serra em pincel seco, sol em aguada, névoa, mandacaru e um vaqueiro pequeno. O contorno é a duração do dia em Sapporo, do equinócio de março ao de setembro. É a mesma cena para qualquer post; o título muda, o desenho não. Um fio de 1 px, mais claro que `rule`, separa a serra do conteúdo; o desenho não leva legenda. Substitui os 52 traços de luz do dia, que ficam para quando esse post descer para a lista.
 - **Posts anteriores:** grade de duas colunas iguais, nas mesmas margens do resto da página; uma coluna no celular.
 - **Rodapé, em todas as páginas:** uma cena só. Foto, nome e bio ficam sobre o chão, à esquerda; a jurema-preta (*Mimosa tenuiflora*) nasce do mesmo chão, à direita. Em telas menores que 992 px, um fica abaixo do outro.
 - **Estação:** a jurema muda com o mês (`CALENDAR`, em `home-art.js`): seca, em flor, na primeira chuva ou com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB), quatro coletas em um lugar. Agosto a novembro (flor) vem do artigo; abril e dezembro, das coletas; janeiro a março e maio a julho são dedução, conferida pelo autor em 22/12/2026. Para ver um mês: `index.html?month=9`.

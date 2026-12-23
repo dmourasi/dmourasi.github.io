@@ -93,7 +93,6 @@
   // --- luz do dia: mesma fórmula de _R/daylength.R (Forsythe et al., 1995) ---
   const RAD = Math.PI / 180, RECIFE = -8.05, SAPPORO = 43.06;
   const hours = (lat, doy) => { const d = Math.asin(0.39795 * Math.cos(0.2163108 + 2 * Math.atan(0.9671396 * Math.tan(0.0086 * (doy - 186))))), x = (Math.sin(0.8333 * RAD) + Math.sin(lat * RAD) * Math.sin(d)) / (Math.cos(lat * RAD) * Math.cos(d)); return 24 - (24 / Math.PI) * Math.acos(x); };
-  const hm = (h) => { const m = Math.round(h * 60); return `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")} min`; };
   const now = new Date(), month = now.getMonth();
   const today = Math.round((Date.UTC(2025, month, Math.min(now.getDate(), month === 1 ? 28 : 31)) - Date.UTC(2025, 0, 1)) / 864e5) + 1;
   const week = Math.min(51, Math.floor((today - 1) / 7));
@@ -242,10 +241,9 @@
     author.insertAdjacentHTML("beforebegin", `<figure class="season"><div class="art" data-art="jurema" role="img"></div><figcaption>${own ? "<span></span>" : `<a></a>`}</figcaption></figure>`);
   }
   const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
-  const note = document.querySelector(".art-now");
   // textos que mudam com o idioma escolhido (assets/lang.js)
   const words = () => {
-    const pt = document.documentElement.dataset.ui !== "en", figure = document.querySelector(".season"), rec = `<span>${hm(hours(RECIFE, today))}</span>`, sap = `<span>${hm(hours(SAPPORO, today))}</span>`;
+    const pt = document.documentElement.dataset.ui !== "en", figure = document.querySelector(".season");
     if (figure) {
       const [when, alt] = season.text[pt ? "pt" : "en"], caption = figure.querySelector("figcaption > *");
       figure.querySelector(".art").setAttribute("aria-label", alt);
@@ -253,9 +251,6 @@
       if (caption.tagName === "A") caption.href = new URL(pt ? "../jurema/index.html" : "../jurema/en.html", HERE).href;
       figure.lang = pt ? "pt" : "en";
     }
-    if (note) note.innerHTML = pt
-      ? `O contorno da serra é a duração do dia em Sapporo, do equinócio de março ao de setembro. <b>Hoje</b>, ${rec} no Recife e ${sap} em Sapporo.`
-      : `The outline of the mountain is the length of the day in Sapporo, from the March equinox to the September one. <b>Today</b>, ${rec} in Recife and ${sap} in Sapporo.`;
   };
   words();
   document.addEventListener("ui-lang", words);

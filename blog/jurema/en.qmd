@@ -17,11 +17,11 @@ The jurema-preta (*Mimosa tenuiflora*) is a prickly tree of the Brazilian semi-a
 ## One tree, four moments
 
 ::: {.drawing}
-![](seasons.png){.only-light fig-alt="The same tree four times: bare in front of an orange sun, with white flower spikes, under the first rain with pale leaves, and in full leaf."}
-![](seasons-dark.png){.only-dark fig-alt="The same tree four times: bare in front of an orange sun, with white flower spikes, under the first rain with pale leaves, and in full leaf."}
+![](seasons.png){.only-light fig-alt="The same tree four times: bare in front of an orange sun, with flower spikes in faded orange, under the first rain with pale green young leaves, and in full dark green leaf."}
+![](seasons-dark.png){.only-dark fig-alt="The same tree four times: bare in front of an orange sun, with flower spikes in faded orange, under the first rain with pale green young leaves, and in full dark green leaf."}
 :::
 
-From left to right: dry season, in flower, first rain and full leaf. The drawings follow four field visits to Santa Teresinha, in Paraíba, by [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
+From left to right: dry season, in flower, first rain and full leaf. The real flower is white; here it takes the orange of the sun, faded, which is the color of this blog. The drawings follow four field visits to Santa Teresinha, in Paraíba, by [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
 
 | Visit | Green leaves | Flowers |
 |:--|--:|--:|

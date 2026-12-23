@@ -3,8 +3,8 @@
 globalThis.Tinta = (() => {
   // cores iguais a blog/styles/light.scss e dark.scss; se lá mudar, mudar aqui
   const CORES = {
-    dia: { papel: [232, 232, 226], tinta: [24, 27, 27], sol: [212, 70, 27] },
-    noite: { papel: [21, 25, 26], tinta: [228, 230, 223], sol: [238, 106, 56] },
+    dia: { papel: [232, 232, 226], tinta: [24, 27, 27], sol: [212, 70, 27], folha: [18, 82, 16] },
+    noite: { papel: [21, 25, 26], tinta: [228, 230, 223], sol: [238, 106, 56], folha: [165, 208, 140] },
   };
   const css = (c, a = 1) => "rgb(" + c.join(" ") + " / " + a + ")";
   // --- acaso com semente: o desenho é sempre o mesmo ---
@@ -227,13 +227,16 @@ globalThis.Tinta = (() => {
       g.beginPath(); g.moveTo(...a[0]); a.forEach((q) => g.lineTo(...q)); g.lineTo(...b[N]); b.reverse().forEach((q) => g.lineTo(...q)); g.closePath(); g.fill(); g.lineJoin = g.lineCap = "round"; g.strokeStyle = g.fillStyle; if (A === 1) { g.lineWidth = Math.min(...L) * 0.5; g.stroke(); }
     };
     // árvore: galhos [pontos, larguras] e copas [x, y, meia largura] em unidades de altura 100, pé em 0
-    const arvore = (x, y, h, { galhos, copas, densa = 5, fina = 1, cai = 0, clara = false, espiga = [7, 2], corFlor }, { folhas = 1, nova = 0, flor = 0, espelha = false, semente = 5 } = {}) => {
+    const arvore = (x, y, h, { galhos, copas, densa = 5, fina = 1, cai = 0, clara = false, espiga = [7, 2], corFlor }, { folhas = 1, nova = 0, flor = 0, espelha = false, semente = 5, colorida = false } = {}) => {
+      // colorida: folha em verde discreto e flor no urucum do sol, desbotado
+      const verde = colorida && mistura(mistura(c.tinta, c.folha, 0.72), c.papel, c.papel[0] < 128 ? 0.3 : 0.1), rosto = colorida && mistura(c.sol, c.papel, 0.55), fio = colorida && mistura(c.sol, c.papel, 0.3);
       const s = h / 100, e = espelha ? -1 : 1, r = rng(semente), Q = ([a, b]) => [x + a * s * e, y - b * s];
       const folhagem = (frente) => { for (const [cx, cy, l] of copas) for (let i = 0; i < Math.round(densa * folhas); i++) {
         const a = cx + (r() - 0.5) * l * 1.1, b = cy + (r() - 0.5) * 9, w = l * (0.28 + 0.5 * r()), preto = r() * (1 - 0.5 * nova), A = preto > 0.66 ? 0.95 : preto > 0.35 ? 0.5 : 0.2; if (r() < 0.5 === frente) continue;
         molhado([[a - w, b - 0.8 * r()], [a - w * 0.2, b + 1.2 * (r() - 0.3)], [a + w, b - 1.6 * r() - cai * w * (0.4 + r())]].map((q, k) => Q(k ? q : [q[0], q[1] - cai * w * (0.4 + r())])), [0.8, 2 + 2.4 * r(), 1.8 + 1.6 * r(), 0.7].map((v) => v * s * fina), A, i + cx);
       } };
-      folhagem(false);
+      const pintada = (frente) => { const t = c.tinta; if (verde) c.tinta = verde; try { folhagem(frente); } finally { c.tinta = t; } };
+      pintada(false);
       galhos.forEach(([P, L], i) => molhado(P.map(Q), L.map((v) => v * s), 1, i + 2));
       // casca clara: papel por dentro do contorno
       if (clara) { const t = c.tinta; c.tinta = c.papel; try { for (const [P, L] of galhos) { const l = L.map((v) => Math.max(0.05, v - 1.5)); molhado(P.map(Q), l.map((v) => v * s), 0.999, 3); } } finally { c.tinta = t; } }
@@ -241,12 +244,12 @@ globalThis.Tinta = (() => {
       // ramos finos em forquilhas: poucos com folha, muitos sem
       const ramo = (a, b, dir, len, w, n) => { if (!n) return; const X = a + Math.cos(dir) * len, Y = b + Math.sin(dir) * len; if (n === 1) pontas.push([X, Y, dir]); const k = (r() - 0.5) * len * 0.35; molhado([[a, b], [(a + X) / 2 + k, (b + Y) / 2 - k * 0.4], [X, Y]].map(Q), [w * s, w * 0.6 * s], 1, n + a); for (const d of [-1, 1]) if (r() < 0.86) ramo(X, Y, dir + d * (0.32 + 0.42 * r()), len * (0.58 + 0.24 * r()), w * 0.62, n - 1); };
       const fundo = folhas < 0.5 ? 4 : 2; for (const [P, L] of galhos) { const f = P[P.length - 1], p = P[P.length - 2], dir = Math.atan2(f[1] - p[1], f[0] - p[0]); ramo(f[0], f[1], dir + 0.25, 13, L[L.length - 1] * 0.95, fundo); ramo(p[0], p[1], dir + (r() < 0.5 ? 0.9 : -0.6), 11, L[L.length - 1] * 0.75, fundo - 1); }
-      folhagem(true);
+      pintada(true);
       // espigas: escovinha de fios finos sobre papel (flor branca) ou pincelada em corFlor. Sorteio próprio, para não mudar a árvore
       if (flor > 0) { const q = rng(semente + 71), lugares = pontas.concat(copas.flatMap(([a, b, l]) => [0, 1, 2].map(() => [a + (q() - 0.5) * l * 1.6, b + (q() - 0.3) * 9, 1.5])));
         for (const [a, b, dir] of lugares) { if (q() > flor) continue; const len = espiga[0] * (0.7 + 0.6 * q()), w = espiga[1], d = dir * 0.5 + 0.78 + (q() - 0.5) * 0.7, P = [[a, b], [a + Math.cos(d) * len * 0.5 + 0.5, b + Math.sin(d) * len * 0.5], [a + Math.cos(d) * len, b + Math.sin(d) * len]].map(Q), t = c.tinta;
-          c.tinta = corFlor || (c.papel[0] < 128 ? t : c.papel); try { molhado(P, [w * 0.35, w * (corFlor || c.papel[0] < 128 ? 0.95 : 1.7), w * 0.5].map((v) => v * s), corFlor ? 0.55 + 0.4 * q() : 0.999, a); } finally { c.tinta = t; }
-          if (!corFlor) { g.save(); g.strokeStyle = css(c.tinta, 0.75); g.lineCap = "round"; g.lineWidth = Math.max(0.5, 0.17 * s); g.beginPath(); for (let k = 0; k < 15; k++) { const z = 0.04 + k * 0.066, m = Math.min(2, Math.max(0, z * 2)), j = Math.min(1, Math.floor(m)), px = P[j][0] + (P[j + 1][0] - P[j][0]) * (m - j), py = P[j][1] + (P[j + 1][1] - P[j][1]) * (m - j), l = w * s * (0.4 + 0.42 * Math.sin(Math.PI * z)) * (0.8 + 0.5 * q()); for (const lado of [-1, 1]) { const D2 = -(espelha ? Math.PI - d : d) + lado * (0.75 + 1.25 * q()); g.moveTo(px, py); g.lineTo(px + Math.cos(D2) * l, py + Math.sin(D2) * l); } } g.stroke(); g.restore(); } } }
+          c.tinta = rosto || corFlor || (c.papel[0] < 128 ? t : c.papel); try { molhado(P, [w * 0.35, w * (corFlor || (!rosto && c.papel[0] < 128) ? 0.95 : 1.7), w * 0.5].map((v) => v * s), corFlor ? 0.55 + 0.4 * q() : 0.999, a); } finally { c.tinta = t; }
+          if (!corFlor) { g.save(); g.strokeStyle = css(fio || c.tinta, 0.75); g.lineCap = "round"; g.lineWidth = Math.max(0.5, 0.17 * s); g.beginPath(); for (let k = 0; k < 15; k++) { const z = 0.04 + k * 0.066, m = Math.min(2, Math.max(0, z * 2)), j = Math.min(1, Math.floor(m)), px = P[j][0] + (P[j + 1][0] - P[j][0]) * (m - j), py = P[j][1] + (P[j + 1][1] - P[j][1]) * (m - j), l = w * s * (0.4 + 0.42 * Math.sin(Math.PI * z)) * (0.8 + 0.5 * q()); for (const lado of [-1, 1]) { const D2 = -(espelha ? Math.PI - d : d) + lado * (0.75 + 1.25 * q()); g.moveTo(px, py); g.lineTo(px + Math.cos(D2) * l, py + Math.sin(D2) * l); } } g.stroke(); g.restore(); } } }
     };
     // jurema-preta (Mimosa tenuiflora): tronco inclinado, forquilha baixa, copa aberta em camadas. folhas: 1 com chuva, 0 na seca
     const PRETA = {

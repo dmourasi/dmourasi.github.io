@@ -17,11 +17,11 @@ A jurema-preta (*Mimosa tenuiflora*) é uma árvore espinhosa do semiárido bras
 ## Uma árvore, quatro momentos
 
 ::: {.drawing}
-![](seasons.png){.only-light fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores brancas, sob a primeira chuva com folhas claras, e com a copa cheia."}
-![](seasons-dark.png){.only-dark fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores brancas, sob a primeira chuva com folhas claras, e com a copa cheia."}
+![](seasons.png){.only-light fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores em laranja desbotado, sob a primeira chuva com folhas novas em verde claro, e com a copa cheia em verde escuro."}
+![](seasons-dark.png){.only-dark fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores em laranja desbotado, sob a primeira chuva com folhas novas em verde claro, e com a copa cheia em verde escuro."}
 :::
 
-Da esquerda para a direita: seca, em flor, primeira chuva e copa cheia. Os desenhos seguem quatro visitas de campo a Santa Teresinha, na Paraíba, feitas por [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
+Da esquerda para a direita: seca, em flor, primeira chuva e copa cheia. A flor de verdade é branca; aqui ela leva o laranja do sol, desbotado, que é a cor deste blog. Os desenhos seguem quatro visitas de campo a Santa Teresinha, na Paraíba, feitas por [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
 
 | Visita | Folhas verdes | Flores |
 |:--|--:|--:|

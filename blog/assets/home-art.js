@@ -172,9 +172,9 @@
   // Para ver outro mês, em qualquer página: ?month=6
   const SEASONS = {
     seca: { en: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."], pt: ["na seca", "Uma jurema sem folhas diante de um sol alaranjado, com folhas caídas no chão."] },
-    flor: { en: ["in flower", "A jurema tree with a few leaves and many white flower spikes."], pt: ["em flor", "Uma jurema com poucas folhas e muitas espigas de flores brancas."] },
-    "primeira-chuva": { en: ["at the first rain", "A jurema tree with pale young leaves under the rain."], pt: ["na primeira chuva", "Uma jurema com folhas novas e claras sob a chuva."] },
-    chuva: { en: ["in full leaf", "A jurema tree with a full dark canopy and grass around it."], pt: ["com a copa cheia", "Uma jurema com a copa cheia e escura e capim em volta."] },
+    flor: { en: ["in flower", "A jurema tree with a few green leaves and many flower spikes in faded orange."], pt: ["em flor", "Uma jurema com poucas folhas verdes e muitas espigas de flores em laranja desbotado."] },
+    "primeira-chuva": { en: ["at the first rain", "A jurema tree with pale green young leaves under the rain."], pt: ["na primeira chuva", "Uma jurema com folhas novas, em verde claro, sob a chuva."] },
+    chuva: { en: ["in full leaf", "A jurema tree with a full dark green canopy and grass around it."], pt: ["com a copa cheia", "Uma jurema com a copa cheia, em verde escuro, e capim em volta."] },
   };
   const CALENDAR = ["primeira-chuva", "chuva", "chuva", "chuva", "chuva", "seca", "seca", "flor", "flor", "flor", "flor", "primeira-chuva"];
   const asked = Number(new URLSearchParams(location.search).get("month")), state = CALENDAR[asked >= 1 && asked <= 12 ? Math.floor(asked) - 1 : month];
@@ -207,8 +207,8 @@
         if (state === "seca") T.sol(x0 + 74, base - 178, 46);
         T.nevoa({ base: base + 6, altura: 150, x0: wide ? w * 0.42 : 0, x1: w, some: [0.35, 0.25], forca: state === "chuva" || state === "primeira-chuva" ? 0.2 : 0.12 });
         if (state === "primeira-chuva") for (let i = 0; i < 24; i++) { const x = x0 - 130 + r() * 290, y = 6 + r() * 70, l = 22 + r() * 36; T.pincel([[x, y], [x - l * 0.22, y + l]], 0.9, { opaco: 0.42, seco: 0, duplo: true, semente: i }); }
-        T.jurema(far, Y(far) + 1, 58, { estacao: state, semente: 8, espelha: true });
-        T.jurema(x0, Y(x0) + 2, tall, { estacao: state });
+        T.jurema(far, Y(far) + 1, 58, { estacao: state, semente: 8, espelha: true, colorida: true });
+        T.jurema(x0, Y(x0) + 2, tall, { estacao: state, colorida: true });
         band(0, w * 0.62, 3, 4); band(w * 0.45, w, 4, 4.6, { semente: 3 }); band(far + 20, x0 - 60, 20, 2.2, { opaco: 0.5 }); band(x0 + 20, w * 0.95, 21, 2.4, { opaco: 0.55, semente: 7 });
         if (state === "seca") for (let i = 0; i < 16; i++) { const x = x0 - 120 + r() * 230, y = Y(x) + 8 + r() * 13; T.pincel([[x, y], [x + 5 + 4 * r(), y - 1.5 + 3 * r()]], 1.7, { opaco: 0.7, duplo: true, semente: i }); }
         if (state === "chuva") for (const q of [-170, 95, 150]) T.capim(x0 + q, Y, { n: 8, escala: 0.8, semente: q + 200 });
@@ -224,7 +224,7 @@
     const c = document.createElement("canvas"), pal = palette(), scene = SCENES[el.dataset.art];
     if (scene) {
       const { k, size, draw } = scene(W, H);
-      Object.assign(Tinta.CORES[pal.night ? "noite" : "dia"], { papel: pal.paper, tinta: pal.ink, sol: pal.sun });
+      Object.assign(Tinta.CORES[pal.night ? "noite" : "dia"], { papel: pal.paper, tinta: pal.ink, sol: pal.sun, folha: pal.leaf });
       Tinta.desenhar(c, { desenhar: draw }, { noite: pal.night, escala: k * DPR, tamanho: size });
     } else {
       Object.assign(c, { width: Math.ceil(W * DPR), height: Math.ceil(H * DPR) });

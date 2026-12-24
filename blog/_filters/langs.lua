@@ -7,7 +7,7 @@ local VERSIONS = {
   { file = "es", code = "es", label = "Leer en español" },
   { file = "ja", code = "ja", label = "日本語で読む" },
 }
-local SITE = "https://blog.dmoura.tech/"
+local SITE = "https://dmourasi.github.io/blog/"
 
 local function exists(name, draft)
   local file = io.open(name .. ".qmd", "r")

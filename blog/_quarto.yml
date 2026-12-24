@@ -1,4 +1,4 @@
-# Blog de blog.dmoura.tech
+# Blog de dmourasi.github.io/blog. O endereço está em site-url, no link do RSS e em _filters/langs.lua
 #   prévia:  quarto preview blog
 #   capas:   Rscript _R/covers.R   (rodar dentro de blog/, ao criar ou mudar um post)
 project:
@@ -23,7 +23,7 @@ lang: en
 
 website:
   title: "Daniel Moura"
-  site-url: https://blog.dmoura.tech
+  site-url: https://dmourasi.github.io/blog
   description: "Notas de um biólogo sobre ciência, tecnologia e produtividade."
   favicon: assets/favicon.svg
   open-graph: true
@@ -55,7 +55,7 @@ website:
       - text: ORCID
         href: https://orcid.org/0000-0002-5800-8190
       - text: RSS
-        href: https://blog.dmoura.tech/index.xml
+        href: https://dmourasi.github.io/blog/index.xml
 
 format:
   html:

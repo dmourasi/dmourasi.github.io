@@ -1,6 +1,9 @@
 ---
 # Versão em inglês do modelo. As instruções estão no index.qmd desta pasta.
 # Use as mesmas chaves [@...], na mesma ordem, e as mesmas fotos.
+# Para outra língua, copie este arquivo como es.qmd ou ja.qmd, troque "lang" e acrescente ao cabeçalho:
+#   espanhol:  toc-title: "En este texto"   date-format: "D [de] MMMM [de] YYYY"
+#   japonês:   toc-title: "目次"             date-format: "YYYY年M月D日"
 draft: true
 
 title: "Post title"
@@ -14,8 +17,6 @@ date: 2026-01-31                       # igual ao do index.qmd
 # related: [entomologia-forense, manchas-de-sangue]
 
 lang: en
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 First paragraph.

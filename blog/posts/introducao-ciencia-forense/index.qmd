@@ -3,13 +3,18 @@ title: "Introdução à Ciência Forense"
 description: "O caso de Jennifer Thompson mostra por que a memória de uma testemunha não basta."
 title-en: "Introduction to forensic science"
 description-en: "The case of Jennifer Thompson shows why a witness's memory is not enough."
+title-es: "Introducción a la ciencia forense"
+description-es: "El caso de Jennifer Thompson muestra por qué la memoria de un testigo no basta."
+title-ja: "法科学入門"
+description-ja: "ジェニファー・トンプソンの事件は、目撃者の記憶だけでは不十分な理由を教えてくれます。"
 translation: en.html
-translation-label: "Read in English"
 date: 2024-10-19
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de um olho aberto, com a íris alaranjada que some embaixo."
 image-alt-en: "Ink drawing of an open eye with an orange iris that fades towards the bottom."
+image-alt-es: "Dibujo en tinta de un ojo abierto, con el iris anaranjado que se desvanece hacia abajo."
+image-alt-ja: "見開いた目の墨絵。オレンジ色の虹彩が下に向かって薄れていく。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

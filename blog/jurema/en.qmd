@@ -6,8 +6,6 @@ image-alt: "The same tree four times: bare, in flower, under the first rain and 
 title-block-banner: true
 toc: false
 lang: en
-translation: index.html
-translation-label: "Ler em português"
 template-partials:
   - ../_templates/title-block.html
 ---

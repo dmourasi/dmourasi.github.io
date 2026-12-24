@@ -63,7 +63,7 @@ format:
       light: [default, styles/base.scss, styles/light.scss]
       dark: [default, styles/base.scss, styles/dark.scss]
     css: [assets/fonts.css, assets/mark.css]
-    filters: [_filters/charts.lua, _filters/related.lua, _filters/notes.lua, _filters/links.lua]
+    filters: [_filters/langs.lua, _filters/charts.lua, _filters/related.lua, _filters/notes.lua, _filters/links.lua]
     html-math-method: mathml
     highlight-style: a11y
     code-copy: true
@@ -71,7 +71,7 @@ format:
     fig-responsive: true
     include-in-header:
       - text: |
-          <script>/* idioma do menu, da home e do rodapé: escolha salva, depois Brasil pelo fuso horário ou navegador em português */(() => { let l = new URLSearchParams(location.search).get("lang"); try { l = l || localStorage.getItem("lang"); } catch {} if (l !== "pt" && l !== "en") { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; l = /^(Brazil\/|America\/(Sao_Paulo|Recife|Bahia|Fortaleza|Belem|Maceio|Araguaina|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Santarem|Rio_Branco|Porto_Acre|Eirunepe|Noronha)$)/.test(z) || /^pt/i.test(navigator.language) ? "pt" : "en"; } document.documentElement.dataset.ui = l; })();</script>
+          <script>/* idioma do menu, da home e do rodapé: escolha salva, depois Brasil pelo fuso horário, depois o idioma do navegador */(() => { let l = new URLSearchParams(location.search).get("lang"); try { l = l || localStorage.getItem("lang"); } catch {} if (!/^(pt|en|es|ja)$/.test(l)) { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; l = /^(Brazil\/|America\/(Sao_Paulo|Recife|Bahia|Fortaleza|Belem|Maceio|Araguaina|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Santarem|Rio_Branco|Porto_Acre|Eirunepe|Noronha)$)/.test(z) || /^pt/i.test(navigator.language) ? "pt" : (/^(es|ja)/i.exec(navigator.language) || ["en"])[0].toLowerCase(); } document.documentElement.dataset.ui = l; })();</script>
     include-after-body:
       - text: |
           <script src="/assets/lang.js" defer></script>

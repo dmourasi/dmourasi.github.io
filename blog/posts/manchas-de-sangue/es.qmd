@@ -1,0 +1,44 @@
+---
+title: "Patrones de manchas de sangre: los principios básicos de la hematología forense"
+description: "La forma de una mancha guarda el ángulo y el origen de la gota. Para leerla se usa más física y trigonometría que biología."
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de manchas alargadas cuyos ejes vuelven a un mismo punto, un círculo anaranjado."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [introducao-ciencia-forense, estagios-da-decomposicao]
+---
+
+![](foto-1.jpg){fig-alt="Manchas rojas de formas y tamaños variados sobre fondo blanco: gotas redondas, regueros y salpicaduras."}
+
+¿Puedes entender qué indican las manchas de sangre de arriba?
+
+En el análisis de la escena de un crimen, sobre todo en delitos violentos con agresión u homicidio, es común encontrar sangre dispersa por el lugar. Esa distribución sigue patrones determinados por el origen desde el que se proyectó la gota. Esa dinámica cuenta una historia que el perito criminal debe interpretar.
+
+Para comprender el mecanismo de formación de las gotas y manchas de sangre hacen falta muchos más conocimientos de física y trigonometría que de biología o química. Una de las primeras características de la mancha que se analiza es su diámetro. En un goteo perpendicular, es decir, a 90° respecto al suelo, esta dimensión tiene una relación directa con la altura de la caída (así como con la cantidad de sangre). Esto se debe a la conservación de la **energía mecánica**: cuanto mayor es la caída, mayor es la energía potencial y, en consecuencia, mayor el diámetro de la gota de sangre. Sin embargo, debemos tener en cuenta que no es una relación lineal [@adam2012; @james2009].
+
+Otro detalle que podemos notar tras el impacto y la disipación de energía de la gota es la formación de coronas en el borde y, a veces, de proyecciones espinosas. Las gotas satélite se forman por la disipación de energía durante el impacto y tienden a situarse de forma convergente respecto a la mancha principal. Estas características evidencian la velocidad del impacto y la altura [@adam2012].
+
+![A la izquierda, una gota con corona, y a la derecha, una gota con espinas. Ambas tienen una trayectoria perpendicular en caída libre.](foto-2.png){fig-alt="Dos gotas redondas vistas desde arriba: una con el borde ondulado y otra con puntas finas en todo el contorno."}
+
+Cuando el trayecto fue rectilíneo, es fácil identificar la dirección de convergencia, por la relación directa entre la altura y el diámetro. Aunque la gota de sangre tiene forma esférica durante el recorrido, cuando el ángulo varía adquiere una forma ovalada en el impacto. La anatomía de esa mancha se divide en dos partes, llamadas **cabeza** y **cola**. La cabeza es la parte principal, de forma ovalada, y la cola tiene una forma irregular que determina la dirección del trayecto recorrido. La deformación de la cabeza y de la cola varía según el ángulo de impacto: por lo general, cuanto menor es el ángulo, más alargada es la forma [@adam2012; @james2009]. Si conocemos la dirección de la gota de sangre, podemos reconstruir la trayectoria bidimensional desde su origen.
+
+![De izquierda a derecha, los ángulos son de 80°, 60° y 40°. En la parte inferior, el ángulo es de 20°.](foto-3.png){fig-alt="Cuatro manchas, de la más redonda a la más alargada; la última tiene una cola larga y fina."}
+
+Para determinar el ángulo de origen se aplican las propiedades trigonométricas del triángulo rectángulo. El largo de la cabeza equivale a la hipotenusa y el ancho equivale al cateto; por lo tanto, el ángulo es el *arcoseno* del ancho dividido entre el largo de la mancha [@james2009]. Si se conocen la distancia de la mancha al punto de origen en la vista bidimensional y el ángulo de impacto de la gota, es posible calcular el origen tridimensional. Ese punto de origen es la multiplicación de la distancia de la mancha por la tangente del ángulo de impacto.
+
+![Representación esquemática de la estimación del punto de origen de las gotas de sangre mediante la tangente del ángulo de impacto (tgθ) y la distancia (d) entre la mancha de sangre y el punto de origen bidimensional.](foto-4.jpg){fig-alt="Triángulo rectángulo: la altura h del origen es la distancia d por la tangente del ángulo theta."}
+
+La velocidad con la que la sangre se proyecta contra la pared o el suelo también se refleja en su patrón morfológico y puede indicar qué mecanismo proyectó esas manchas. Cuanto mayor es la velocidad, mayor es la energía mecánica que afecta la tensión superficial de la sangre, lo que reduce el diámetro de las manchas [@james2009].
+
+Las **manchas de proyección de baja velocidad** tienen una velocidad de hasta 1,5 m/s, con manchas generalmente mayores de 3 milímetros de diámetro [@diasfilho2016]. Estas gotas de sangre provienen de arterias lesionadas que gotean sucesivamente o incluso de un instrumento cubierto de sangre que alguien transporta.
+
+Las **manchas de proyección de velocidad media** están entre 1,5 y 7,6 m/s, con diámetros de 1 a 3 mm [@diasfilho2016]. Suelen originarse por objetos punzocortantes o por impactos consecutivos de objetos contundentes en la misma región.
+
+Difícilmente las gotas de sangre causadas por instrumentos contundentes alcanzan una alta velocidad, aunque estos vayan acelerados; hay una gran diferencia con las armas de fuego. Por eso, por encima de 30 m/s se clasifican como **manchas de proyección de alta velocidad** y forman un rociado de sangre, pequeñas gotitas dispersas en la superficie, muy características [@diasfilho2016]. Las causan precisamente la perforación del cuerpo por proyectiles de arma de fuego o las explosiones.
+
+Esta clasificación por velocidad todavía aparece en libros, pero cayó en desuso: la diferencia entre velocidad media y alta pasó a verse como subjetiva y sujeta al sesgo de quien analiza [@ristenpart2013].
+
+La hematología reconstructiva es un área bien explorada, con gran potencial, e importante para entender la dinámica de los hechos. Sin embargo, hay que ser muy cauteloso al acusar a un sospechoso con base en estas técnicas.

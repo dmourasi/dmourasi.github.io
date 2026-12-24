@@ -11,7 +11,8 @@ $link-hover-color: $sun-text;
 $code-color: $ink;
 $code-block-bg: $well;
 
-$serif: "STIX Two Text", "Times New Roman", Times, serif;
+// as quatro últimas só desenham o japonês, que a STIX não tem; vêm do aparelho do leitor
+$serif: "STIX Two Text", "Times New Roman", Times, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", serif;
 $font-family-sans-serif: $serif;
 $headings-font-family: $serif;
 $headings-font-weight: 400;
@@ -58,11 +59,24 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--sun); outline-o
 .navbar .nav-item { margin: 0; padding: 0; }
 #quarto-header .quarto-navbar-tools { order: 2 !important; margin: 0 0 0 auto !important; padding: 0 !important; }
 
-/* idioma: o par PT/EN no menu e os textos em dobro da página inicial */
+/* idioma: os botões do menu (lista no celular) e os textos da página inicial, que vêm nas quatro línguas */
 .lang-switch { display: inline-flex; gap: .15rem; margin-right: .7rem; }
 .lang-switch button { min-width: 28px; min-height: 28px; padding: 0 .3rem; border: 0; background: none; color: var(--ink-muted); font: inherit; font-size: .85rem; }
 .lang-switch button:hover, .lang-switch [aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .45em; }
-html:not([data-ui="en"]) .tr[lang="en"], html[data-ui="en"] .tr[lang="pt"] { display: none; }
+.lang-list { display: none; }
+html:is([data-ui="pt"], :not([data-ui])) .tr:not([lang="pt"]), html[data-ui="en"] .tr:not([lang="en"]), html[data-ui="es"] .tr:not([lang="es"]), html[data-ui="ja"] .tr:not([lang="ja"]) { display: none; }
+
+/* japonês: o latim continua em itálico, o japonês fica em pé; linhas mais abertas e corpo menor nos títulos */
+:root:lang(ja) {
+  font-synthesis-style: none; line-break: strict;
+  body { line-height: 1.85; font-variant-numeric: lining-nums; }
+  .display { letter-spacing: 0; line-height: 1.3; word-break: auto-phrase; }
+  :is(.home-lead, .post-opening) .display { font-size: clamp(1.8rem, 3.5vw, 2.9rem); }
+  .row-text h3, main.content :is(h2, h3) { letter-spacing: 0; line-height: 1.4; word-break: auto-phrase; }
+  .row-text h3 { font-size: clamp(1.3rem, 1.9vw, 1.6rem); }
+  main.content h2 { font-size: 1.65rem; }
+  main.content, main.content > p, main.content > section { --measure: 36em; }
+}
 
 /* ---------- abertura (página inicial e posts) ---------- */
 .opening { background: var(--paper); color: var(--ink); margin: 0; }
@@ -230,13 +244,15 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
 #quarto-appendix.default pre, #quarto-appendix.default pre code, #quarto-appendix.default .quarto-appendix-citeas { color: var(--ink) !important; background: var(--well) !important; border: 0 !important; border-radius: 0; }
 #quarto-appendix.default .quarto-appendix-citeas { padding: .9rem 1.1rem; }
 
-.opening .translation { margin: .5rem 0 0; font-size: .9rem; } .opening .translation a { color: var(--ink); text-decoration: underline !important; text-underline-offset: .2em; }
+.opening .translation { margin: .5rem 0 0; font-size: .9rem; } .opening .translation a { display: inline-block; margin-right: 1.1em; color: var(--ink); text-decoration: underline !important; text-underline-offset: .2em; }
 .when .revised { margin-left: 1.2em; }
 
 
 /* foto sensível: só aparece com um clique */
 details.sensitive { margin: 1.6rem 0; } details.sensitive > summary { cursor: pointer; color: var(--ink) !important; padding: .8rem 1.1rem; background: var(--well); font-size: .95rem; }
 details.sensitive summary:lang(en)::after { content: " (show)" !important; } details.sensitive[open] summary:lang(en)::after { content: " (hide)" !important; }
+details.sensitive summary:lang(es)::after { content: " (mostrar)" !important; } details.sensitive[open] summary:lang(es)::after { content: " (ocultar)" !important; }
+details.sensitive summary:lang(ja)::after { content: "(表示)" !important; } details.sensitive[open] summary:lang(ja)::after { content: "(閉じる)" !important; }
 details.sensitive summary::after { content: " (mostrar)"; color: var(--ink-muted); } details.sensitive[open] summary::after { content: " (esconder)"; }
 /* foto mais estreita que o texto começa junto com a legenda */
 main .quarto-figure > figure > p { text-align: left; }
@@ -286,7 +302,10 @@ main .quarto-figure > figure > p { text-align: left; }
   .navbar .navbar-container { flex-wrap: nowrap; }
   .navbar .navbar-collapse { flex-grow: 0; order: 1; }
   .navbar .quarto-navbar-tools { order: 2 !important; display: flex; flex-wrap: nowrap; align-items: center; }
-  .lang-switch { margin-right: .2rem; } .lang-switch [aria-pressed="true"] { display: none; } /* no celular cabe só o outro idioma */
+  .lang-switch { margin-right: .2rem; } .lang-switch button { display: none; }
+  .lang-list { position: relative; display: grid; place-items: center; min-width: 32px; min-height: 32px; color: var(--ink); font-size: .85rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .45em; }
+  .lang-list select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font-size: 16px; }
+  .lang-list:focus-within { outline: 3px solid var(--sun); outline-offset: 1px; }
   .post-opening { margin-bottom: 2rem; }
   .lede p { font-size: 1.2rem; }
   .nav-footer { flex-direction: column; align-items: flex-start; gap: 1.6rem; }

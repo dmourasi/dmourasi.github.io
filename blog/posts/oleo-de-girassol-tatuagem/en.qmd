@@ -6,8 +6,6 @@ ink: true
 image: card.png
 image-alt: "Ink drawing of a sunflower with an orange drop of oil beside it."
 lang: en
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 You have probably heard this advice from your tattoo artist or from a friend who used it after getting inked. It has become quite a common practice, but what does science have to say about it?

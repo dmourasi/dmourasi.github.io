@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of a person crouching in a forest beside a small orange flag, with worms and mites in the soil below."
 lang: en
 related: [acarologia-forense, entomologia-forense]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 Human remains were found in a region of Switzerland. This kind of case tends to be hard to investigate because the scene offers so little information, including for estimating the time of death.

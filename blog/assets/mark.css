@@ -1,4 +1,10 @@
-@media (max-width: 374px) { #quarto-header .navbar .navbar-nav { gap: .5rem; } }
+/* celular estreito: o menu encolhe para caber com o idioma e o modo escuro */
+@media (max-width: 374px) {
+  #quarto-header .navbar .navbar-nav { gap: .5rem; }
+  #quarto-header .navbar > .navbar-container { padding-inline: .8rem !important; }
+  #quarto-header .navbar .nav-link { font-size: .72rem; }
+  #quarto-header .navbar .nav-item:first-child .nav-link { font-size: .85rem; }
+}
 
 /* Rodapé: o chão da marca, em pincel, com o mandacaru no vão. As formas são máscaras; a cor vem dos tokens. */
 .nav-footer { --plant: calc(100% - var(--edge) - 4.5rem); position: relative; }

@@ -6,8 +6,6 @@ image-alt: "A mesma árvore quatro vezes: sem folhas, em flor, sob a primeira ch
 title-block-banner: true
 toc: false
 lang: pt
-translation: en.html
-translation-label: "Read in English"
 template-partials:
   - ../_templates/title-block.html
 ---

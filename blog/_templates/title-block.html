@@ -7,7 +7,7 @@ $else$
       <h1 class="title display">$title$</h1>
       $if(description)$<p class="summary">$description$</p>$endif$
       $if(date)$<p class="when">$date$$if(date-modified)$<span class="revised">Revised $date-modified$</span>$endif$</p>$endif$
-      $if(translation)$<p class="translation"><a href="$translation$">$translation-label$</a></p>$endif$
+      $if(translations)$<p class="translation">$for(translations)$<a href="$translations.href$" lang="$translations.code$" hreflang="$translations.code$">$translations.label$</a>$sep$ $endfor$</p>$endif$
     </div>
     $if(hero)$<div class="field-read"></div>$endif$
     $if(plate)$<picture class="only-light"><source media="(max-width: 767px)" srcset="plate-narrow.png"><img class="opening-plate" src="$plate$" alt="$image-alt$"></picture><picture class="only-dark"><source media="(max-width: 767px)" srcset="plate-narrow-dark.png"><img class="opening-plate" src="plate-dark.png" alt="$image-alt$"></picture>$endif$

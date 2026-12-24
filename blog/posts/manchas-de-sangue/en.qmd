@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of elongated stains whose axes lead back to one point, an orange circle."
 lang: en
 related: [introducao-ciencia-forense, estagios-da-decomposicao]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 ![](foto-1.jpg){fig-alt="Red stains of varied shapes and sizes on a white background: round drops, trails and spatter."}

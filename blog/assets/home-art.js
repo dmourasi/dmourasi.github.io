@@ -170,10 +170,10 @@
   // Deduzidos entre essas datas e conferidos pelo autor em 22/12/2026: janeiro a março, maio, junho e julho.
   // Para ver outro mês, em qualquer página: ?month=6
   const SEASONS = {
-    seca: { en: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."], pt: ["na seca", "Uma jurema sem folhas diante de um sol alaranjado, com folhas caídas no chão."] },
-    flor: { en: ["in flower", "A jurema tree with a few green leaves and many flower spikes in faded orange."], pt: ["em flor", "Uma jurema com poucas folhas verdes e muitas espigas de flores em laranja desbotado."] },
-    "primeira-chuva": { en: ["at the first rain", "A jurema tree with pale green young leaves under the rain."], pt: ["na primeira chuva", "Uma jurema com folhas novas, em verde claro, sob a chuva."] },
-    chuva: { en: ["in full leaf", "A jurema tree with a full dark green canopy and grass around it."], pt: ["com a copa cheia", "Uma jurema com a copa cheia, em verde escuro, e capim em volta."] },
+    seca: { en: ["in the dry season", "A bare jurema tree in front of an orange sun, with fallen leaves on the ground."], es: ["en la época seca", "Una jurema sin hojas ante un sol anaranjado, con hojas caídas en el suelo."], ja: ["乾季の", "オレンジ色の太陽の前に立つ葉のないジュレマの木。地面には落ち葉。"], pt: ["na seca", "Uma jurema sem folhas diante de um sol alaranjado, com folhas caídas no chão."] },
+    flor: { en: ["in flower", "A jurema tree with a few green leaves and many flower spikes in faded orange."], es: ["en flor", "Una jurema con pocas hojas verdes y muchas espigas de flores en naranja desteñido."], ja: ["花の季節の", "緑の葉が少し残り、淡いオレンジ色の花穂をたくさんつけたジュレマの木。"], pt: ["em flor", "Uma jurema com poucas folhas verdes e muitas espigas de flores em laranja desbotado."] },
+    "primeira-chuva": { en: ["at the first rain", "A jurema tree with pale green young leaves under the rain."], es: ["con la primera lluvia", "Una jurema con hojas nuevas, en verde claro, bajo la lluvia."], ja: ["最初の雨を受ける", "雨の中、淡い緑の若葉をつけたジュレマの木。"], pt: ["na primeira chuva", "Uma jurema com folhas novas, em verde claro, sob a chuva."] },
+    chuva: { en: ["in full leaf", "A jurema tree with a full dark green canopy and grass around it."], es: ["con la copa llena", "Una jurema con la copa llena, en verde oscuro, y hierba alrededor."], ja: ["葉の茂った", "濃い緑の葉を茂らせたジュレマの木と、まわりの草。"], pt: ["com a copa cheia", "Uma jurema com a copa cheia, em verde escuro, e capim em volta."] },
   };
   const CALENDAR = ["primeira-chuva", "chuva", "chuva", "chuva", "chuva", "seca", "seca", "flor", "flor", "flor", "flor", "primeira-chuva"];
   const asked = Number(new URLSearchParams(location.search).get("month")), state = CALENDAR[asked >= 1 && asked <= 12 ? Math.floor(asked) - 1 : month];
@@ -236,20 +236,20 @@
   // a jurema entra antes da apresentação do autor. Sem JavaScript, fica o rodapé com o mandacaru (mark.css)
   const author = document.querySelector(".nav-footer");
   if (author) {
-    const page = new URL("../jurema/index.html", HERE), dir = (p) => p.replace(/(index|en)\.html$/, "");
+    const page = new URL("../jurema/index.html", HERE), dir = (p) => p.replace(/(index|en|es|ja)\.html$/, "");
     const own = dir(page.pathname) === dir(location.pathname);
     author.insertAdjacentHTML("beforebegin", `<figure class="season"><div class="art" data-art="jurema" role="img"></div><figcaption>${own ? "<span></span>" : `<a></a>`}</figcaption></figure>`);
   }
   const all = [...document.querySelectorAll("[data-art]")].filter((el) => ART[el.dataset.art] || SCENES[el.dataset.art]);
   // textos que mudam com o idioma escolhido (assets/lang.js)
   const words = () => {
-    const pt = document.documentElement.dataset.ui !== "en", figure = document.querySelector(".season");
+    const l = document.documentElement.dataset.ui || "pt", figure = document.querySelector(".season");
     if (figure) {
-      const [when, alt] = season.text[pt ? "pt" : "en"], caption = figure.querySelector("figcaption > *");
+      const [when, alt] = season.text[l], caption = figure.querySelector("figcaption > *");
       figure.querySelector(".art").setAttribute("aria-label", alt);
-      caption.textContent = `Jurema-preta ${when}`;
-      if (caption.tagName === "A") caption.href = new URL(pt ? "../jurema/index.html" : "../jurema/en.html", HERE).href;
-      figure.lang = pt ? "pt" : "en";
+      caption.textContent = l === "ja" ? `${when}ジュレマ・プレタ` : `Jurema-preta ${when}`;
+      if (caption.tagName === "A") caption.href = new URL(`../jurema/${l === "pt" ? "index" : l}.html`, HERE).href;
+      figure.lang = l;
     }
   };
   words();

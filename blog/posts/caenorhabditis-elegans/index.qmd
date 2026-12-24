@@ -3,13 +3,18 @@ title: "Qual o animal mais compreendido pela Ciência?"
 description: "Não é o rato nem o camundongo. É um verme de vida livre, do mesmo filo das lombrigas."
 title-en: "Which animal does science understand best?"
 description-en: "Not the rat, nor the mouse. It is a free-living worm from the same phylum as intestinal roundworms."
+title-es: "¿Qué animal comprende mejor la ciencia?"
+description-es: "No es la rata ni el ratón. Es un gusano de vida libre, del mismo filo que las lombrices intestinales."
+title-ja: "科学が最もよく理解している動物は？"
+description-ja: "ラットでもマウスでもありません。回虫と同じ門に属し、自由生活をする線虫です。"
 translation: en.html
-translation-label: "Read in English"
 date: 2025-05-23
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de um verme ondulado com uma fileira de ovos alaranjados no corpo, o rastro que ele deixa e três ovos já postos."
 image-alt-en: "Ink drawing of a wavy worm with a row of orange eggs in its body, the trail it leaves and three eggs already laid."
+image-alt-es: "Dibujo en tinta de un gusano ondulado con una hilera de huevos anaranjados en el cuerpo, el rastro que deja y tres huevos ya puestos."
+image-alt-ja: "体内にオレンジ色の卵が一列に並ぶ、波打つ線虫の墨絵。進んだ跡と、産み落とされた三つの卵。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

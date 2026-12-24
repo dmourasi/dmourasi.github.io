@@ -1,0 +1,39 @@
+---
+title: "¿El aceite de girasol ayuda a que los tatuajes cicatricen mejor?"
+description: "La recomendación es común, pero los estudios sobre ácidos grasos en heridas son pocos y tienen fallas de método."
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de un girasol, con una gota de aceite anaranjada al lado."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+---
+
+Probablemente ya recibiste esta recomendación de tu tatuador o de algún amigo que lo usó después de tatuarse. Se ha vuelto una práctica bastante común, pero ¿qué tiene que decir la ciencia sobre esto?
+
+El aceite de girasol contiene ácidos grasos, compuestos que los animales no sintetizan; por eso es importante que estén presentes en la alimentación, sobre todo en la nuestra, la de los seres humanos.
+
+Forman parte de las membranas biológicas, son precursores de mensajeros dentro de la célula y contribuyen a la inmunidad y a los procesos inflamatorios. Pero eso ocurre cuando los ingerimos, no cuando los aplicamos en la piel. Como tatuar la piel implica herir ese órgano y generar un proceso inflamatorio [@serup2017], usaremos estudios sobre esos temas para entender la cuestión. Desde principios de la década de 1970, los estudios muestran los efectos de los ácidos grasos en la respuesta inmunitaria y en los procesos inflamatorios [@ferreira2012].
+
+![Principales productos que contienen ácidos grasos, entre ellos frutos secos y aceites.](foto-1.jpg){fig-alt="Salmón, nueces, almendras, semillas, cápsulas y un frasco de aceite."}
+
+A pesar de todo ese tiempo, hay pocos estudios que los utilicen en procesos de cicatrización y casi ninguno en humanos. Además, las revisiones muestran que esos estudios tienen metodologías deficientes, sin control de la dosis, de los componentes del producto probado ni del diseño experimental [@ferreira2012; @manhezi2008; @pieper2003].
+
+Por lo tanto, los resultados sobre la eficacia del aceite y de los ácidos grasos son débiles, y no hay evidencia científica para recomendar su uso tópico en humanos. Todavía hace falta un ensayo controlado aleatorizado en seres humanos para entender el efecto real en las heridas [@ferreira2012].
+
+![Artículo de revisión sobre el uso de ácidos grasos en heridas.](foto-2.png){fig-alt="Título y autores de un artículo en portugués: Uso de los ácidos grasos en el tratamiento de heridas: una revisión integradora de la literatura nacional."}
+
+También hay estudios que no indican una mejora de la cicatrización con estos ácidos, solos o combinados, lo que puede sugerir un bajo potencial de esta línea de investigación. Cochrane afirma que no hay evidencia sobre dietas basadas en estos compuestos para personas con eccema [@bathhextall2012].
+
+![Conclusiones de los autores de la revisión Cochrane sobre suplementos dietéticos en el eccema.](foto-3.png){fig-alt="Conclusión de los autores, en inglés: no hay evidencia convincente del beneficio de los suplementos en el eccema."}
+
+**"Conclusiones de los autores:**
+
+No hay evidencia convincente del beneficio de los suplementos dietéticos en el eccema, y no pueden recomendarse al público ni para la práctica clínica en este momento. Aunque algunos puedan argumentar que los suplementos, al menos, no hacen daño, las dosis altas de vitamina D pueden provocar problemas médicos graves, y el costo de los suplementos a largo plazo también puede acumularse."
+
+"¡Pero la falta de evidencia no indica que no funcione!" Es cierto, pero no es buena idea recomendar productos sin conocer sus efectos y riesgos. Algunos autores dicen que no hay contraindicaciones [@manhezi2008], pero los estudios en humanos son demasiado pocos para garantizar que sea seguro en un tatuaje reciente.
+
+## Lectura complementaria
+
+Baranska, A. *et al.* (2018). [Unveiling skin macrophage dynamics explains both tattoo persistence and strenuous removal](https://doi.org/10.1084/jem.20171608). *Journal of Experimental Medicine* 215(4), 1115–1133.

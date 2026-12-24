@@ -1,0 +1,44 @@
+---
+title: "El árbol al pie de la página"
+description: "La jurema-preta al pie de este blog cambia a lo largo del año, como en la Caatinga."
+image: seasons.png
+image-alt: "El mismo árbol cuatro veces: sin hojas, en flor, bajo la primera lluvia y con la copa llena."
+title-block-banner: true
+toc: false
+lang: es
+template-partials:
+  - ../_templates/title-block.html
+---
+
+La jurema-preta (*Mimosa tenuiflora*) es un árbol espinoso del semiárido brasileño. Alcanza unos 7 m, se ramifica desde la parte baja del tronco y tiene la copa abierta, y sus flores pequeñas y blancas crecen en espigas [(Embrapa)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140012/1/Especies-Arboreas-Brasileiras-vol-4-Jurema-Preta.pdf). En algunas áreas de la Caatinga alteradas repetidas veces, es casi la única especie presente.
+
+## Un árbol, cuatro momentos
+
+::: {.drawing}
+![](seasons.png){.only-light fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
+![](seasons-dark.png){.only-dark fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
+:::
+
+De izquierda a derecha: época seca, en flor, primera lluvia y copa llena. La flor real es blanca; aquí lleva el naranja del sol, desteñido, que es el color de este blog. Los dibujos siguen cuatro visitas de campo a Santa Teresinha, en Paraíba, realizadas por [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
+
+| Visita | Hojas verdes | Flores |
+|:--|--:|--:|
+| Agosto de 2008, época seca | 30% | 0% |
+| Diciembre de 2008, inicio de las lluvias | 80% | 0% |
+| Abril de 2009, fin de las lluvias | 100% | 10% |
+| Agosto de 2009, otra vez época seca | 20% | 40% |
+
+El árbol florece en la época seca, cuando tiene pocas hojas. El mismo artículo indica de agosto a noviembre como el período normal de floración.
+
+Al pie de la página, el mes decide qué dibujo aparece. Cuatro visitas a un solo lugar no hacen un calendario para toda la región, así que los meses intermedios son una estimación mía.
+
+## Más de una Caatinga
+
+El nombre viene del tupí antiguo y significa "bosque blanco" [(Wikipedia)](https://en.wikipedia.org/wiki/Caatinga). La Caatinga reúne paisajes muy diferentes. Una propuesta los clasifica por la altura de las plantas leñosas y por cuánto suelo cubren [(Sá y Cavalcanti)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1173096/1/Proposta-Classificacao-fisionomica-caatingas.2024.pdf).
+
+::: {.drawing}
+![](caatingas.png){.only-light fig-alt="Tres paisajes a la misma escala: árboles altos cuyas copas se tocan, arbustos dispersos, y arbustos bajos y ralos con un vaquero a caballo."}
+![](caatingas-dark.png){.only-dark fig-alt="Tres paisajes a la misma escala: árboles altos cuyas copas se tocan, arbustos dispersos, y arbustos bajos y ralos con un vaquero a caballo."}
+:::
+
+Tres de las veinte clases, a la misma escala: árboles densos de más de 5\ m, arbustos abiertos de 2 a 3,5 m y arbustos bajos y ralos de menos de 2 m.

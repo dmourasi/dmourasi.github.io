@@ -3,6 +3,10 @@ title: "Toda biologia é biologia computacional"
 description: "Tradução do ensaio de Florian Markowetz: o pensamento e os métodos computacionais já são centrais para entender a vida."
 title-en: "All biology is computational biology"
 description-en: "An essay by Florian Markowetz: computational thinking and methods are already central to understanding life."
+title-es: "Toda la biología es biología computacional"
+description-es: "Traducción del ensayo de Florian Markowetz: el pensamiento y los métodos computacionales ya son centrales para entender la vida."
+title-ja: "すべての生物学は計算生物学である"
+description-ja: "フロリアン・マルコヴェッツのエッセイの翻訳。計算の思考と手法は、すでに生命を理解するための中心にあります。"
 translation: https://doi.org/10.1371/journal.pbio.2002050
 translation-label: "Read the original in English"
 date: 2024-11-03
@@ -10,6 +14,8 @@ ink: true
 image: card.png
 image-alt: "Desenho em tinta de uma dupla hélice com degraus inteiros e partidos, como uns e zeros, e um deles alaranjado."
 image-alt-en: "Ink drawing of a double helix with whole and broken rungs, like ones and zeros, one of them orange."
+image-alt-es: "Dibujo en tinta de una doble hélice con peldaños enteros y partidos, como unos y ceros, y uno de ellos anaranjado."
+image-alt-ja: "二重らせんの墨絵。1と0のように、つながった段と途切れた段があり、一つだけオレンジ色。"
 author: "Florian Markowetz"
 citation: false
 lang: pt

@@ -11,12 +11,18 @@ title: "Título do post"
 description: "Uma frase que resume o post. Aparece na home, no topo do texto e ao compartilhar."
 date: 2026-01-31                       # ano-mês-dia
 
-# Versão em inglês (en.qmd). Se o post só existir em português, apague o en.qmd
-# e as duas linhas "translation"; mantenha title-en e description-en, usados na home em inglês.
+# Outras línguas. Cada uma é um arquivo nesta pasta: en.qmd, es.qmd (espanhol) e ja.qmd (japonês).
+# Os links entre as versões aparecem sozinhos. Aqui ficam só os textos usados na home.
+# Sem o en.qmd: apague a linha "translation" e mantenha title-en e description-en.
+# Para o espanhol ou o japonês: copie o en.qmd como es.qmd ou ja.qmd, troque "lang: en" por "lang: es"
+# ou "lang: ja" e tire o "#" das duas linhas abaixo. Só ligue essas linhas se o arquivo existir.
 title-en: "Post title"
 description-en: "One sentence that sums up the post."
 translation: en.html
-translation-label: "Read in English"
+# title-es: "Título de la entrada"
+# description-es: "Una frase que resume la entrada."
+# title-ja: "記事の題名"
+# description-ja: "記事を一文でまとめた説明。"
 
 # Desenho de abertura. Só ligue (tire o "#") depois que as imagens existirem na pasta;
 # elas são geradas por:  node _art/render.mjs nome-do-post  (dentro de blog/)
@@ -24,6 +30,8 @@ translation-label: "Read in English"
 # image: card.png
 # image-alt: "Desenho em tinta de ..."
 # image-alt-en: "Ink drawing of ..."
+# image-alt-es: "Dibujo en tinta de ..."
+# image-alt-ja: "……の墨絵。"
 
 # Leituras relacionadas: nomes das pastas de outros posts. Opcional.
 # related: [entomologia-forense, manchas-de-sangue]

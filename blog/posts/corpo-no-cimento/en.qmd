@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of a cracked concrete block with an orange fingerprint on its face."
 lang: en
 related: [estagios-da-decomposicao, entomologia-forense]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 I was recently surprised by a video from the show ***MythBusters***. For those who do not know it, it is an entertainment program that tests whether various myths are true. Created in the 2000s and broadcast by the Discovery Channel, it is apparently still running. Although I have a negative view of the methodological quality of some of its experiments and conclusions, I believe it has a relevant educational role, especially in encouraging the public to question and test their beliefs. It is also, without a doubt, entertaining.

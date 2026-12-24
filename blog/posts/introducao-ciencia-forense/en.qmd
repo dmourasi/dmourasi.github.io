@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of an open eye with an orange iris that fades towards the bottom."
 lang: en
 related: [estagios-da-decomposicao, manchas-de-sangue]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 ## The case of Jennifer Thompson

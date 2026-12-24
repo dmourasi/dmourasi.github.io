@@ -3,13 +3,18 @@ title: "Acarologia Forense: quando os insetos não são vestígios"
 description: "Os ácaros chegam aonde os insetos não chegam e podem ajudar a estimar o tempo desde a morte."
 title-en: "Forensic acarology: when insects are not the evidence"
 description-en: "Mites get where insects cannot, and they can help estimate the time since death."
+title-es: "Acarología forense: cuando los insectos no son la evidencia"
+description-es: "Los ácaros llegan adonde los insectos no llegan y pueden ayudar a estimar el tiempo transcurrido desde la muerte."
+title-ja: "法ダニ学：昆虫が証拠にならないとき"
+description-ja: "ダニは昆虫の入れない場所にも入り込み、死後の経過時間を推定する助けになります。"
 translation: en.html
-translation-label: "Read in English"
 date: 2024-10-20
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de um ácaro visto por uma lupa; no chão, ele é só um ponto alaranjado."
 image-alt-en: "Ink drawing of a mite seen through a magnifying glass; on the ground it is only an orange dot."
+image-alt-es: "Dibujo en tinta de un ácaro visto con una lupa; en el suelo es solo un punto anaranjado."
+image-alt-ja: "虫眼鏡で見たダニの墨絵。地面の上では、ただのオレンジ色の点。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

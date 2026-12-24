@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of a mite seen through a magnifying glass; on the ground it is only an orange dot."
 lang: en
 related: [entomologia-forense, pesquisadores-homicidio]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 ## Mites

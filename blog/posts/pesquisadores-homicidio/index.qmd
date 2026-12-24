@@ -3,13 +3,18 @@ title: "Pesquisadores auxiliam investigação de uma suspeita de homicídio"
 description: "Na Suíça, ácaros, nematoides e outros organismos do solo ajudaram a estimar há quanto tempo um corpo estava na floresta."
 title-en: "Researchers help investigate a suspected homicide"
 description-en: "In Switzerland, mites, nematodes and other soil organisms helped estimate how long a body had been in the forest."
+title-es: "Investigadores ayudan a esclarecer un presunto homicidio"
+description-es: "En Suiza, ácaros, nematodos y otros organismos del suelo ayudaron a estimar cuánto tiempo llevaba un cuerpo en el bosque."
+title-ja: "研究者たちが殺人の疑いのある事件の捜査に協力"
+description-ja: "スイスで、ダニや線虫などの土壌生物が、遺体が森に置かれていた期間の推定に役立ちました。"
 translation: en.html
-translation-label: "Read in English"
 date: 2024-10-20
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de uma pessoa agachada na floresta ao lado de uma bandeirinha alaranjada; no solo, vermes e ácaros."
 image-alt-en: "Ink drawing of a person crouching in a forest beside a small orange flag, with worms and mites in the soil below."
+image-alt-es: "Dibujo en tinta de una persona agachada en el bosque junto a una banderita anaranjada; en el suelo, gusanos y ácaros."
+image-alt-ja: "森の中でオレンジ色の小さな旗のそばにしゃがむ人の墨絵。地中には線虫とダニ。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

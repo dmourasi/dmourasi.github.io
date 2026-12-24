@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of a wavy worm with a row of orange eggs in its body, the trail it leaves and three eggs already laid."
 lang: en
 related: [pesquisadores-homicidio, acarologia-forense]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 If that question has ever crossed your mind, you probably imagined the answer would be the rat (*Rattus norvegicus*) or the mouse (*Mus musculus*), both used heavily in physiology experiments and drug tests. But the best studied animal is not well known to the public, or at least its group does not have a very good reputation: the nematodes.

@@ -1,0 +1,60 @@
+---
+title: "Toda la biología es biología computacional"
+description: "Traducción del ensayo de Florian Markowetz: el pensamiento y los métodos computacionales ya son centrales para entender la vida."
+date: 2024-11-03
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de una doble hélice con peldaños enteros y partidos, como unos y ceros, y uno de ellos anaranjado."
+author: "Florian Markowetz"
+citation: false
+translation: https://doi.org/10.1371/journal.pbio.2002050
+translation-label: "Read the original in English"
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [caenorhabditis-elegans]
+---
+
+::: {.sample-note}
+Por Florian Markowetz. Traducción al español del ensayo [All biology is computational biology](https://doi.org/10.1371/journal.pbio.2002050), publicado en PLOS Biology el 9 de marzo de 2017 con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La primera persona del texto es la del autor original.
+:::
+
+"¿Cómo es que **gente como tú** llega a ser último autor de algún artículo?" Una destacada bióloga celular me hizo esta pregunta en 2008, durante la entrevista para mi empleo actual, dando a entender que yo nunca podría asumir un papel sénior en proyectos de investigación. Me había formado en matemáticas y aprendizaje automático, pero me estaban entrevistando para un puesto de biología computacional en un instituto de investigación del cáncer. Mi entrevistadora no tenía muy claro cuál podría ser mi contribución a la biología. ¿La gente de computación no es solo proveedora de servicios? ¿Práctica de tener, pero sin ninguna visión científica real? Claramente le preocupaba mi capacidad para hacer investigación biológica independiente.
+
+Y no fue la última en preocuparse. En 2012, con varios artículos a mi nombre como último autor, fui preseleccionado para una beca de jóvenes investigadores de la Organización Europea de Biología Molecular (*European Molecular Biology Organization*), pero no la obtuve. Los comentarios del panel de entrevistas llamaron a mi grupo "unidad de servicios matemáticos", alegaron "una falta de comprensión profunda de la biología" y lamentaron "una dependencia demasiado fuerte de los colaboradores".
+
+El año pasado vimos por fin lo baja que puede ser la opinión sobre el trabajo computacional en la comunidad biomédica, cuando el editor jefe del *New England Journal of Medicine* usó el término "**parásitos de la investigación**" para describir a los biólogos computacionales que dan sentido a datos publicados [@longo2016].
+
+En los últimos 20 años, los métodos computacionales se han convertido en una parte bien establecida de la biología, pero los ejemplos anteriores muestran que los biólogos y médicos de la "vieja escuela", que toman decisiones sobre publicaciones, financiación y carreras, siguen sintiéndose incómodos con personas **como yo**, que se formaron en otras disciplinas, persiguen preguntas biológicas distintas de las suyas y usan enfoques que la mayoría de las formaciones en biología no cubre. Si ni siquiera mis colegas de las ciencias de la vida ven por qué importa la investigación computacional, ¿cómo podrá alguien más ver su valor?
+
+A continuación sostendré que el pensamiento computacional y los métodos computacionales son tan centrales en la búsqueda por comprender la vida que hoy toda la biología es biología computacional.
+
+## La biología computacional pone orden en nuestra comprensión de la vida
+
+"La biología se adaptó a la computadora, no la computadora a la biología", escribe Hallam Stevens en *Life Out of Sequence* [@stevens2013], su relato etnográfico e histórico de la biología computacional. Y explica: "Las computadoras no solo amplían la vieja biología, sino que traen consigo herramientas y preguntas completamente nuevas, como la estadística, la simulación y la gestión de datos, que han transformado por completo la manera en que se hace la investigación biológica".
+
+Un ejemplo clave de cómo las computadoras transformaron la investigación biológica es el uso de bases de datos y ontologías. Hoy el conocimiento biológico se define, se organiza y se consulta por medio de la computación. Si Carl von Linné (también conocido como Carlos Linneo), el botánico sueco y padre de la taxonomía, viviera hoy, sería un biólogo computacional. Como botánico, podría asumir un papel de liderazgo en un proyecto como [transPLANT](http://www.transplantdb.eu/) para organizar lo que sabemos sobre los genotipos y fenotipos de los cultivos y las plantas modelo. O podría trabajar con el [Gene Ontology Consortium](http://geneontology.org/) para crear vocabularios compartidos que unifiquen el conocimiento biológico entre organismos. Al igual que el *Systema Naturae* de Linneo, esas bases de datos son contribuciones intelectuales clave a nuestra comprensión de la vida. Todos los demás tipos de investigación biológica se construyen sobre esos cimientos.
+
+## La biología computacional permite ver el panorama completo
+
+Otra forma en que las computadoras transformaron la biología fue la introducción de la estadística y de los métodos de análisis de datos. Un buen ejemplo es entender cómo los procesos mutacionales dan forma a los genomas [@alexandrov2013]. Los procesos mutacionales, sean el humo del cigarrillo, la luz solar o los defectos en la recombinación homóloga, no son visibles en mutaciones individuales, sino solo en sus patrones globales. ¿Con qué frecuencia una C se convierte en una T? ¿Cómo varía esa frecuencia según las vecinas de la base mutada? ¿Qué parte de esa frecuencia se explica por otras características del genoma, como el momento de la replicación? Responder a estas preguntas nos ayuda a entender propiedades básicas de los procesos mutacionales activos en las células, y eso solo es posible con técnicas estadísticas que identifican patrones y correlaciones.
+
+Este tipo de análisis necesita grandes colecciones de datos y, por lo tanto, el éxito de la biología computacional está estrechamente ligado al éxito de los esfuerzos a gran escala por reunir genotipos y fenotipos de organismos modelo y de humanos. Uno de los primeros ejemplos que destacaron el poder de los enfoques computacionales fue la secuenciación del genoma humano, que mostró con qué eficiencia los métodos computacionales de alineamiento y *scaffolding* podían ensamblar los fragmentos de ADN producidos durante la secuenciación *shotgun* [@weber1997]; y las técnicas modernas de secuenciación de nueva generación dependen por completo de los avances de la biología computacional para analizar cantidades enormes de lecturas cortas [@flicek2009]. La secuenciación del ADN fue en su día un desarrollo digno del Premio Nobel. Ahora la biología computacional lidera el camino para convertirla en un enfoque práctico y ampliamente disponible, tanto para la biología básica como para la investigación médica, que está revolucionando lo que sabemos sobre los tejidos y las células individuales.
+
+## La biología computacional ofrece un atlas de la vida
+
+Al combinar grandes colecciones de datos con bases de datos y estadística, la biología computacional está ofreciendo un mapa de referencia para la biología: un atlas de la vida que mantiene unidos los hallazgos individuales. Este mapa no tiene la resolución de Google Street View; se parece más al que usaron Colón, Magallanes o Vasco da Gama, exploradores intrépidos en busca de aventura. El mapa da un contorno general, pero muchas áreas están apenas esbozadas y algunas partes importantes pueden incluso faltar y estar a la espera de ser descubiertas. "Aquí hay dragones", dice sin más. Pero incluso con todas estas deficiencias, el mapa sigue siendo una guía indispensable: el atlas de la vida que ofrece la biología computacional es el telón de fondo para planificar, ejecutar e interpretar todos los experimentos específicos a pequeña escala que exploran las áreas no cartografiadas y amplían los límites del conocimiento biológico.
+
+## La biología computacional convierte ideas en hipótesis
+
+Por último, las computadoras transformaron la biología al hacer que conceptos difusos se volvieran rigurosos y comprobables. Aquí va un ejemplo de mi propia investigación: durante décadas, los investigadores del cáncer han discutido la idea de que la heterogeneidad genética entre células del mismo tumor ayuda a que un cáncer sea resistente a la terapia [@nowell1976]. Es una idea sencilla: cuanto más diversa es la población de células, más probable es que un subconjunto de ellas sea resistente a la terapia y pueda hacer crecer de nuevo el tumor después de que todas las demás hayan muerto.
+
+Pero ¿cómo se puede medir exactamente la "heterogeneidad genética" y qué tan grande es su influencia en el desarrollo de la resistencia? Para responder a estas preguntas, tuvimos que convertir la idea en una hipótesis comprobable. Usamos enfoques genómicos para medir los cambios en los genomas del cáncer en distintos sitios de un paciente y después definimos medidas cuantitativas de heterogeneidad que se podían comparar estadísticamente con la información clínica sobre la resistencia al tratamiento. Y, en efecto, encontramos evidencia que respalda la idea inicial de que la heterogeneidad determina la resistencia [@schwarz2015].
+
+Este es solo uno de los muchos ejemplos en los que hizo falta un enfoque computacional cuantitativo para convertir una idea difusa en una hipótesis comprobable. La biología computacional sobresale en destilar cantidades enormes de datos complejos en algo que se puede poner a prueba en el laboratorio húmedo, y así da forma y dirección al seguimiento experimental.
+
+## Descansa en paz, biología computacional
+
+Biólogo de pipeta. Biólogo de microscopía. Biólogo de cultivo celular. ¿Has oído alguna vez alguno de esos títulos profesionales? No, claro que no. Todos son biólogos, porque lo que importa son las preguntas que abordas, no las herramientas que usas, y los biólogos computacionales son simplemente biólogos que usan una herramienta diferente.
+
+La próxima síntesis moderna de la biología estará impulsada por la incorporación de métodos matemáticos, estadísticos y computacionales a la formación biológica convencional. Se parecerá cada vez más a la formación en física y combinará la enseñanza de técnicas experimentales con teoría matemática y análisis de datos. Y entonces, hasta los biólogos de la "vieja escuela" verán a los biólogos computacionales como unos de los suyos.

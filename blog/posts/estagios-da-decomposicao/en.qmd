@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of an ox skull on the ground with grass around it and an orange sun between the horns."
 lang: en
 related: [entomologia-forense, corpo-no-cimento]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 ### Taphonomy

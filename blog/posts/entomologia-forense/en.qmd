@@ -7,8 +7,6 @@ image: card.png
 image-alt: "Ink drawing of a sickle with three flies around it; the one on the blade is orange."
 lang: en
 related: [estagios-da-decomposicao, acarologia-forense]
-translation: index.html
-translation-label: "Ler em português"
 ---
 
 ## History of forensic entomology

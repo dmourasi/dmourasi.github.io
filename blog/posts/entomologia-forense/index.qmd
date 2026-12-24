@@ -3,13 +3,18 @@ title: "Entomologia Forense"
 description: "Como moscas e besouros ajudam a estimar o tempo desde a morte e a contar o que aconteceu com um corpo."
 title-en: "Forensic entomology"
 description-en: "How flies and beetles help estimate the time since death and tell what happened to a body."
+title-es: "Entomología forense"
+description-es: "Cómo moscas y escarabajos ayudan a estimar el tiempo transcurrido desde la muerte y a contar lo que le ocurrió a un cuerpo."
+title-ja: "法昆虫学"
+description-ja: "ハエや甲虫は、死後の経過時間を推定し、遺体に何が起きたのかを語る手がかりになります。"
 translation: en.html
-translation-label: "Read in English"
 date: 2024-10-20
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de uma foice com três moscas por perto; a que pousou na lâmina é alaranjada."
 image-alt-en: "Ink drawing of a sickle with three flies around it; the one on the blade is orange."
+image-alt-es: "Dibujo en tinta de una hoz con tres moscas cerca; la que se posó en la hoja es anaranjada."
+image-alt-ja: "鎌の墨絵。そばに三匹のハエがいて、刃にとまった一匹がオレンジ色。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

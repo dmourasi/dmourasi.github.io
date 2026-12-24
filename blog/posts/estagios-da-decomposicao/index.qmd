@@ -3,13 +3,18 @@ title: "Os estágios da decomposição e a sua importância na Forense"
 description: "As seis etapas descritas por Payne em 1965 e por que elas importam para estimar o intervalo pós-morte."
 title-en: "The stages of decomposition and why they matter in forensics"
 description-en: "The six stages Payne described in 1965, and how they help estimate the postmortem interval."
+title-es: "Las etapas de la descomposición y su importancia en la ciencia forense"
+description-es: "Las seis etapas descritas por Payne en 1965 y por qué importan para estimar el intervalo post mortem."
+title-ja: "死体分解の段階と法科学における重要性"
+description-ja: "1965年にペインが示した六つの段階と、それが死後経過時間の推定に重要な理由。"
 translation: en.html
-translation-label: "Read in English"
 date: 2024-10-19
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de uma caveira de boi no chão, com capim em volta e um sol alaranjado entre os chifres."
 image-alt-en: "Ink drawing of an ox skull on the ground with grass around it and an orange sun between the horns."
+image-alt-es: "Dibujo en tinta de una calavera de buey en el suelo, con hierba alrededor y un sol anaranjado entre los cuernos."
+image-alt-ja: "地面に置かれた牛の頭骨の墨絵。まわりに草、角の間にオレンジ色の太陽。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

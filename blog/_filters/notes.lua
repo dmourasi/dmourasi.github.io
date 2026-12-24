@@ -3,6 +3,13 @@
 -- Tela estreita: a mesma nota aparece ao fim da seção (cada título de nível 2 fecha uma).
 -- Cada chamada gera dois links, um por largura, para o destino visível em cada caso.
 local cited, entries = {}, {}
+-- textos lidos por leitores de tela
+local WORDS = {
+  pt = { back = "Voltar para a %s no texto", note = "nota %d", cite = "citação %d", list = "Notas desta seção" },
+  en = { back = "Back to %s in the text", note = "note %d", cite = "citation %d", list = "Notes to this section" },
+  es = { back = "Volver a la %s en el texto", note = "nota %d", cite = "cita %d", list = "Notas de esta sección" },
+  ja = { back = "本文の%sに戻る", note = "注%d", cite = "引用%d", list = "この節の注" },
+}
 
 -- Formata chamadas e referências com o CSL do post, antes do Quarto.
 local function format_citations(doc)
@@ -41,11 +48,12 @@ end
 function Pandoc(doc)
   if not quarto.doc.is_format("html") then return nil end
   format_citations(doc)
+  local words = WORDS[doc.meta.lang and pandoc.utils.stringify(doc.meta.lang):sub(1, 2)] or WORDS.en
   local out, pending, section, fn, uses = pandoc.Blocks({}), {}, 1, 0, 0
   local shown = {}
 
   local function item(n, w)
-    local back = pandoc.Link(n.label, "#" .. n.ref .. "-" .. w, "", pandoc.Attr("", { "note-label" }, { ["aria-label"] = "Back to " .. n.what }))
+    local back = pandoc.Link(n.label, "#" .. n.ref .. "-" .. w, "", pandoc.Attr("", { "note-label" }, { ["aria-label"] = words.back:format(n.what) }))
     local content = pandoc.Inlines({ back, pandoc.Space() }); content:extend(n.body)
     return pandoc.Div({ pandoc.Plain(content) }, pandoc.Attr(n.id .. "-" .. w, { "note" }))
   end
@@ -53,7 +61,7 @@ function Pandoc(doc)
     if #pending > 0 then
       local list = pandoc.Blocks({})
       for _, n in ipairs(pending) do list:insert(item(n, "narrow")) end
-      out:insert(pandoc.Div(list, pandoc.Attr("", { "section-notes" }, { role = "doc-endnotes", ["aria-label"] = "Notes to this section" })))
+      out:insert(pandoc.Div(list, pandoc.Attr("", { "section-notes" }, { role = "doc-endnotes", ["aria-label"] = words.list })))
     end
     pending, shown, section = {}, {}, section + 1
   end
@@ -67,7 +75,7 @@ function Pandoc(doc)
       Note = function(note)
         fn = fn + 1
         local label = { pandoc.Superscript(tostring(fn)) }
-        local n = { id = "note-" .. fn, ref = "noteref-" .. fn, label = label, what = "note " .. fn .. " in the text", body = pandoc.utils.blocks_to_inlines(note.content) }
+        local n = { id = "note-" .. fn, ref = "noteref-" .. fn, label = label, what = words.note:format(fn), body = pandoc.utils.blocks_to_inlines(note.content) }
         add(n)
         return call(label, n.id, n.ref, "footnote-ref", "doc-noteref"), false
       end,
@@ -80,7 +88,7 @@ function Pandoc(doc)
           local label, id, ref = { pandoc.Str("[" .. e.n .. "]") }, "ref-" .. k.id .. "-" .. section, "citeref-" .. uses
           if not shown[k.id] then
             shown[k.id] = true
-            add({ id = id, ref = ref, label = label, what = "citation " .. e.n .. " in the text", body = e.body })
+            add({ id = id, ref = ref, label = label, what = words.cite:format(e.n), body = e.body })
           end
           if #mine > 0 then mine[#mine + 1] = pandoc.Str(", ") end
           for _, l in ipairs(call(label, id, ref, "cite-ref", "doc-biblioref")) do mine[#mine + 1] = l end

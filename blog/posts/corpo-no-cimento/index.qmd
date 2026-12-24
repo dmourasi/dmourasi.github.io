@@ -3,13 +3,18 @@ title: "Corpo morto no cimento: O que diz a ciência forense?"
 description: "Três casos reais e um experimento mostram que o concreto esconde o corpo, mas também preserva as evidências."
 title-en: "A body in concrete: what does forensic science say?"
 description-en: "Three real cases and one experiment show that concrete hides the body but also preserves the evidence."
+title-es: "Un cuerpo en el cemento: ¿qué dice la ciencia forense?"
+description-es: "Tres casos reales y un experimento muestran que el concreto esconde el cuerpo, pero también preserva la evidencia."
+title-ja: "セメントの中の遺体：法科学は何を語るか"
+description-ja: "三つの実際の事件と一つの実験は、コンクリートが遺体を隠すだけでなく、証拠も保存することを示しています。"
 translation: en.html
-translation-label: "Read in English"
 date: 2024-11-19
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de um bloco de concreto rachado com uma impressão digital alaranjada na face."
 image-alt-en: "Ink drawing of a cracked concrete block with an orange fingerprint on its face."
+image-alt-es: "Dibujo en tinta de un bloque de concreto agrietado con una huella dactilar anaranjada en la cara."
+image-alt-ja: "ひび割れたコンクリートの塊の墨絵。表面にオレンジ色の指紋。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

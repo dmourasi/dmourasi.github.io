@@ -76,6 +76,7 @@ format:
       - text: |
           <script src="/assets/lang.js" defer></script>
           <script src="/assets/ink.js" defer></script>
+          <script src="/assets/notes.js" defer></script>
           <script src="/assets/home-art.js" defer></script>
 
 execute:

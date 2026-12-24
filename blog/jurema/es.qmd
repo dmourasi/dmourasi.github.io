@@ -1,44 +1,96 @@
 ---
-title: "El árbol al pie de la página"
-description: "La jurema-preta al pie de este blog cambia a lo largo del año, como en la Caatinga."
+title: "Caatinga, el bosque blanco"
+description: "La Caatinga y la jurema-preta, el árbol al pie de este blog: la sequía, el regreso del verde, la riqueza de especies y la cultura de quienes viven con ellas."
 image: seasons.png
 image-alt: "El mismo árbol cuatro veces: sin hojas, en flor, bajo la primera lluvia y con la copa llena."
 title-block-banner: true
 toc: false
 lang: es
+bibliography: ../references.bib
+csl: ../ieee.csl
 template-partials:
   - ../_templates/title-block.html
 ---
 
-La jurema-preta (*Mimosa tenuiflora*) es un árbol espinoso del semiárido brasileño. Alcanza unos 7 m, se ramifica desde la parte baja del tronco y tiene la copa abierta, y sus flores pequeñas y blancas crecen en espigas [(Embrapa)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140012/1/Especies-Arboreas-Brasileiras-vol-4-Jurema-Preta.pdf). En algunas áreas de la Caatinga alteradas repetidas veces, es casi la única especie presente.
+En el Nordeste de Brasil, la Caatinga es un bosque tropical seco, rico en biodiversidad y cultura. Es también uno de los ambientes menos estudiados [@bragagnolo2017] y menos valorados del país. En el imaginario popular suele aparecer, erróneamente, como un desierto árido. Y eso importa: la Caatinga es el hogar de millones de personas [@melo2017] y de plantas que no existen en ningún otro lugar del mundo [@queiroz2017], y es difícil cuidar lo que se imagina vacío. La elección de la identidad visual de este blog es una forma de divulgar la riqueza de la Caatinga y de quienes viven con ella.
 
-## Un árbol, cuatro momentos
+## El bosque blanco
 
-::: {.drawing}
-![](seasons.png){.only-light fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
-![](seasons-dark.png){.only-dark fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
-:::
+El nombre viene del tupí y quiere decir “bosque blanco”, quizá por la vista de un mar de árboles sin hojas [@silva2017]. Es la mayor área continua de bosque tropical seco de las Américas [@queiroz2017] y ocupa cerca de una décima parte de Brasil.
 
-De izquierda a derecha: época seca, en flor, primera lluvia y copa llena. La flor real es blanca; aquí lleva el naranja del sol, desteñido, que es el color de este blog. Los dibujos siguen cuatro visitas de campo a Santa Teresinha, en Paraíba, realizadas por [Azevêdo et al. (2014)](https://www.redalyc.org/articulo.oa?id=119030125017):
+## El tiempo del agua
 
-| Visita | Hojas verdes | Flores |
-|:--|--:|--:|
-| Agosto de 2008, época seca | 30% | 0% |
-| Diciembre de 2008, inicio de las lluvias | 80% | 0% |
-| Abril de 2009, fin de las lluvias | 100% | 10% |
-| Agosto de 2009, otra vez época seca | 20% | 40% |
-
-El árbol florece en la época seca, cuando tiene pocas hojas. El mismo artículo indica de agosto a noviembre como el período normal de floración.
-
-Al pie de la página, el mes decide qué dibujo aparece. Cuatro visitas a un solo lugar no hacen un calendario para toda la región, así que los meses intermedios son una estimación mía.
-
-## Más de una Caatinga
-
-El nombre viene del tupí antiguo y significa "bosque blanco" [(Wikipedia)](https://en.wikipedia.org/wiki/Caatinga). La Caatinga reúne paisajes muy diferentes. Una propuesta los clasifica por la altura de las plantas leñosas y por cuánto suelo cubren [(Sá y Cavalcanti)](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1173096/1/Proposta-Classificacao-fisionomica-caatingas.2024.pdf).
+El calor cambia poco a lo largo del año. Lo que marca el tiempo es el agua: la mayor parte de la lluvia cae en tres meses seguidos, y hay lugares donde a las plantas les falta agua de 7 a 10 meses al año [@silva2017]. Por eso las hojas son pequeñas, las ramas tienen espinas y los cactus guardan agua. La mayoría de los árboles suelta las hojas en la época seca y vuelve a brotar cuando empieza a llover [@queiroz2017].
 
 ::: {.drawing}
 ![](caatingas.png){.only-light fig-alt="Tres paisajes a la misma escala: árboles altos cuyas copas se tocan, arbustos dispersos, y arbustos bajos y ralos con un vaquero a caballo."}
 ![](caatingas-dark.png){.only-dark fig-alt="Tres paisajes a la misma escala: árboles altos cuyas copas se tocan, arbustos dispersos, y arbustos bajos y ralos con un vaquero a caballo."}
 :::
 
-Tres de las veinte clases, a la misma escala: árboles densos de más de 5\ m, arbustos abiertos de 2 a 3,5 m y arbustos bajos y ralos de menos de 2 m.
+Tampoco hay una sola Caatinga. Hay bosques altos de copas cerradas, arbustos dispersos y matas bajas y ralas [@sa2024]. Los tres dibujos están a la misma escala.
+
+## Jurema
+
+La jurema-preta (*Mimosa tenuiflora*) es un árbol espinoso del semiárido brasileño. Alcanza unos 7 m, se ramifica desde la parte baja del tronco y tiene la copa abierta, y sus flores pequeñas y blancas crecen en espigas [@carvalho2010]. El nombre jurema significa “espina suculenta”, según la misma fuente. En algunas áreas de la Caatinga alteradas repetidas veces, es casi la única especie presente.
+
+::: {.drawing}
+![](seasons.png){.only-light fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
+![](seasons-dark.png){.only-dark fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
+:::
+
+De izquierda a derecha: época seca, en flor, primera lluvia y copa llena. La flor real es blanca; aquí lleva el naranja del sol, desteñido, que es el color de este blog. Los dibujos siguen cuatro visitas de campo a Santa Teresinha, en Paraíba, realizadas por Azevêdo et al. [@azevedo2014]. En agosto de 2008, en la época seca, los árboles tenían un 30% de hojas verdes; en abril, al final de las lluvias, un 100%. En agosto del año siguiente, con un 20% de las hojas, estaban en flor.
+
+El mismo artículo indica de agosto a noviembre como el período normal de floración. La jurema se aparta de lo habitual: en general, las plantas de la Caatinga crecen, florecen y dan frutos en la estación lluviosa [@silva2017].
+
+También rebrota después del corte, y sobrevive más cuando se corta en la época seca que en la de lluvias [@albuquerque2017].
+
+La jurema también es sagrada. Pueblos indígenas del Nordeste preparan con ella una bebida ritual, usada en el Toré, y la planta entró en cultos afrobrasileños [@souza2008].
+
+La jurema-preta es el árbol que aparece al pie de cada página de este blog, y el mes decide qué dibujo se muestra. Cuatro visitas a un solo lugar no hacen un calendario para toda la región, así que los meses intermedios son una estimación mía.
+
+## El mandacaru y otros cactus
+
+La jurema atraviesa la época seca con pocas hojas; el cactus, con agua guardada. El más conocido quizá sea el mandacaru (*Cereus jamacaru*) [@bragagnolo2017], una columna de espinas que puede llegar a 12 m. Sus flores blancas, de más de 20 cm, se abren de noche y las visitan polillas grandes. La floración masiva suele llegar en el paso del final de la época seca a las primeras lluvias [@albuquerquelima2023]. Quizá de ahí venga su fama de anunciar la lluvia.
+
+::: {.drawing}
+![](mandacaru.png){.only-light fig-alt="Mandacaru de noche, con flores blancas abiertas en las columnas, la luna al fondo y una polilla anaranjada ante una de las flores."}
+![](mandacaru-dark.png){.only-dark fig-alt="Mandacaru de noche, con flores blancas abiertas en las columnas, la luna al fondo y una polilla anaranjada ante una de las flores."}
+:::
+
+Las flores están más grandes que en la escala real, para que se vean en el dibujo.
+
+Tiene mucha compañía, y cerca de la mitad de los cactus de la Caatinga solo existe allí [@queiroz2017]. Cuando falta pasto, el mandacaru y el xique-xique alimentan a los animales. La *coroa-de-frade* (“corona de fraile”), baja y redonda, se usa en pasteles y galletas [@bragagnolo2017]. Una de sus parientes, *Melocactus ernestii*, cuenta con un lagarto, que poliniza las flores, come los frutos y dispersa las semillas [@leal2017].
+
+## Cuando llueve
+
+El verde vuelve rápido. Euclides da Cunha lo describió en *Os Sertões*, su libro de 1902 [@cunha1902]:
+
+> Y al volver de la travesía el viajero, pasmado, ya no ve el desierto. Sobre el suelo, que las amarilis tapizan, resurge triunfalmente la flora tropical.
+
+El desierto que mucha gente imagina es solo el bosque en la época seca. Poco más adelante, Euclides lo resume: “Y el sertão es un paraíso...”. Los dos pasajes se tradujeron del portugués para esta página.
+
+## Un bosque lleno de vida
+
+En la Caatinga ya se han catalogado 3.150 especies de plantas con flores, 548 de aves, 183 de mamíferos, 98 de anfibios y 79 de lagartos, y la cuenta sigue creciendo [@tabarelli2017]. Casi una cuarta parte de esas plantas no existe en ningún otro lugar del mundo [@queiroz2017].
+
+Parte de esa vida es diminuta. Más de 100 especies de árboles y arbustos dependen de las hormigas para dispersar sus semillas: la hormiga lleva la semilla al nido, come la parte que le interesa y deja el resto, que puede brotar allí [@leal2017].
+
+## Vivir con la Caatinga
+
+La cultura del sertão, el interior seco, nació del encuentro entre pueblos indígenas, africanos y portugueses, y de la adaptación de todos ellos a esa tierra [@bragagnolo2017]. Fue una historia con violencia: la ganadería avanzó con una larga guerra contra los indígenas, que vivían allí desde hacía miles de años [@silva2017].
+
+El bosque aparece en casi todo lo que vino después:
+
+- **En la ropa.** La chaqueta, el sombrero y el pantalón de cuero protegen de las espinas al *vaqueiro*, el vaquero del sertão [@bragagnolo2017].
+- **En la comida.** Carne secada al sol, cabrito, mandioca y umbu, una fruta nativa. El árbol del umbu suele quedar en pie incluso donde se cortan otros [@albuquerque2017]. Euclides lo llamó “árbol sagrado del sertão” [@cunha1902].
+- **En la fe.** La jurema es sagrada en el Toré y en cultos afrobrasileños [@souza2008]. La *coroa-de-frade*, plantada en maceta, tiene fama de proteger de los malos espíritus [@bragagnolo2017].
+- **En la lectura del tiempo.** Los profetas de la lluvia observan las hormigas, el nido del hornero, el viento y la flor del cactus mandacaru para decir si el año será bueno. Cada enero se reúnen en Quixadá, en el estado de Ceará [@marques2025].
+- **En la música y el verso.** El baião de Luiz Gonzaga y los folletos de cordel cuentan la vida en el sertão [@bragagnolo2017]. En *O xote das meninas*, de Gonzaga y Zé Dantas, el mandacaru que florece en la sequía avisa que viene la lluvia.
+
+## Por qué importa
+
+La Caatinga es el bosque seco más poblado del mundo: 28,6 millones de personas vivían en ella en 2010 [@melo2017]. De ella vienen leña, frutas, medicinas, madera y pasto para los animales [@albuquerque2017].
+
+Aun así, el 63,3% del área ya había sido modificado por la acción humana hasta ese año [@silvabarbosa2017], y solo el 1,13% estaba en unidades de protección integral en 2017 [@fonseca2017]. Quien ve el bosque seco como tierra muerta no lo echa de menos cuando desaparece. Conocerlo es un comienzo.
+
+Como biólogo del Nordeste de Brasil, tengo un papel en mostrar la relevancia de este ambiente.

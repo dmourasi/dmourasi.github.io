@@ -196,7 +196,14 @@ nav[role="doc-toc"] > h2 { font-size: .9rem !important; font-style: italic; font
 
 /* medida do texto: 60 a 70 caracteres; figuras, tabelas e código podem passar dela */
 main.content > p, main.content > section, main.content { --measure: 28.2em; }
-main.content :is(p, ul, ol, blockquote, .section-notes, h2, h3) { max-width: var(--measure); }
+main.content :is(p, ul, ol, blockquote, .section-notes, h2, h3) { max-width: calc(var(--measure) + var(--wider, 0px)); }
+/* página sem sumário: o texto avança 48px para a esquerda; a borda direita e as notas não mudam */
+@media (min-width: 992px) {
+  body:not(.floating, .home) main.content { --wider: 48px; }
+  body:not(.floating, .home) main.content, body:not(.floating, .home) main.content .page-columns {
+    grid-template-columns: [screen-start] 1.5em [screen-start-inset] 5fr [page-start page-start-inset body-start-outset] 16.4px [body-start] 1.5em [body-content-start] minmax(500px, calc(#{$grid-body-width + 98px} - 3em)) [body-content-end] 1.5em [body-end] 39.2px [body-end-outset] minmax(84px, 162.4px) [page-end-inset] 39.2px [page-end] 5fr [screen-end-inset] 1.5em [screen-end];
+  }
+}
 main.content :is(figure, figcaption, table, .column-page-right, .column-margin) p { max-width: none; }
 main.content .lede p { max-width: calc(var(--measure) / 1.18); }
 blockquote { margin: 1.8rem 0 1.8rem 1.6rem; padding: 0; border: 0; color: var(--ink); font-size: 1em; font-style: italic; }

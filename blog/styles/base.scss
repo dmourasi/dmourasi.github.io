@@ -312,7 +312,7 @@ main .quarto-figure > figure > p { text-align: left; }
 .author img { width: 5.2rem; height: 5.2rem; object-fit: cover; object-position: 50% 22%; border-radius: 50%; }
 .author strong { display: block; font-size: var(--text-sub); font-weight: 400; color: var(--ink); }
 .author .degree { font-size: var(--text-fine); color: var(--ink-muted); }
-.nav-footer a { color: var(--ink); }
+.nav-footer a { color: var(--ink); } .author .about { display: block; width: fit-content; }
 /* com JavaScript (home-art.js), o chão da jurema sustenta também a apresentação do autor */
 .season { margin: clamp(3.5rem, 6vw, 5.5rem) var(--edge) 0; }
 .season .art { aspect-ratio: 560 / 320; }

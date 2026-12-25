@@ -1,0 +1,20 @@
+---
+title: "About this blog"
+description: "Who writes it and what it is about."
+ink: true
+image: card.png
+image-alt: "Ink drawing of an empty orange hammock hung between a broad-crowned umbu tree and a post."
+title-block-banner: true
+toc: false
+lang: en
+template-partials:
+  - ../_templates/title-block.html
+---
+
+I am Daniel Moura. I have a degree in Biological Sciences and am a PhD candidate in Applied Statistics. Between the two, I did a master’s in nematology in Belgium, and the PhD took me to Japan for a period of research. Today I work as a data scientist and in research, with modelling in health, the environment and also forensic science, and I am hugely curious about artificial intelligence.
+
+From biology came an interest in organisms and the environments they live in. From statistics, care about what the data do and do not allow us to claim. Much of what I write sits between the two.
+
+This blog has no set agenda. The topics come from ideas I have along the way, and I write about the ones I find interesting. The fields I study appear often, but there is also room for methods, habits, technology and other subjects. Sometimes I write to explain something I already know; sometimes, to better understand what I am still learning.
+
+The texts are for anyone curious about the subject, even without training in the field. When one of them draws on research, the references come with it, for those who want to go to the source. Corrections, questions and suggestions for topics are welcome: [write to me](mailto:dmouraslv@gmail.com).

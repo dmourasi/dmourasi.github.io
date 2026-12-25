@@ -26,7 +26,7 @@ end
 
 function Pandoc(doc)
   local meta = doc.meta
-  local dir = quarto.doc.input_file:gsub("\\", "/"):match("/(posts/[^/]+/)[^/]+$") or quarto.doc.input_file:gsub("\\", "/"):match("/(jurema/)[^/]+$")
+  local dir = quarto.doc.input_file:gsub("\\", "/"):match("/(posts/[^/]+/)[^/]+$") or quarto.doc.input_file:gsub("\\", "/"):match("/(jurema/)[^/]+$") or quarto.doc.input_file:gsub("\\", "/"):match("/(sobre/)[^/]+$")
   if meta.home then doc.blocks:insert(1, hint()); return doc end
   if not dir then return nil end
   local own = pandoc.utils.stringify(meta.lang or "pt"):sub(1, 2)

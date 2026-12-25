@@ -37,7 +37,7 @@ Em casos em que o trajeto foi retilíneo, é fácil identificar a direção de c
 
 ![Da esquerda para direita, os ângulos são de 80º, 60º e 40º. Na parte inferior o ângulo é de 20º.](foto-3.png){fig-alt="Quatro manchas, da mais redonda à mais alongada; a última tem uma cauda longa e fina."}
 
-Para determinar o ângulo de origem, aplicam-se as propriedades trigonométricas do triângulo retângulo. A dimensão do comprimento da cabeça é equivalente à hipotenusa e a largura é equivalente ao cateto, sendo assim, o ângulo é o *arco seno* da largura pelo comprimento da mancha [@james2009]. Conhecendo a distância da mancha do ponto de origem da visão bidimensional e o ângulo de impacto da gota é possível calcular a origem tridimensional. Esse ponto de origem é a multiplicação entre a distância da mancha pela tangente do ângulo de impacto.
+Para determinar o ângulo de origem, aplicam-se as propriedades trigonométricas do triângulo retângulo. A dimensão do comprimento da cabeça é equivalente à hipotenusa e a largura é equivalente ao cateto oposto, sendo assim, o ângulo é o *arco seno* da largura pelo comprimento da mancha [@james2009]. Conhecendo a distância da mancha do ponto de origem da visão bidimensional e o ângulo de impacto da gota é possível calcular a origem tridimensional. Esse ponto de origem é a multiplicação entre a distância da mancha pela tangente do ângulo de impacto.
 
 ![Representação esquemática da estimativa do ponto de origem das gotas de sangue pela tangente do ângulo de impacto (tgθ) e da distância (d) entre a mancha de sangue e o ponto de origem bidimensional.](foto-4.jpg){fig-alt="Triângulo retângulo: a altura h da origem é a distância d vezes a tangente do ângulo teta."}
 

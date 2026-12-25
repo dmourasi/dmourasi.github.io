@@ -13,7 +13,7 @@ Human remains were found in a region of Switzerland. This kind of case tends to 
 
 In an article published in January 2018 in *Scientific Reports*, researchers from the University of Reading, in England, and the University of Neuchâtel, in Switzerland, studied the soil and other organisms present at the site [@szelecz2018].
 
-In the soil under a decomposing body we can find many organisms feeding on the process, such as bacteria, fungi, nematodes, mites, flies, beetles and various microscopic eukaryotes. This group of specialists analyzed only microorganisms. They believe that looking at these biological components alone can yield information to guide criminal investigations.
+In the soil under a decomposing body we can find many organisms that live off the process, such as bacteria, fungi, nematodes, mites, flies, beetles and various microscopic eukaryotes. This group of specialists analyzed only microorganisms. They believe that looking at these biological components alone can yield information to guide criminal investigations.
 
 ![Human remains found in the forest in Switzerland. The burned parts are not in the image.](foto-1.jpg){fig-alt="The bones that were found, laid out over the outline of a skeleton: skull, ribs, vertebrae, pelvis and part of a femur."}
 

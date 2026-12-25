@@ -24,7 +24,7 @@ El nombre viene del tupí y quiere decir “bosque blanco”, quizá por la vist
 
 ## El tiempo del agua
 
-El calor cambia poco a lo largo del año. Lo que marca el tiempo es el agua: la mayor parte de la lluvia cae en tres meses seguidos, y hay lugares donde a las plantas les falta agua de 7 a 10 meses al año [@silva2017]. Por eso las hojas son pequeñas, las ramas tienen espinas y los cactus guardan agua. La mayoría de los árboles suelta las hojas en la época seca y vuelve a brotar cuando empieza a llover [@queiroz2017].
+El calor cambia poco a lo largo del año. Lo que marca el tiempo es el agua: la mayor parte de la lluvia cae en tres meses seguidos, y hay lugares donde a las plantas les falta agua de 7 a 10 meses al año [@silva2017]. Por eso las hojas son pequeñas, las ramas tienen espinas y los cactus guardan agua. La mayoría de los árboles pierde las hojas en la época seca y vuelve a brotar cuando empieza a llover [@queiroz2017].
 
 ::: {.drawing}
 ![](caatingas.png){.only-light fig-alt="Tres paisajes a la misma escala: árboles altos cuyas copas se tocan, arbustos dispersos, y arbustos bajos y ralos con un vaquero a caballo."}
@@ -42,7 +42,7 @@ La jurema-preta (*Mimosa tenuiflora*) es un árbol espinoso del semiárido brasi
 ![](seasons-dark.png){.only-dark fig-alt="El mismo árbol cuatro veces: sin hojas ante un sol anaranjado, con espigas de flores en naranja desteñido, bajo la primera lluvia con hojas nuevas en verde claro, y con la copa llena en verde oscuro."}
 :::
 
-De izquierda a derecha: época seca, en flor, primera lluvia y copa llena. La flor real es blanca; aquí lleva el naranja del sol, desteñido, que es el color de este blog. Los dibujos siguen cuatro visitas de campo a Santa Teresinha, en Paraíba, realizadas por Azevêdo et al. [@azevedo2014]. En agosto de 2008, en la época seca, los árboles tenían un 30% de hojas verdes; en abril, al final de las lluvias, un 100%. En agosto del año siguiente, con un 20% de las hojas, estaban en flor.
+De izquierda a derecha: época seca, en flor, primera lluvia y copa llena. La flor real es blanca; aquí lleva el naranja del sol, desteñido, que es el color de este blog. Los dibujos siguen cuatro visitas de campo a Santa Teresinha, en el estado de Paraíba, realizadas por Azevêdo et al. [@azevedo2014]. En agosto de 2008, en la época seca, los árboles tenían un 30% de hojas verdes; en abril, al final de las lluvias, un 100%. En agosto del año siguiente, con un 20% de las hojas, estaban en flor.
 
 El mismo artículo indica de agosto a noviembre como el período normal de floración. La jurema se aparta de lo habitual: en general, las plantas de la Caatinga crecen, florecen y dan frutos en la estación lluviosa [@silva2017].
 
@@ -63,7 +63,7 @@ La jurema atraviesa la época seca con pocas hojas; el cactus, con agua guardada
 
 Las flores están más grandes que en la escala real, para que se vean en el dibujo.
 
-Tiene mucha compañía, y cerca de la mitad de los cactus de la Caatinga solo existe allí [@queiroz2017]. Cuando falta pasto, el mandacaru y el xique-xique alimentan a los animales. La *coroa-de-frade* (“corona de fraile”), baja y redonda, se usa en pasteles y galletas [@bragagnolo2017]. Una de sus parientes, *Melocactus ernestii*, cuenta con un lagarto, que poliniza las flores, come los frutos y dispersa las semillas [@leal2017].
+El mandacaru tiene mucha compañía, y cerca de la mitad de los cactus de la Caatinga solo existe allí [@queiroz2017]. Cuando falta pasto, el mandacaru y el xique-xique alimentan a los animales. La *coroa-de-frade* (“corona de fraile”), baja y redonda, se usa en pasteles y galletas [@bragagnolo2017]. Una de sus parientes, *Melocactus ernestii*, cuenta con un lagarto, que poliniza las flores, come los frutos y dispersa las semillas [@leal2017].
 
 ## Cuando llueve
 
@@ -75,7 +75,7 @@ El desierto que mucha gente imagina es solo el bosque en la época seca. Poco m�
 
 ## Un bosque lleno de vida
 
-En la Caatinga ya se han catalogado 3.150 especies de plantas con flores, 548 de aves, 183 de mamíferos, 98 de anfibios y 79 de lagartos, y la cuenta sigue creciendo [@tabarelli2017]. Casi una cuarta parte de esas plantas no existe en ningún otro lugar del mundo [@queiroz2017].
+En la Caatinga ya se han catalogado 3150 especies de plantas con flores, 548 de aves, 183 de mamíferos, 98 de anfibios y 79 de lagartos, y la cuenta sigue creciendo [@tabarelli2017]. Casi una cuarta parte de esas plantas no existe en ningún otro lugar del mundo [@queiroz2017].
 
 Parte de esa vida es diminuta. Más de 100 especies de árboles y arbustos dependen de las hormigas para dispersar sus semillas: la hormiga lleva la semilla al nido, come la parte que le interesa y deja el resto, que puede brotar allí [@leal2017].
 

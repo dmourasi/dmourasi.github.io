@@ -23,7 +23,7 @@ related: [estagios-da-decomposicao, acarologia-forense]
 
 ![13世紀の中国で宋慈が著した『洗冤集録』の一節。](foto-1.png){fig-alt="文字が縦に並ぶ、中国語の印刷ページ。"}
 
-1855年になってようやく、ベルジュレ・ダルボワ（Bergeret d'Arbois）が、新生児の遺体の[*死後経過時間*](https://universoracionalista.org/os-estagios-da-decomposicao-e-sua-importancia-na-forense/)（PMI）を推定するために昆虫を使いました。昆虫の発育についての前提の多くは誤っていましたが、その仕事はきわめて革新的でした[@benecke2001]。理論的な基礎は、1894年にジャン・ピエール・メニャン（Jean Pierre Mégnin）が著した"La faune des cadavres: application de l'entomologie à la médecine légale"で発表され[@benecke2001; @perotti2009megnin]、今もこの分野で最も重要な書物の一つです。しかしメニャンの仕事のあとも、法昆虫学は何年も忘れられたままで、発表される研究はわずかでした。20世紀になり、手引書や専門の研究グループが現れると、昆虫の利用は捜査の日常的な手法になりました[@benecke2001]。
+1855年になってようやく、ベルジュレ・ダルボワ（Bergeret d'Arbois）が、新生児の遺体の[死後経過時間](https://universoracionalista.org/os-estagios-da-decomposicao-e-sua-importancia-na-forense/)（PMI）を推定するために昆虫を使いました。昆虫の発育についての前提の多くは誤っていましたが、その仕事はきわめて革新的でした[@benecke2001]。理論的な基礎は、1894年にジャン・ピエール・メニャン（Jean Pierre Mégnin）が著した『La faune des cadavres: application de l'entomologie à la médecine légale』で発表され[@benecke2001; @perotti2009megnin]、今もこの分野で最も重要な書物の一つです。しかしメニャンの仕事のあとも、法昆虫学は何年も忘れられたままで、発表される研究はわずかでした。20世紀になり、手引書や専門の研究グループが現れると、昆虫の利用は捜査の日常的な手法になりました[@benecke2001]。
 
 ## 法昆虫学の応用
 

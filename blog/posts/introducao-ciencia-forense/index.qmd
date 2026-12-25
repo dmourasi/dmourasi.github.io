@@ -27,7 +27,15 @@ Em 1984, Jennifer Thompson sofreu uma terrível experiência, quando um homem in
 
 Diversos suspeitos foram levados à delegacia através de denúncias, aos poucos eles foram sendo eliminados pela identificação visual de Jennifer até que ela se deparou com o rapaz chamado Ronald Cotton, em que ela começou a se tremer, suar frio e ter taquicardia. Pelo reconhecimento visual da vítima, Ronald foi sentenciado à prisão perpétua mais 54 anos. Contudo, o mesmo nunca admitiu ter cometido o crime e após algum tempo preso ele se encontrou com Bobby Poole nesta mesma prisão, acusado por uma série de estupros. Incrivelmente os dois tinham a aparência muito semelhante e Bobby se gabava para outros companheiros de prisão por ter estuprado Jennifer Thompson. Cotton só foi inocentado com a análise de DNA, porém isso custou mais de 10 anos de liberdade.^[O caso está descrito em [Thompson e Cotton](https://web.archive.org/web/20200322065225/http://nersp.osg.ufl.edu/~malavet/evidence/notes/thompson_cotton.htm).]
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: retratos policiais de Poole e Cotton</summary>
+```
+
 ![Foto mostrando a semelhança entre Bobby Poole e Ronald Cotton.](foto-1.jpg){fig-alt="Dois retratos policiais lado a lado, Poole e Cotton, com traços parecidos."}
+
+```{=html}
+</details>
+```
 
 ## Importância da Ciência forense
 

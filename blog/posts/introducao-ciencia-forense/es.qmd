@@ -17,7 +17,15 @@ En 1984, Jennifer Thompson vivió una experiencia terrible: un hombre entró en 
 
 Varios sospechosos fueron llevados a la comisaría a partir de denuncias y, poco a poco, quedaron descartados por la identificación visual de Jennifer, hasta que ella se encontró con un joven llamado Ronald Cotton. Entonces empezó a temblar, a sudar frío y a tener taquicardia. Por el reconocimiento visual de la víctima, Ronald fue condenado a cadena perpetua más 54 años. Él nunca admitió haber cometido el crimen y, después de algún tiempo preso, se encontró en la misma prisión con Bobby Poole, acusado de una serie de violaciones. Increíblemente, los dos se parecían mucho, y Bobby se jactaba ante otros presos de haber violado a Jennifer Thompson. Cotton solo fue exculpado gracias al análisis de ADN, pero eso le costó más de 10 años de libertad.^[El caso está descrito en [Thompson y Cotton](https://web.archive.org/web/20200322065225/http://nersp.osg.ufl.edu/~malavet/evidence/notes/thompson_cotton.htm).]
 
+```{=html}
+<details class="sensitive"><summary>Foto sensible: retratos policiales de Poole y Cotton</summary>
+```
+
 ![Foto que muestra el parecido entre Bobby Poole y Ronald Cotton.](foto-1.jpg){fig-alt="Dos retratos policiales lado a lado, Poole y Cotton, con rasgos parecidos."}
+
+```{=html}
+</details>
+```
 
 ## La importancia de la ciencia forense
 

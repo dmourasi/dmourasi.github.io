@@ -27,31 +27,79 @@ related: [entomologia-forense, corpo-no-cimento]
 
 ## 分解の段階
 
-タフォノミーは新しい学問ではありませんが、分解の段階についての世界共通の基準はまだありません。ここでは、研究者やCSIが最もよく使う基準の一つを紹介します。ペイン（Payne）[@payne1965]が、土壌の平均温度26.1 °Cの条件でブタを使って記述し、六つの段階に分けたものです。（画質のよさから、画像は[オーストラリア博物館](http://australianmuseum.net.au/)のサイトのものを使っています。）
+タフォノミーは新しい学問ではありませんが、分解の段階についての世界共通の基準はまだありません。ここでは、研究者やCSIが最もよく使う基準の一つを紹介します。ペイン（Payne）[@payne1965]が、土壌の平均温度26.1 °Cの条件でブタを使って記述し、六つの段階に分けたものです。（画質のよさから、画像は[オーストラリア博物館](https://australian.museum/learn/science/stages-of-decomposition/)のサイトのものを使っています。）
 
 **新鮮期**（0日目）：最初の段階で、分解の目立った特徴は基本的に見られません[@payne1965]。周死期と死後を分けるのが難しいのは、まさにこの段階です。においは、動物（または人）が生きていたときのままです。しばらくすると（場所によって数分から数時間）、ニクバエ科（法昆虫学でよく使われる）などの最初のハエがやって来ることがあります。
 
-![新鮮期。](foto-1.jpg){fig-alt="横たわる死んだ子ブタ。皮膚はピンク色で傷がない。"}
+```{=html}
+<details class="sensitive"><summary>センシティブな写真：新鮮期の子ブタ</summary>
+```
+
+![新鮮期。 [写真：R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="横たわる死んだ子ブタ。皮膚はピンク色で傷がない。"}
+
+```{=html}
+</details>
+```
 
 **膨張期**（1日目）：名前は、この段階の主な特徴に由来します。分解に関わる細菌の働きで発生したガスがたまり、体が膨らむのです。強い腐敗臭がし始め、ほかのグループのハエ、アリ、死肉食性の甲虫も現れます。
 
-![膨張期。](foto-2.jpg){fig-alt="腹部が膨らみ、皮膚が灰色がかった子ブタ。"}
+```{=html}
+<details class="sensitive"><summary>センシティブな写真：膨張期の子ブタ</summary>
+```
+
+![膨張期。 [写真：R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="腹部が膨らみ、皮膚が灰色がかった子ブタ。"}
+
+```{=html}
+</details>
+```
 
 **活発な分解期**（3日目）：昆虫の幼虫が開口部、皮膚、そのほかの組織に入り込み始めます。すると体のガスや体液が大量に環境に放出され、さらに多くの動物を引き寄せ、分解を速めます。
 
-![活発な分解期。](foto-3.jpg){fig-alt="ハエに覆われ、皮膚が破れて黒ずんだ子ブタ。"}
+```{=html}
+<details class="sensitive"><summary>センシティブな写真：活発な分解期の子ブタ</summary>
+```
+
+![活発な分解期。 [写真：R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="ハエに覆われ、皮膚が破れて黒ずんだ子ブタ。"}
+
+```{=html}
+</details>
+```
 
 **進んだ分解期**（5日目）：この段階では、内臓の大部分が昆虫やそのほかの生物に食べられています。骨が少しずつ現れ、体は厚みを失い、強いにおいも昆虫の多様性も減り始めます。
 
-![進んだ分解期。](foto-4.jpg){fig-alt="厚みを失った子ブタ。まわりに幼虫と蛹。"}
+```{=html}
+<details class="sensitive"><summary>センシティブな写真：進んだ分解期の子ブタ</summary>
+```
+
+![進んだ分解期。 [写真：R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="厚みを失った子ブタ。まわりに幼虫と蛹。"}
+
+```{=html}
+</details>
+```
 
 **乾燥期**（7日目）：見つかるのは皮膚、軟骨、骨だけです。ムカデ、カタツムリ、ヤスデなどの動物が、競争が減ったことを利用して資源を得ます[@payne1965]。
 
-![乾燥期。](foto-5.jpg){fig-alt="乾いた皮膚、毛、骨の一部が残っている。"}
+```{=html}
+<details class="sensitive"><summary>センシティブな写真：乾燥期の子ブタ</summary>
+```
+
+![乾燥期。 [写真：R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="乾いた皮膚、毛、骨の一部が残っている。"}
+
+```{=html}
+</details>
+```
 
 **残骸期**：最後の段階がいつ始まるのかを決めるのは困難ですが、2週間以内にはこの段階に入っている可能性が高いでしょう。においはごく弱いものの、土や近くの石によくしみ込んでいます。肉も皮膚ももうなく、残っているのは骨と毛だけです。そこにいる動物も、分解の過程に結びついたものではなく、もともとその環境にいるものです[@payne1965]。
 
-![残骸期。](foto-6.jpg){fig-alt="たくさんのハエの蛹の間に散らばる骨。"}
+```{=html}
+<details class="sensitive"><summary>センシティブな写真：残骸期の子ブタ</summary>
+```
+
+![残骸期。 [写真：R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="たくさんのハエの蛹の間に散らばる骨。"}
+
+```{=html}
+</details>
+```
 
 ## よくある問題
 
@@ -61,7 +109,7 @@ related: [entomologia-forense, corpo-no-cimento]
 <details class="sensitive"><summary>センシティブな写真：ミイラ化した遺体</summary>
 ```
 
-![漂流する船の中で見つかったドイツ人マンフレート・フリッツ・バヨラートの遺体。出典：The Guardian](foto-7.jpg){fig-alt="船室のテーブルに突っ伏して座る、ミイラ化した遺体。"}
+![漂流する船の中で見つかったドイツ人マンフレート・フリッツ・バヨラートの遺体。[出典：The Guardian]{.credit}](foto-7.jpg){fig-alt="船室のテーブルに突っ伏して座る、ミイラ化した遺体。"}
 
 ```{=html}
 </details>
@@ -75,7 +123,7 @@ related: [entomologia-forense, corpo-no-cimento]
 <details class="sensitive"><summary>センシティブな写真：研究中のヒトの遺体</summary>
 ```
 
-![死体農場での分解の研究。](foto-8.jpg){fig-alt="芝生の上で金属の檻に覆われた、分解中の遺体。奥に人が一人いる。"}
+![死体農場での分解の研究。[出典：[Telltale Bones, 2016](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/)]{.credit}](foto-8.jpg){fig-alt="芝生の上で金属の檻に覆われた、分解中の遺体。奥に人が一人いる。"}
 
 ```{=html}
 </details>

@@ -9,7 +9,7 @@ lang: en
 related: [introducao-ciencia-forense, estagios-da-decomposicao]
 ---
 
-![](foto-1.jpg){fig-alt="Red stains of varied shapes and sizes on a white background: round drops, trails and spatter."}
+![[Source: Dias Filho and Francez, *Introdução à Biologia Forense*, Millennium, 2016]{.credit}](foto-1.jpg){fig-alt="Red stains of varied shapes and sizes on a white background: round drops, trails and spatter."}
 
 Can you tell what the bloodstains above indicate?
 
@@ -19,15 +19,15 @@ Understanding how drops and stains of blood form takes much more physics and tri
 
 Another detail we can notice after the impact, as the energy of the drop dissipates, is the formation of crowns at the edge and sometimes of spiny projections (spines). Satellite drops form as energy dissipates during the impact and tend to lie so that they converge on the main stain. These features are evidence of the speed of the impact and of the height [@adam2012].
 
-![On the left, a crowned drop; on the right, a drop with spines. Both fell freely along a perpendicular path.](foto-2.png){fig-alt="Two round drops seen from above: one with a wavy edge, the other with thin points all around."}
+![On the left, a crowned drop; on the right, a drop with spines. Both fell freely along a perpendicular path. [Source: [Adam, 2012](https://doi.org/10.1016/j.forsciint.2011.12.002), figure 2]{.credit}](foto-2.png){fig-alt="Two round drops seen from above: one with a wavy edge, the other with thin points all around."}
 
 When the path is straight, it is easy to identify the direction of convergence, because of the direct relationship between height and diameter. Although a drop of blood is spherical in flight, when the angle varies it takes on an oval shape on impact. The anatomy of this stain has two parts, called the **head** and the **tail**. The head is the main part of the mark, with an oval shape, and the tail has an irregular shape that shows the direction of travel. The deformation of the head and the tail varies with the angle of impact: in general, the smaller the angle, the more elongated the shape [@adam2012; @james2009]. Knowing the direction of the drop, we can reconstruct its two-dimensional path back to the origin.
 
-![From left to right, the angles are 80°, 60° and 40°. At the bottom, the angle is 20°.](foto-3.png){fig-alt="Four stains, from the roundest to the most elongated; the last one has a long, thin tail."}
+![From left to right, the angles are 80°, 60° and 40°. At the bottom, the angle is 20°. [Source: [Adam, 2012](https://doi.org/10.1016/j.forsciint.2011.12.002), figure 3]{.credit}](foto-3.png){fig-alt="Four stains, from the roundest to the most elongated; the last one has a long, thin tail."}
 
 To determine the angle of origin, we apply the trigonometry of the right triangle. The length of the head corresponds to the hypotenuse and its width to the opposite side, so the angle is the *arcsine* of the width divided by the length of the stain [@james2009]. Knowing the distance from the stain to the two-dimensional point of origin and the angle of impact, we can calculate the three-dimensional origin. Its height is the distance of the stain multiplied by the tangent of the angle of impact.
 
-![Diagram of how the point of origin of blood drops is estimated from the tangent of the angle of impact (tgθ) and the distance (d) between the bloodstain and the two-dimensional point of origin.](foto-4.jpg){fig-alt="Right triangle: the height h of the origin is the distance d times the tangent of the angle theta."}
+![Diagram of how the point of origin of blood drops is estimated from the tangent of the angle of impact (tgθ) and the distance (d) between the bloodstain and the two-dimensional point of origin. [Source: Dias Filho and Francez, *Introdução à Biologia Forense*, Millennium, 2016]{.credit}](foto-4.jpg){fig-alt="Right triangle: the height h of the origin is the distance d times the tangent of the angle theta."}
 
 The speed at which blood is projected onto a wall or floor is also reflected in the shape of the pattern and can indicate which mechanism produced the stains. The higher the speed, the greater the mechanical energy acting on the surface tension of the blood, which reduces the diameter of the stains [@james2009].
 

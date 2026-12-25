@@ -41,13 +41,21 @@ Pela posição que as roupas foram preservadas, foi possível descrever como foi
 
 O concreto também foi analisado detalhadamente e visto que possuía uma textura fina. Então preencheram esse concreto com silicone para reconstruir a mão e o rosto da vítima. O rosto reconstruído foi conduzido a um artista forense para criar o retrato falado que seria levado para mídia e a mão foi utilizada para obter as impressões digitais. Ambas tiveram sucesso na identificação da vítima.
 
-![Modelo de silicone da mão direita da vítima, produzido para obtenção de impressões digitais.](foto-1.jpg){fig-alt="Molde de uma mão fechada ao lado de uma régua."}
+![Modelo de silicone da mão direita da vítima, produzido para obtenção de impressões digitais. [Fonte: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-1.jpg){fig-alt="Molde de uma mão fechada ao lado de uma régua."}
 
 Na autópsia do corpo, em seu crânio foram encontradas mais de 30 marcas de instrumento perfurocortante, o que induz a entender que uma faca foi utilizada, confirmada pela sua ponta que foi encontrada através de uma radiografia. Essas evidências confirmam que a causa da morte foi um homicídio.
 
 O suspeito identificado foi o dono da casa no período de 1974, o seu vizinho confirma que o mesmo foi quem havia feito a calçada e que a vítima morava com o acusado nesse mesmo ano [@toms2008].
 
-![Crânio da vítima com marcas visíveis, indicadas pela seta, causadas por um objeto perfurocortante.](foto-2.jpg){fig-alt="Lateral de um crânio com setas apontando pequenas perfurações."}
+```{=html}
+<details class="sensitive"><summary>Foto sensível: crânio da vítima</summary>
+```
+
+![Crânio da vítima com marcas visíveis, indicadas pela seta, causadas por um objeto perfurocortante. [Fonte: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-2.jpg){fig-alt="Lateral de um crânio com setas apontando pequenas perfurações."}
+
+```{=html}
+</details>
+```
 
 ### Caso 2: A criança no tambor de concreto
 
@@ -59,7 +67,7 @@ Utilizando um fluoroscópico, um equipamento de raio X, foi possível ver a posi
 <details class="sensitive"><summary>Foto sensível: vítima parcialmente exposta no concreto</summary>
 ```
 
-![Cabeça da vítima parcialmente exposta durante o início da remoção do corpo do concreto.](foto-3.jpg){fig-alt="Parte da cabeça visível entre blocos quebrados de concreto."}
+![Cabeça da vítima parcialmente exposta durante o início da remoção do corpo do concreto. [Fonte: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-3.jpg){fig-alt="Parte da cabeça visível entre blocos quebrados de concreto."}
 
 ```{=html}
 </details>
@@ -73,7 +81,7 @@ A tia e o tio da vítima admitiram que tinham o hábito de confinar a criança c
 
 O terceiro caso foi o de uma mulher de 33 anos encontrada dentro do porão, em um bloco de cimento que parecia um banco [@preuss2006]. O corpo de quatro meses de decomposição foi localizado com a ajuda de um cão farejador. A vítima passou a morar na casa após sofrer um derrame e ficou sob os cuidados do ex-namorado e da sua atual esposa. Porém as duas mulheres tinham conflitos frequentes, onde a esposa acabou matando-a por sufocamento no quarto, uma exigência também de seu marido como prova de amor para o relacionamento. O corpo foi enrolado em filme plástico e fita adesiva antes de ser cimentado.
 
-![Bloco de concreto utilizado para ocultar o corpo da vítima, após o assassinato cometido pelo ex-namorado e sua atual esposa.](foto-5.jpg){fig-alt="Bloco retangular de concreto encostado em uma parede de pedra."}
+![Bloco de concreto utilizado para ocultar o corpo da vítima, após o assassinato cometido pelo ex-namorado e sua atual esposa. [Fonte: [Preuss et al., 2006](https://doi.org/10.1016/j.forsciint.2005.09.010), figura 1]{.credit}](foto-5.jpg){fig-alt="Bloco retangular de concreto encostado em uma parede de pedra."}
 
 ## Estudos científicos sobre decomposição em concreto
 

@@ -72,20 +72,22 @@ Confira o DOI abrindo https://doi.org/ seguido dele.
 Uma observação ou um site, que não são artigo, entram como nota lateral.^[Texto da nota, que pode ter um [link](https://www.exemplo.com).]
 
 <!--
-FOTO: ponha o arquivo na pasta do post, tire o comentário e ajuste.
+FOTO: ponha o arquivo na pasta do post, tire o comentário e ajuste. Regras na seção 14 do IDENTITY.md:
+só entra foto com autor e licença conhecidos, de 700 px de largura ou mais.
 O texto entre [ ] é a legenda; fig-alt descreve a imagem para quem não a vê.
 
-![Legenda da foto. Fonte: autor, ano.](foto-1.jpg){fig-alt="O que aparece na foto."}
+![O que a foto mostra. [Foto: [autor, fonte](https://www.exemplo.com), CC BY 4.0]{.credit}](foto-1.jpg){fig-alt="O que aparece na foto."}
 -->
 
 <!--
-FOTO SENSÍVEL: fica escondida até o leitor clicar.
+FOTO SENSÍVEL (corpo, animal morto, ferida, retrato de caso policial): fica recolhida até o leitor clicar.
+O texto deve se entender com a foto fechada.
 
 ```{=html}
 <details class="sensitive"><summary>Foto sensível: o que ela mostra</summary>
 ```
 
-![Legenda. Fonte: autor, ano.](foto-2.jpg){fig-alt="O que aparece na foto."}
+![O que a foto mostra. [Foto: autor, licença]{.credit}](foto-2.jpg){fig-alt="O que aparece na foto."}
 
 ```{=html}
 </details>

@@ -298,6 +298,8 @@ details.sensitive summary:lang(ja)::after { content: "(表示)" !important; } de
 details.sensitive summary::after { content: " (mostrar)"; color: var(--ink-muted); } details.sensitive[open] summary::after { content: " (esconder)"; }
 /* foto mais estreita que o texto começa junto com a legenda */
 main .quarto-figure > figure > p { text-align: left; }
+/* autor e licença da foto, na legenda: [Foto: ...]{.credit} */
+.credit { display: block; margin-top: .2rem; font-size: var(--text-fine); }
 /* ---------- rodapé ---------- */
 .nav-footer { border: 0 !important; margin-top: 9rem; padding: clamp(2.5rem, 5vw, 4rem) var(--edge) !important; align-items: center; font-size: var(--text-meta); }
 .nav-footer .nav-footer-left { flex: 1 1 34rem; text-align: left; }

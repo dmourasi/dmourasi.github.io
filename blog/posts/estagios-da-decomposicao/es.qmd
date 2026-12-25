@@ -27,31 +27,79 @@ La descomposición del cuerpo depende de diversas variables; las principales son
 
 ## Las etapas de la descomposición
 
-Aunque no es un estudio reciente, la tafonomía todavía no tiene un patrón universal para las etapas de la descomposición. Aquí abordaremos uno de los patrones más utilizados por investigadores y por CSI, descrito por Payne [@payne1965], que la dividió en seis etapas usando cerdos, con una temperatura media del suelo de 26,1 °C. (Por su calidad, las imágenes son del sitio del [Museo Australiano](http://australianmuseum.net.au/)).
+Aunque no es un estudio reciente, la tafonomía todavía no tiene un patrón universal para las etapas de la descomposición. Aquí abordaremos uno de los patrones más utilizados por investigadores y por CSI, descrito por Payne [@payne1965], que la dividió en seis etapas usando cerdos, con una temperatura media del suelo de 26,1 °C. (Por su calidad, las imágenes son del sitio del [Museo Australiano](https://australian.museum/learn/science/stages-of-decomposition/)).
 
 **Fresca** (día 0): etapa inicial, en la que básicamente no se ve ninguna característica fuerte de la descomposición [@payne1965]. Es justo aquí donde está la dificultad de separar el intervalo *peri mortem* del *post mortem*. El olor sigue siendo el que tenía el animal (o la persona) en vida. Después de un tiempo (minutos u horas, según la localidad), pueden llegar las primeras moscas, como las de la familia Sarcophagidae (muy utilizada en la entomología forense).
 
-![Etapa fresca.](foto-1.jpg){fig-alt="Lechón muerto acostado de lado, con la piel rosada e intacta."}
+```{=html}
+<details class="sensitive"><summary>Foto sensible: lechón en la etapa fresca</summary>
+```
+
+![Etapa fresca. [Foto: R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="Lechón muerto acostado de lado, con la piel rosada e intacta."}
+
+```{=html}
+</details>
+```
 
 **Hinchada** (día 1): el nombre viene de la principal característica de la etapa, la hinchazón del cuerpo por la concentración de gases liberados por la acción de las bacterias ligadas a la descomposición. Empieza a sentirse el fuerte olor a putrefacción y aparecen otros grupos de moscas, hormigas y también algunos escarabajos necrófagos.
 
-![Etapa hinchada.](foto-2.jpg){fig-alt="El lechón con el abdomen hinchado y la piel grisácea."}
+```{=html}
+<details class="sensitive"><summary>Foto sensible: lechón en la etapa hinchada</summary>
+```
+
+![Etapa hinchada. [Foto: R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="El lechón con el abdomen hinchado y la piel grisácea."}
+
+```{=html}
+</details>
+```
 
 **Descomposición activa** (día 3): las larvas de insectos empiezan a penetrar en orificios, piel y otros tejidos, y así se liberan al ambiente grandes cantidades de gases y fluidos corporales, que atraen a más animales y aceleran el proceso de descomposición.
 
-![Etapa de descomposición activa.](foto-3.jpg){fig-alt="El lechón cubierto de moscas, con la piel rota y oscurecida."}
+```{=html}
+<details class="sensitive"><summary>Foto sensible: lechón en la etapa de descomposición activa</summary>
+```
+
+![Etapa de descomposición activa. [Foto: R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="El lechón cubierto de moscas, con la piel rota y oscurecida."}
+
+```{=html}
+</details>
+```
 
 **Descomposición avanzada** (día 5): en esta fase, buena parte de las vísceras ya fue devorada por los insectos y otros organismos presentes. Los huesos quedan expuestos poco a poco, el cuerpo pierde volumen y el fuerte olor empieza a disminuir, igual que la diversidad de insectos.
 
-![Etapa de descomposición avanzada.](foto-4.jpg){fig-alt="El lechón ya sin volumen, con larvas y pupas alrededor."}
+```{=html}
+<details class="sensitive"><summary>Foto sensible: lechón en la etapa de descomposición avanzada</summary>
+```
+
+![Etapa de descomposición avanzada. [Foto: R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="El lechón ya sin volumen, con larvas y pupas alrededor."}
+
+```{=html}
+</details>
+```
 
 **Seca** (día 7): solo se encuentran piel, cartílago y hueso. Otros artrópodos y animales, como ciempiés, caracoles y milpiés, aprovechan la menor competencia para obtener recursos [@payne1965].
 
-![Etapa seca.](foto-5.jpg){fig-alt="Quedan piel seca, pelos y partes de los huesos."}
+```{=html}
+<details class="sensitive"><summary>Foto sensible: lechón en la etapa seca</summary>
+```
+
+![Etapa seca. [Foto: R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="Quedan piel seca, pelos y partes de los huesos."}
+
+```{=html}
+</details>
+```
 
 **Restos**: es difícil determinar cuándo empieza la última fase, pero es muy probable que en dos semanas el cadáver ya esté en esta categoría. El olor es muy débil, pero ha impregnado bastante el suelo y las piedras cercanas. Ya no queda carne ni piel, solo huesos y pelo, y los animales presentes son los del ambiente, no los ligados al proceso de descomposición [@payne1965].
 
-![Etapa de restos.](foto-6.jpg){fig-alt="Huesos sueltos entre muchas pupas de mosca."}
+```{=html}
+<details class="sensitive"><summary>Foto sensible: lechón en la etapa de restos</summary>
+```
+
+![Etapa de restos. [Foto: R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="Huesos sueltos entre muchas pupas de mosca."}
+
+```{=html}
+</details>
+```
 
 ## Problemas comunes
 
@@ -61,7 +109,7 @@ Otro desafío para los peritos es que la descomposición no siempre ocurre de fo
 <details class="sensitive"><summary>Foto sensible: cuerpo momificado</summary>
 ```
 
-![Cuerpo del alemán Manfred Fritz Bajorat encontrado en su barco a la deriva. Fuente: The Guardian](foto-7.jpg){fig-alt="Cuerpo momificado sentado e inclinado sobre la mesa de la cabina de un barco."}
+![Cuerpo del alemán Manfred Fritz Bajorat encontrado en su barco a la deriva. [Fuente: The Guardian]{.credit}](foto-7.jpg){fig-alt="Cuerpo momificado sentado e inclinado sobre la mesa de la cabina de un barco."}
 
 ```{=html}
 </details>
@@ -75,7 +123,7 @@ Los cerdos se utilizan mucho en los estudios de IPM porque su descomposición se
 <details class="sensitive"><summary>Foto sensible: cuerpos humanos en estudio</summary>
 ```
 
-![Estudios de descomposición en una granja de cuerpos.](foto-8.jpg){fig-alt="Cuerpos en descomposición bajo jaulas de metal en un césped, con una persona al fondo."}
+![Estudios de descomposición en una granja de cuerpos. [Fuente: [Telltale Bones, 2016](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/)]{.credit}](foto-8.jpg){fig-alt="Cuerpos en descomposición bajo jaulas de metal en un césped, con una persona al fondo."}
 
 ```{=html}
 </details>

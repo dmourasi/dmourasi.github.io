@@ -4,6 +4,8 @@ Especificação para evoluir o site existente. Não é um redesign: a home atual
 
 ## 1. Conceito
 
+**Propósito:** um lugar de paz e de lentidão, fora do trabalho e da correria do dia a dia (definido pelo autor em 24/12/2026). Entre duas soluções, vale a que deixa a leitura mais calma. Isso decide também a foto (seção 14).
+
 **A ilustração é o gráfico.** Recife e a Caatinga dão o conteúdo; a influência japonesa dá o modo de compor.
 
 | Referência | Papel | Como aparece | Evitar |
@@ -216,6 +218,7 @@ Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/asse
 | 8 | Tipografia e leitura confortável (13) | Nenhum tamanho fora da escala; menu cabe em 360 px nas quatro línguas |
 | 9 | Idioma e modo do leitor (2 e 9) | Sugestão certa para cada par de lugar e navegador, sem empurrar o texto; claro ou escuro como no aparelho até haver escolha manual |
 | 10 | Ícone de celular e página 404 (4 e 9) | Ícone legível em 60 px e no recorte redondo; a 404 funciona em qualquer endereço, nas quatro línguas e sem JavaScript |
+| 11 | Fotos (14) | Conteúdo sensível recolhido e avisado nas quatro línguas; crédito em toda foto de origem conhecida; lista do que falta |
 
 Uma etapa por vez, cada uma em seu branch.
 
@@ -277,3 +280,23 @@ Por que uma opção, e não a letra do blog, e por que não uma fonte "para disl
 - Linhas curtas ajudaram estudantes com dislexia ([Schneps et al., 2013](https://doi.org/10.1371/journal.pone.0071161)).
 
 Limites: esses achados vêm dos resumos dos artigos. A Atkinson foi feita para baixa visão, e não encontramos estudo dela com leitores com dislexia. Os valores de espaço são escolha de projeto, não valores testados. **Falta testar com leitores.**
+
+## 14. Fotos
+
+**Conteúdo sensível fica, recolhido** (decidido pelo autor em 25/12/2026). O blog trata de assuntos difíceis, e a foto faz parte deles. Corpo ou resto de pessoa, animal morto, ferida e retrato de pessoa ligada a um crime entram em `details.sensitive`: a linha diz "Foto sensível:" e o que a foto mostra, e quem lê decide se abre. O texto precisa se entender com a foto fechada. O desenho de abertura e o cartão de compartilhamento, que aparecem sem aviso, seguem sem corpo (seção 9).
+
+As regras abaixo valem para foto nova e ainda são proposta.
+
+**Quando entra.** A foto é a evidência de que o texto fala, e o leitor precisa vê-la. Para abrir, ilustrar ou dar clima, desenho em tinta. Esquema e diagrama são refeitos com as cores do blog. Captura de tela com texto vira texto.
+
+Foto sem autor ou sem licença conhecida não entra.
+
+**Crédito.** Na legenda, em linha própria e nas quatro línguas:
+
+```
+![O que a foto mostra. [Foto: [autor, fonte](endereço), licença]{.credit}](foto-1.jpg){fig-alt="Descrição para quem não vê."}
+```
+
+Ordem de preferência: foto do autor; domínio público; CC BY ou CC BY-SA; figura de artigo em CC BY; foto cujo dono permite uso não comercial com crédito. Dar o crédito é obrigatório, mas não substitui a licença: a [Lei 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm) pede autorização para reproduzir (art. 29), admite a citação para estudo com autor e origem (art. 46, III) e exige o nome do fotógrafo (art. 79, § 1º). Foto tirada de publicação cujo fotógrafo não é conhecido leva "Fonte:", com o número da figura, no lugar de "Foto:". Em caso de dúvida, trocar a foto. Isto é leitura da lei, não parecer jurídico.
+
+**Forma.** Na largura do texto, sem moldura, sombra ou canto redondo. Sem filtro, recorte ou cor trocada, nem no modo escuro: a cor pode ser o dado, e a lei veda alterar a foto alheia (art. 79, § 2º). Mínimo de 700 px de largura; o ideal são 1.280. Foto menor que isso não é esticada, é trocada.

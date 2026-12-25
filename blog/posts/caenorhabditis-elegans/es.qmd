@@ -13,7 +13,7 @@ related: [pesquisadores-homicidio, acarologia-forense]
 
 Si alguna vez te hiciste esta pregunta, probablemente imaginaste que la respuesta sería la rata (*Rattus norvegicus*) o el ratón (*Mus musculus*), muy utilizados en experimentos de fisiología y pruebas de medicamentos. Sin embargo, el animal mejor estudiado no es muy conocido por la población, o al menos su grupo no tiene muy buena fama: los nematodos.
 
-![*Caenorhabditis elegans*](foto-1.jpg){fig-alt="Gusano fino y curvo, en tonos de gris, visto al microscopio."}
+![*Caenorhabditis elegans* adulto. [Foto: [Zeynep F. Altun, WormAtlas](https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg), CC BY-SA 2.5]{.credit}](foto-1.jpg){fig-alt="Gusano fino y curvo, en tonos de gris, visto al microscopio."}
 
 Por si no recuerdas las clases de biología, este es el filo popularmente conocido por las lombrices intestinales. Sí, esos gusanos de la barriga que casi todo el mundo tuvo de niño. No hace falta confundirse ni preguntarse por qué unos parásitos del intestino tienen ese título, porque la idea no es exactamente esa. En realidad, el mérito es del nematodo *Caenorhabditis elegans*, que, aunque está en el mismo filo que las lombrices intestinales, es un animal de vida libre y uno de los organismos modelo más importantes [@corsi2015].
 

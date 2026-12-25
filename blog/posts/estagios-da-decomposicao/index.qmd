@@ -37,31 +37,31 @@ A decomposição do corpo possui diversas variáveis, sendo as principais a temp
 
 ## Os estágios da decomposição
 
-Apesar de não ser um estudo recente, a tafonomia ainda não possui um padrão universal para os estágios de decomposição. Porém iremos abordar um dos padrões mais utilizados por pesquisadores e por CSI, descrito por Payne [@payne1965], que o dividiu em seis etapas utilizando porcos em uma temperatura média de 26,1 °C do solo. (Por questão de qualidade as imagens são do site do [Museu Australiano](http://australianmuseum.net.au/)).
+Apesar de não ser um estudo recente, a tafonomia ainda não possui um padrão universal para os estágios de decomposição. Porém iremos abordar um dos padrões mais utilizados por pesquisadores e por CSI, descrito por Payne [@payne1965], que o dividiu em seis etapas utilizando porcos em uma temperatura média de 26,1 °C do solo. (Por questão de qualidade as imagens são do site do [Museu Australiano](https://australian.museum/learn/science/stages-of-decomposition/)).
 
 **Fresco** (dia 0) — estágio inicial, basicamente nenhuma característica forte da decomposição é visível [@payne1965]. Aqui é exatamente onde se encontra a dificuldade de dividir o intervalo perimortem com o postmortem. O cheiro ainda é o presente no animal (ou pessoa) quando vivo. Depois de um tempo (minutos ou horas, varia de acordo com a localidade), podem chegar as primeiras moscas, como as da família Sarcophagidae (muito utilizada na Entomologia Forense).
 
-![Estágio fresco.](foto-1.jpg){fig-alt="Leitão morto deitado de lado, com a pele rosada e intacta."}
+![Estágio fresco. [Foto: R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="Leitão morto deitado de lado, com a pele rosada e intacta."}
 
 **Inchado** (dia 1) — o nome é dado pela principal característica do estágio, o inchamento do corpo devido à concentração de gases liberados pela ação de bactérias ligadas à decomposição. O cheiro forte de putrefação começa a estar presente, assim como outros grupos de moscas, formigas e também alguns besouros necrófagos.
 
-![Estágio inchado.](foto-2.jpg){fig-alt="O leitão com o abdome inchado e a pele acinzentada."}
+![Estágio inchado. [Foto: R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="O leitão com o abdome inchado e a pele acinzentada."}
 
 **Decomposição ativa** (dia 3) — as larvas de insetos começam a penetrar em orifícios, pele e outros tecidos, assim os gases e fluidos corpóreos são liberados em grande quantidade no ambiente, atraindo ainda mais outros animais e acelerando o processo de decomposição.
 
-![Estágio de decomposição ativa.](foto-3.jpg){fig-alt="O leitão coberto de moscas, com a pele rompida e escurecida."}
+![Estágio de decomposição ativa. [Foto: R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="O leitão coberto de moscas, com a pele rompida e escurecida."}
 
 **Decomposição avançada** (dia 5) — Nessa fase, boa parte das vísceras foi devorada pelos insetos e outros organismos presentes. Os ossos são expostos pouco a pouco, o corpo perde volume e o forte cheiro começa a diminuir, assim como a diversidade de insetos.
 
-![Estágio de decomposição avançada.](foto-4.jpg){fig-alt="O leitão já sem volume, com larvas e pupas em volta."}
+![Estágio de decomposição avançada. [Foto: R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="O leitão já sem volume, com larvas e pupas em volta."}
 
 **Seco** (dia 7) — Somente pele, cartilagem e osso são encontrados. Outros artrópodes aproveitam a diminuição da competição para obter recursos, como centopeias, caracóis, milipedes, entre outros [@payne1965].
 
-![Estágio seco.](foto-5.jpg){fig-alt="Restam pele seca, pelos e partes dos ossos."}
+![Estágio seco. [Foto: R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="Restam pele seca, pelos e partes dos ossos."}
 
 **Restos mortais** — É difícil determinar quando inicia a última fase, porém é bem provável que dentro de duas semanas a carcaça já esteja nessa categoria. O cheiro é bem fraco, porém bastante impregnado no solo e em pedras próximas. Toda a carne e pele já não se encontram presentes, somente ossos e cabelo e os animais presentes são do ambiente, e não ligados ao processo de decomposição [@payne1965].
 
-![Estágio restos.](foto-6.jpg){fig-alt="Ossos soltos entre muitas pupas de mosca."}
+![Estágio restos. [Foto: R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="Ossos soltos entre muitas pupas de mosca."}
 
 ## Problemas comuns
 
@@ -71,7 +71,7 @@ Outro desafio para os peritos é que nem sempre a decomposição ocorre de forma
 <details class="sensitive"><summary>Foto sensível: corpo mumificado</summary>
 ```
 
-![Corpo do alemão Manfred Fritz Bajorat encontrado no seu barco à deriva. Fonte: The Guardian](foto-7.jpg){fig-alt="Corpo mumificado sentado e debruçado sobre a mesa da cabine de um barco."}
+![Corpo do alemão Manfred Fritz Bajorat encontrado no seu barco à deriva. [Fonte: The Guardian]{.credit}](foto-7.jpg){fig-alt="Corpo mumificado sentado e debruçado sobre a mesa da cabine de um barco."}
 
 ```{=html}
 </details>

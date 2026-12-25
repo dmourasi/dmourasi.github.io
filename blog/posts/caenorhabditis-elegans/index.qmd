@@ -23,7 +23,7 @@ related: [pesquisadores-homicidio, acarologia-forense]
 
 Se essa pergunta passou pela sua cabeça, provavelmente deve ter imaginado que a resposta da mesma seria o rato (*Rattus norvegicus*) ou o camundongo (*Mus musculus*), que são extremamente utilizados em experimentos de fisiologia e testes de medicamentos. Porém, o animal mais bem estudado não é muito bem conhecido pela população, ou pelo menos o seu grupo não tem uma fama muito boa, os nematoides.
 
-![*Caenorhabditis elegans*](foto-1.jpg){fig-alt="Verme fino e curvo, em tons de cinza, visto ao microscópio."}
+![*Caenorhabditis elegans* adulto. [Foto: [Zeynep F. Altun, WormAtlas](https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg), CC BY-SA 2.5]{.credit}](foto-1.jpg){fig-alt="Verme fino e curvo, em tons de cinza, visto ao microscópio."}
 
 Caso não se lembre das aulas de biologia, esse é um filo que é popularmente conhecido pelas lombrigas. Sim, aqueles vermes de barriga que quase todo mundo teve quando era criança. Não precisa ficar confuso e se perguntar o motivo de parasitas de intestino terem esse título porque o pensamento não é bem esse. Na verdade, esse mérito vai para o nematoide *Caenorhabditis elegans*, que apesar de estar no mesmo filo das lombrigas, são animais de vida livre e um dos mais importantes organismos modelo [@corsi2015].
 

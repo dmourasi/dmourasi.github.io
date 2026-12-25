@@ -11,7 +11,7 @@ related: [pesquisadores-homicidio, acarologia-forense]
 
 If that question has ever crossed your mind, you probably imagined the answer would be the rat (*Rattus norvegicus*) or the mouse (*Mus musculus*), both used heavily in physiology experiments and drug tests. But the best studied animal is not well known to the public, or at least its group does not have a very good reputation: the nematodes.
 
-![*Caenorhabditis elegans*](foto-1.jpg){fig-alt="Thin, curved worm in shades of gray, seen under a microscope."}
+![Adult *Caenorhabditis elegans*. [Photo: [Zeynep F. Altun, WormAtlas](https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg), CC BY-SA 2.5]{.credit}](foto-1.jpg){fig-alt="Thin, curved worm in shades of gray, seen under a microscope."}
 
 If you do not remember your biology classes, this phylum is popularly known for the intestinal roundworm. Yes, those belly worms that almost everyone had as a child. There is no need to be confused and wonder why intestinal parasites hold this title, because that is not quite the idea. The credit goes to the nematode *Caenorhabditis elegans*, which belongs to the same phylum but is a free-living animal and one of the most important model organisms [@corsi2015].
 

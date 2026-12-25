@@ -39,13 +39,13 @@ Decomposition begins with autolysis, and the bacteria of the gastrointestinal tr
 
 Many different animals are found on a corpse [@payne1965], and not all of them are attracted by the apneumones; some come for the wealth of nutrients at the site. The animals are therefore classified into four groups: **necrophagous species**, which feed on the carcass; **predators and parasites**, which feed on the previous group; **omnivores**, which feed on the carcass and on other arthropods; and **adventitious or accidental species**, which use the carcass as part of their environment, for shelter or to look for food [@catts1992; @joseph2011]. Within this great richness of animals, two orders are of forensic interest: Diptera (flies) and Coleoptera (beetles).
 
-![Fly of the family Calliphoridae, one of the most common groups of necrophagous insects. Source: Karol Ox](foto-2.jpg){fig-alt="Metallic green fly with red eyes resting on a leaf."}
+![Fly of the family Calliphoridae, one of the most common groups of necrophagous insects. [Photo: Karol Ox]{.credit}](foto-2.jpg){fig-alt="Metallic green fly with red eyes resting on a leaf."}
 
 Flies are usually the first to arrive. Those of the families Calliphoridae and Sarcophagidae may appear within minutes of death [@joseph2011; @payne1965], but this is not a rule: arrival and egg laying depend on access to the body [@catts1992] and on conditions such as temperature and cloud cover [@campobasso2001]. Their main interest is feeding and reproducing. The whole microenvironment affected by the body is called the cadaver decomposition island (CDI) and has a high availability of organic matter. The most abundant flies belong to the family Calliphoridae, followed by Sarcophagidae and Muscidae [@campobasso2001; @joseph2011].
 
 In general, flies go through three larval stages, then pupa and adult. Size and development time are influenced by temperature [@james2009; @megyesi2005], which can vary through the year and between regions. That is why studies need to be replicated in many different situations, to build a reference database. The first larval stage, or first instar, is a very delicate larva that feeds on liquid protein. Because it cannot penetrate the skin, it is very common to find large concentrations of larvae in orifices or wounds. The second instar begins after the first molt; these larvae are wider than the first and can produce protease, which helps them penetrate the skin. Larvae of the last instar are extremely robust and voracious, and eat a large amount of tissue faster than the earlier stages [@james2009]. After the larval stages comes the pupa: the insect stops feeding and goes through physiological changes in preparation for adulthood. In this last phase the flies are sexually mature and, thanks to their wings, can disperse widely.
 
-![Colonization of a snake carcass by dermestid beetles. Source: Mail Online](foto-3.jpg){fig-alt="Black beetles on the coiled skeleton of a snake."}
+![Colonization of a snake carcass by dermestid beetles. [Photo: © KQED/Deep Look]{.credit}](foto-3.jpg){fig-alt="Black beetles on the coiled skeleton of a snake."}
 
 When fly colonization of the body begins to decline, beetles get their chance, and they are easily found in advanced decomposition. They appear late because of competition with flies during the wetter phases of decomposition [@santos2014]. Among the many beetles, the families Dermestidae and Silphidae are the most important in forensics. Both occur in Brazil, but Silphidae are predominant in humid environments, so records from dry environments such as the Caatinga are rare [@santos2014].
 
@@ -53,7 +53,7 @@ When fly colonization of the body begins to decline, beetles get their chance, a
 
 There are two ways to calculate the PMI through entomology [@james2009; @joseph2011]. The first is based on the development of fly larvae: the taxon must be identified, the instar or pupal stage determined and the result compared with existing data for that location (and temperature). This technique is used for a short PMI, when the body is found soon after death and is still in the first stages of decomposition. The second is for more advanced decomposition, when the expert must analyze the succession of colonization as different types of insects visit the body. With this second method, entomology becomes less precise.
 
-![Large concentration of larvae on a carcass. Source: the author](foto-4.jpg){fig-alt="Dense mass of pale larvae covering a carcass."}
+![Large concentration of larvae on a carcass. [Photo: Daniel Moura]{.credit}](foto-4.jpg){fig-alt="Dense mass of pale larvae covering a carcass."}
 
 ### Disturbance or movement of the body
 

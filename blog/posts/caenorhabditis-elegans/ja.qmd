@@ -13,7 +13,7 @@ related: [pesquisadores-homicidio, acarologia-forense]
 
 この問いを思い浮かべたことがあるなら、答えはラット（*Rattus norvegicus*）かマウス（*Mus musculus*）だと想像したのではないでしょうか。どちらも生理学の実験や薬の試験で盛んに使われています。ところが、最もよく研究されている動物は一般にはあまり知られていません。少なくとも、そのグループの評判はあまりよくありません。線虫です。
 
-![*Caenorhabditis elegans*](foto-1.jpg){fig-alt="顕微鏡で見た、灰色の細く曲がった線虫。"}
+![*Caenorhabditis elegans*の成虫。 [写真：[Zeynep F. Altun, WormAtlas](https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg), CC BY-SA 2.5]{.credit}](foto-1.jpg){fig-alt="顕微鏡で見た、灰色の細く曲がった線虫。"}
 
 生物の授業を覚えていない人のために言うと、この門は一般には回虫で知られています。そう、ブラジルでは子どものころにほとんど誰もがおなかに抱えていた、あの虫です。腸の寄生虫がなぜそんな称号をもつのかと戸惑う必要はありません。そういう話ではないのです。この栄誉は線虫*Caenorhabditis elegans*のものです。回虫と同じ門に属しますが、自由生活をする動物で、最も重要なモデル生物の一つです[@corsi2015]。
 

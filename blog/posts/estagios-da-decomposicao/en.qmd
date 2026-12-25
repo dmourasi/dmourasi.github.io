@@ -25,31 +25,31 @@ The decomposition of a body depends on many variables, the main ones being tempe
 
 ## The stages of decomposition
 
-Although it is not a recent field, taphonomy still has no universal standard for the stages of decomposition. Here we follow one of the standards most used by researchers and CSIs, described by Payne [@payne1965], who defined six stages using pigs at an average soil temperature of 26.1 °C. (For reasons of quality, the images are from the website of the [Australian Museum](http://australianmuseum.net.au/).)
+Although it is not a recent field, taphonomy still has no universal standard for the stages of decomposition. Here we follow one of the standards most used by researchers and CSIs, described by Payne [@payne1965], who defined six stages using pigs at an average soil temperature of 26.1 °C. (For reasons of quality, the images are from the website of the [Australian Museum](https://australian.museum/learn/science/stages-of-decomposition/).)
 
 **Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies may arrive, such as those of the family Sarcophagidae (widely used in forensic entomology).
 
-![Fresh stage.](foto-1.jpg){fig-alt="Dead piglet lying on its side, with pink, intact skin."}
+![Fresh stage. [Photo: R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="Dead piglet lying on its side, with pink, intact skin."}
 
 **Bloated** (day 1): named after the main feature of the stage, the swelling of the body as gases released by decomposition bacteria build up. The strong smell of putrefaction begins, along with other groups of flies, ants and some necrophagous beetles.
 
-![Bloated stage.](foto-2.jpg){fig-alt="The piglet with a swollen abdomen and grayish skin."}
+![Bloated stage. [Photo: R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="The piglet with a swollen abdomen and grayish skin."}
 
 **Active decay** (day 3): insect larvae begin to penetrate orifices, skin and other tissues, so gases and body fluids are released into the environment in large quantities, attracting even more animals and speeding up decomposition.
 
-![Active decay stage.](foto-3.jpg){fig-alt="The piglet covered in flies, with broken, darkened skin."}
+![Active decay stage. [Photo: R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="The piglet covered in flies, with broken, darkened skin."}
 
 **Advanced decay** (day 5): in this phase much of the viscera has been eaten by the insects and other organisms present. The bones are gradually exposed, the body loses volume and the strong smell begins to fade, as does the diversity of insects.
 
-![Advanced decay stage.](foto-4.jpg){fig-alt="The piglet, now without volume, with larvae and pupae around it."}
+![Advanced decay stage. [Photo: R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="The piglet, now without volume, with larvae and pupae around it."}
 
 **Dry** (day 7): only skin, cartilage and bone are found. Other arthropods and invertebrates, such as centipedes, snails and millipedes, take advantage of the reduced competition to obtain resources [@payne1965].
 
-![Dry stage.](foto-5.jpg){fig-alt="Dry skin, hair and parts of the bones remain."}
+![Dry stage. [Photo: R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="Dry skin, hair and parts of the bones remain."}
 
 **Remains**: it is hard to determine when the last phase begins, but the carcass will very probably be in this category within two weeks. The smell is very faint, though it clings to the soil and to nearby stones. All the flesh and skin are gone and only bones and hair are left, and the animals present belong to the environment and are not linked to decomposition [@payne1965].
 
-![Remains stage.](foto-6.jpg){fig-alt="Loose bones among many fly pupae."}
+![Remains stage. [Photo: R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="Loose bones among many fly pupae."}
 
 ## Common problems
 
@@ -59,7 +59,7 @@ Another challenge for experts is that the rate of decomposition is not always th
 <details class="sensitive"><summary>Sensitive photo: mummified body</summary>
 ```
 
-![Body of the German Manfred Fritz Bajorat, found in his drifting boat. Source: The Guardian](foto-7.jpg){fig-alt="Mummified body sitting slumped over the table in the cabin of a boat."}
+![Body of the German Manfred Fritz Bajorat, found in his drifting boat. [Source: The Guardian]{.credit}](foto-7.jpg){fig-alt="Mummified body sitting slumped over the table in the cabin of a boat."}
 
 ```{=html}
 </details>

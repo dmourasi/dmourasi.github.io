@@ -27,31 +27,31 @@ La descomposición del cuerpo depende de diversas variables; las principales son
 
 ## Las etapas de la descomposición
 
-Aunque no es un estudio reciente, la tafonomía todavía no tiene un patrón universal para las etapas de la descomposición. Aquí abordaremos uno de los patrones más utilizados por investigadores y por CSI, descrito por Payne [@payne1965], que la dividió en seis etapas usando cerdos, con una temperatura media del suelo de 26,1 °C. (Por su calidad, las imágenes son del sitio del [Museo Australiano](http://australianmuseum.net.au/)).
+Aunque no es un estudio reciente, la tafonomía todavía no tiene un patrón universal para las etapas de la descomposición. Aquí abordaremos uno de los patrones más utilizados por investigadores y por CSI, descrito por Payne [@payne1965], que la dividió en seis etapas usando cerdos, con una temperatura media del suelo de 26,1 °C. (Por su calidad, las imágenes son del sitio del [Museo Australiano](https://australian.museum/learn/science/stages-of-decomposition/)).
 
 **Fresca** (día 0): etapa inicial, en la que básicamente no se ve ninguna característica fuerte de la descomposición [@payne1965]. Es justo aquí donde está la dificultad de separar el intervalo *peri mortem* del *post mortem*. El olor sigue siendo el que tenía el animal (o la persona) en vida. Después de un tiempo (minutos u horas, según la localidad), pueden llegar las primeras moscas, como las de la familia Sarcophagidae (muy utilizada en la entomología forense).
 
-![Etapa fresca.](foto-1.jpg){fig-alt="Lechón muerto acostado de lado, con la piel rosada e intacta."}
+![Etapa fresca. [Foto: R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="Lechón muerto acostado de lado, con la piel rosada e intacta."}
 
 **Hinchada** (día 1): el nombre viene de la principal característica de la etapa, la hinchazón del cuerpo por la concentración de gases liberados por la acción de las bacterias ligadas a la descomposición. Empieza a sentirse el fuerte olor a putrefacción y aparecen otros grupos de moscas, hormigas y también algunos escarabajos necrófagos.
 
-![Etapa hinchada.](foto-2.jpg){fig-alt="El lechón con el abdomen hinchado y la piel grisácea."}
+![Etapa hinchada. [Foto: R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="El lechón con el abdomen hinchado y la piel grisácea."}
 
 **Descomposición activa** (día 3): las larvas de insectos empiezan a penetrar en orificios, piel y otros tejidos, y así se liberan al ambiente grandes cantidades de gases y fluidos corporales, que atraen a más animales y aceleran el proceso de descomposición.
 
-![Etapa de descomposición activa.](foto-3.jpg){fig-alt="El lechón cubierto de moscas, con la piel rota y oscurecida."}
+![Etapa de descomposición activa. [Foto: R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="El lechón cubierto de moscas, con la piel rota y oscurecida."}
 
 **Descomposición avanzada** (día 5): en esta fase, buena parte de las vísceras ya fue devorada por los insectos y otros organismos presentes. Los huesos quedan expuestos poco a poco, el cuerpo pierde volumen y el fuerte olor empieza a disminuir, igual que la diversidad de insectos.
 
-![Etapa de descomposición avanzada.](foto-4.jpg){fig-alt="El lechón ya sin volumen, con larvas y pupas alrededor."}
+![Etapa de descomposición avanzada. [Foto: R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="El lechón ya sin volumen, con larvas y pupas alrededor."}
 
 **Seca** (día 7): solo se encuentran piel, cartílago y hueso. Otros artrópodos y animales, como ciempiés, caracoles y milpiés, aprovechan la menor competencia para obtener recursos [@payne1965].
 
-![Etapa seca.](foto-5.jpg){fig-alt="Quedan piel seca, pelos y partes de los huesos."}
+![Etapa seca. [Foto: R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="Quedan piel seca, pelos y partes de los huesos."}
 
 **Restos**: es difícil determinar cuándo empieza la última fase, pero es muy probable que en dos semanas el cadáver ya esté en esta categoría. El olor es muy débil, pero ha impregnado bastante el suelo y las piedras cercanas. Ya no queda carne ni piel, solo huesos y pelo, y los animales presentes son los del ambiente, no los ligados al proceso de descomposición [@payne1965].
 
-![Etapa de restos.](foto-6.jpg){fig-alt="Huesos sueltos entre muchas pupas de mosca."}
+![Etapa de restos. [Foto: R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="Huesos sueltos entre muchas pupas de mosca."}
 
 ## Problemas comunes
 
@@ -61,7 +61,7 @@ Otro desafío para los peritos es que la descomposición no siempre ocurre de fo
 <details class="sensitive"><summary>Foto sensible: cuerpo momificado</summary>
 ```
 
-![Cuerpo del alemán Manfred Fritz Bajorat encontrado en su barco a la deriva. Fuente: The Guardian](foto-7.jpg){fig-alt="Cuerpo momificado sentado e inclinado sobre la mesa de la cabina de un barco."}
+![Cuerpo del alemán Manfred Fritz Bajorat encontrado en su barco a la deriva. [Fuente: The Guardian]{.credit}](foto-7.jpg){fig-alt="Cuerpo momificado sentado e inclinado sobre la mesa de la cabina de un barco."}
 
 ```{=html}
 </details>

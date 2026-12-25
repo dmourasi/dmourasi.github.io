@@ -15,7 +15,7 @@ In an article published in January 2018 in *Scientific Reports*, researchers fro
 
 In the soil under a decomposing body we can find many organisms that live off the process, such as bacteria, fungi, nematodes, mites, flies, beetles and various microscopic eukaryotes. This group of specialists analyzed only microorganisms. They believe that looking at these biological components alone can yield information to guide criminal investigations.
 
-![Human remains found in the forest in Switzerland. The burned parts are not in the image.](foto-1.jpg){fig-alt="The bones that were found, laid out over the outline of a skeleton: skull, ribs, vertebrae, pelvis and part of a femur."}
+![Human remains found in the forest in Switzerland. The burned parts are not in the image. [Photo: [Szelecz et al., 2018](https://doi.org/10.1038/s41598-017-18179-z), CC BY 4.0, figure 1]{.credit}](foto-1.jpg){fig-alt="The bones that were found, laid out over the outline of a skeleton: skull, ribs, vertebrae, pelvis and part of a femur."}
 
 The body was found in a forest in the interior of the country, so decomposed that only bones, hair and skin were present. Few or almost no insects are found at this stage, which makes it hard for investigators to determine when the person died. The team therefore analyzed the soil to understand the community living under the body and compare it with the local diversity.
 
@@ -23,7 +23,7 @@ Bones and hair were collected for DNA and morphological analysis. They revealed 
 
 A higher density of nematodes was found under the upper part of the body than in soil samples taken away from the decomposition island. The diversity of families was also different, lower than in the forest and with bacterial feeders as the main groups. Nematodes are excellent bioindicators of environmental stress. As bacteria increase, bacteria-feeding worms increase too, following the predator-prey model, while predatory nematodes decrease because they are sensitive to environmental change [@szelecz2018].
 
-![Larva of the mite *Sancassania berlesei*, found on the upper part of the remains, which helped the investigation.](foto-2.jpg){fig-alt="Translucent mite seen under a microscope, with a 200-micrometer scale bar."}
+![Nymph of the mite *Sancassania berlesei* in its dispersal stage (*hypopus*), found in the soil beneath the head and useful to the investigation. [Photo: [Szelecz et al., 2018](https://doi.org/10.1038/s41598-017-18179-z), CC BY 4.0, figure 4]{.credit}](foto-2.jpg){fig-alt="Translucent mite seen under a microscope, with a 200-micrometer scale bar."}
 
 Several kinds of mites that do not belong to the forest fauna were found on the body. They are associated with poultry and pig farms and are uncommon in cereal-growing areas. Their development also indicated that the body had been hidden for some time in a humid place, perhaps covered by a bag or clothes, or even inside a container [@szelecz2018].
 

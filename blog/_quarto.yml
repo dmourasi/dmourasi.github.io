@@ -7,6 +7,7 @@ project:
   execute-dir: project
   render:
     - index.qmd
+    - 404.qmd
     - "jurema/*.qmd"
     - "posts/**/*.qmd"
   resources:
@@ -14,6 +15,10 @@ project:
     - "/posts/**/card.png"
     - "/posts/**/ink*.webp"
     - "/assets/card.png"
+    - "/assets/404*.webp"
+    - "/assets/apple-touch-icon.png"
+    - "/assets/icon-*.png"
+    - "/assets/site.webmanifest"
     - "/assets/*.js"
     - "/assets/photo.jpg"
     - "/assets/mark*.svg"
@@ -72,6 +77,8 @@ format:
     fig-responsive: true
     include-in-header:
       - text: |
+          <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+          <link rel="manifest" href="/assets/site.webmanifest">
           <script>/* idioma: escolha salva; no Brasil, português; depois o do navegador, o do lugar e inglês. O lugar vem do fuso horário do aparelho, e nada é enviado. Se o do lugar for outro, _templates/lang-hint.html o sugere. */(() => { const root = document.documentElement, known = (l) => (/^(pt|en|es|ja)/i.exec(l || "") || [""])[0].toLowerCase(); let saved = new URLSearchParams(location.search).get("lang"); try { saved = saved || localStorage.getItem("lang"); } catch {} const z = Intl.DateTimeFormat().resolvedOptions().timeZone || "", br = /^(Brazil\/|America\/(Sao_Paulo|Recife|Bahia|Fortaleza|Belem|Maceio|Araguaina|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Santarem|Rio_Branco|Porto_Acre|Eirunepe|Noronha)$)/.test(z), own = known(navigator.language); const place = br || /^(Europe\/Lisbon|Atlantic\/(Azores|Madeira|Cape_Verde)|Africa\/(Luanda|Maputo|Bissau|Sao_Tome)$)/.test(z) ? "pt" : /^(Europe\/Madrid|Atlantic\/Canary|Africa\/(Ceuta|Malabo)$|Pacific\/(Easter|Galapagos)|Mexico\/|Chile\/|America\/(Argentina\/.+|Buenos_Aires|Catamarca|Cordoba|Jujuy|Mendoza|Rosario|Bahia_Banderas|Cancun|Chihuahua|Ciudad_Juarez|Hermosillo|Matamoros|Mazatlan|Merida|Mexico_City|Monterrey|Ojinaga|Tijuana|Bogota|Coyhaique|Punta_Arenas|Santiago|Lima|Caracas|Guayaquil|Guatemala|Havana|La_Paz|Santo_Domingo|Tegucigalpa|Asuncion|El_Salvador|Managua|Costa_Rica|Panama|Montevideo|Puerto_Rico)$)/.test(z) ? "es" : /^(Asia\/Tokyo|Japan)$/.test(z) ? "ja" : ""; root.dataset.ui = known(saved) || (br && "pt") || own || place || "en"; root.dataset.likely = known(saved) || place || own; })();</script>
           <script>/* leitura confortável, se o leitor a escolheu (assets/read.js) */try { if (localStorage.getItem("read") === "easy") document.documentElement.dataset.read = "easy"; } catch {}</script>
     include-after-body:

@@ -22,7 +22,7 @@ date-format: "D [de] MMMM [de] YYYY"
 
 Provavelmente você já recebeu essa recomendação do tatuador ou de algum amigo que usou após ter riscado a pele. Tem se tornado uma prática bem comum, mas o que a ciência tem a dizer sobre isso?!
 
-O óleo de girassol contém ácidos graxos na sua composição, compostos que não são sintetizados pelos animais, por isso se torna importante a sua participação na alimentação, principalmente a nossa, os seres humanos.
+O óleo de girassol contém ácidos graxos na sua composição. Alguns deles, chamados de essenciais, como o ácido linoleico, não são sintetizados pelos mamíferos, por isso se torna importante a sua participação na alimentação, principalmente a nossa, os seres humanos [@manhezi2008].
 
 Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório [@serup2017], iremos utilizar estudos sobre esses temas para entender. Desde o início da década de 70, estudos mostram os efeitos dos ácidos graxos na resposta imune e nos processos inflamatórios [@ferreira2012].
 

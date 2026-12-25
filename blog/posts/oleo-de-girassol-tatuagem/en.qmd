@@ -10,7 +10,7 @@ lang: en
 
 You have probably heard this advice from your tattoo artist or from a friend who used it after getting inked. It has become quite a common practice, but what does science have to say about it?
 
-Sunflower oil contains fatty acids, compounds that animals do not synthesize, which is why they matter in the diet, especially in ours, as human beings.
+Sunflower oil contains fatty acids. Some of them, called essential, such as linoleic acid, are not synthesized by mammals, which is why they matter in the diet, especially in ours, as human beings [@manhezi2008].
 
 They help build biological membranes, are precursors of messengers inside the cell and contribute to immunity and inflammatory processes. But that is when we eat them, not when we apply them to the skin. Since tattooing wounds the skin and triggers inflammation [@serup2017], we will use studies on these topics to understand the question. Since the early 1970s, studies have shown the effects of fatty acids on the immune response and on inflammation [@ferreira2012].
 

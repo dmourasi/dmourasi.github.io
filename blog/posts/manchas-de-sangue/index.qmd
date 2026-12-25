@@ -5,7 +5,7 @@ title-en: "Bloodstain patterns: the basic principles of forensic hematology"
 description-en: "The shape of a stain holds the angle and the origin of the drop. Reading it takes more physics and trigonometry than biology."
 title-es: "Patrones de manchas de sangre: los principios básicos de la hematología forense"
 description-es: "La forma de una mancha guarda el ángulo y el origen de la gota. Para leerla se usa más física y trigonometría que biología."
-title-ja: "血痕パターン：法血液学の基本原理"
+title-ja: "血痕パターン分析の基本原理"
 description-ja: "血痕の形には、血滴の角度と出どころが残されています。それを読むには、生物学よりも物理学と三角法が必要です。"
 translation: en.html
 date: 2024-10-20

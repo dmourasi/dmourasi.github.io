@@ -31,7 +31,7 @@ Por la posición en que se preservó la ropa, fue posible describir cómo se ver
 
 El concreto también se analizó en detalle y se vio que tenía una textura fina. Entonces lo rellenaron con silicona para reconstruir la mano y el rostro de la víctima. El rostro reconstruido se llevó a un artista forense, que creó el retrato para los medios de comunicación, y la mano se usó para obtener las huellas dactilares. Ambos permitieron identificar a la víctima.
 
-![Modelo de silicona de la mano derecha de la víctima, hecho para obtener las huellas dactilares.](foto-1.jpg){fig-alt="Molde de una mano cerrada junto a una regla."}
+![Modelo de silicona de la mano derecha de la víctima, hecho para obtener las huellas dactilares. [Fuente: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-1.jpg){fig-alt="Molde de una mano cerrada junto a una regla."}
 
 En la autopsia se encontraron en el cráneo más de 30 marcas de un instrumento punzocortante, lo que lleva a pensar que se usó un cuchillo, algo confirmado por la punta que se encontró en una radiografía. Esta evidencia confirma que la muerte fue un homicidio.
 
@@ -41,7 +41,7 @@ El sospechoso identificado fue la persona dueña de la casa en 1974. Un vecino c
 <details class="sensitive"><summary>Foto sensible: cráneo de la víctima</summary>
 ```
 
-![Cráneo de la víctima con marcas visibles, indicadas por las flechas, causadas por un objeto punzocortante.](foto-2.jpg){fig-alt="Lateral de un cráneo con flechas que señalan pequeñas perforaciones."}
+![Cráneo de la víctima con marcas visibles, indicadas por las flechas, causadas por un objeto punzocortante. [Fuente: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-2.jpg){fig-alt="Lateral de un cráneo con flechas que señalan pequeñas perforaciones."}
 
 ```{=html}
 </details>
@@ -57,7 +57,7 @@ Con un fluoroscopio, un equipo de rayos X, fue posible ver la posición del cuer
 <details class="sensitive"><summary>Foto sensible: víctima parcialmente expuesta en el concreto</summary>
 ```
 
-![Cabeza de la víctima parcialmente expuesta al comenzar a retirar el cuerpo del concreto.](foto-3.jpg){fig-alt="Parte de la cabeza visible entre bloques rotos de concreto."}
+![Cabeza de la víctima parcialmente expuesta al comenzar a retirar el cuerpo del concreto. [Fuente: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-3.jpg){fig-alt="Parte de la cabeza visible entre bloques rotos de concreto."}
 
 ```{=html}
 </details>

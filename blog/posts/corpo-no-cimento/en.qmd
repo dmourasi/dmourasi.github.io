@@ -29,7 +29,7 @@ From the position in which the clothes were preserved, it was possible to descri
 
 The concrete was also examined in detail and found to have a fine texture. The experts filled it with silicone to reconstruct the victim's hand and face. The face went to a forensic artist, who made a portrait for the press, and the hand was used to obtain fingerprints. Both succeeded in identifying the victim.
 
-![Silicone model of the victim's right hand, made to obtain fingerprints.](foto-1.jpg){fig-alt="Cast of a closed hand next to a ruler."}
+![Silicone model of the victim's right hand, made to obtain fingerprints. [Source: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-1.jpg){fig-alt="Cast of a closed hand next to a ruler."}
 
 The autopsy found more than 30 marks from a sharp instrument on the skull, which suggests that a knife was used. This was confirmed by the tip of the blade, found on an X-ray. The evidence confirms that the death was a homicide.
 
@@ -39,7 +39,7 @@ The suspect was the person who owned the house in 1974. A neighbor confirmed tha
 <details class="sensitive"><summary>Sensitive photo: the victim's skull</summary>
 ```
 
-![The victim's skull with visible marks, indicated by the arrows, caused by a sharp object.](foto-2.jpg){fig-alt="Side of a skull with arrows pointing to small perforations."}
+![The victim's skull with visible marks, indicated by the arrows, caused by a sharp object. [Source: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-2.jpg){fig-alt="Side of a skull with arrows pointing to small perforations."}
 
 ```{=html}
 </details>
@@ -55,7 +55,7 @@ With a fluoroscope, a device that uses X-rays, it was possible to see the positi
 <details class="sensitive"><summary>Sensitive photo: victim partially exposed in the concrete</summary>
 ```
 
-![The victim's head partially exposed as removal of the body from the concrete began.](foto-3.jpg){fig-alt="Part of the head visible between broken blocks of concrete."}
+![The victim's head partially exposed as removal of the body from the concrete began. [Source: [Toms et al., 2008](https://doi.org/10.1111/j.1556-4029.2007.00600.x)]{.credit}](foto-3.jpg){fig-alt="Part of the head visible between broken blocks of concrete."}
 
 ```{=html}
 </details>

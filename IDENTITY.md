@@ -165,7 +165,7 @@ O código está em `blog/_R/theme_dmoura.R` e o exemplo em `blog/_R/example_char
 ## 8. Página de artigo
 
 - Uma coluna de 60 a 70 caracteres por linha.
-- Notas na margem em tela larga; ao fim da seção em tela estreita.
+- Notas na margem em tela larga; ao fim da seção em tela estreita e no papel.
 - A abertura termina em espaço vazio, sem linha; um fio de 2 px abre cada seção.
 - O rodapé é o mesmo da home: o autor e a jurema do mês sobre um só chão (seção 9). Sem JavaScript, volta o chão da marca, com o mandacaru no vão.
 - Figuras podem ultrapassar a coluna; texto não.

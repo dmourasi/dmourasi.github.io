@@ -29,7 +29,7 @@ lang: en
 website:
   title: "Daniel Moura"
   site-url: https://dmourasi.github.io/blog
-  description: "Notas de um biólogo, escritas sem pressa, sobre ciência e tecnologia."
+  description: "Notas de um biólogo sobre ciência e tecnologia."
   favicon: assets/favicon.svg
   open-graph: true
   twitter-card: true

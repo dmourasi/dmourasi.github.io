@@ -5,7 +5,7 @@ title-en: "Researchers help investigate a suspected homicide"
 description-en: "In Switzerland, mites, nematodes and other soil organisms helped estimate how long a body had been in the forest."
 title-es: "Investigadores ayudan a esclarecer un presunto homicidio"
 description-es: "En Suiza, ácaros, nematodos y otros organismos del suelo ayudaron a estimar cuánto tiempo llevaba un cuerpo en el bosque."
-title-ja: "研究者たちが殺人の疑いのある事件の捜査に協力"
+title-ja: "研究者が、殺人の疑いがある事件の捜査に協力"
 description-ja: "スイスで、ダニや線虫などの土壌生物が、遺体が森に置かれていた期間の推定に役立ちました。"
 translation: en.html
 date: 2024-10-20

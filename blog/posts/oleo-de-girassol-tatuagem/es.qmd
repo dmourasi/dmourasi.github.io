@@ -12,7 +12,7 @@ date-format: "D [de] MMMM [de] YYYY"
 
 Probablemente ya recibiste esta recomendación de tu tatuador o de algún amigo que lo usó después de tatuarse. Se ha vuelto una práctica bastante común, pero ¿qué tiene que decir la ciencia sobre esto?
 
-El aceite de girasol contiene ácidos grasos, compuestos que los animales no sintetizan; por eso es importante que estén presentes en la alimentación, sobre todo en la nuestra, la de los seres humanos.
+El aceite de girasol contiene ácidos grasos. Algunos de ellos, llamados esenciales, como el ácido linoleico, no son sintetizados por los mamíferos; por eso es importante que estén presentes en la alimentación, sobre todo en la nuestra, la de los seres humanos [@manhezi2008].
 
 Forman parte de las membranas biológicas, son precursores de mensajeros dentro de la célula y contribuyen a la inmunidad y a los procesos inflamatorios. Pero eso ocurre cuando los ingerimos, no cuando los aplicamos en la piel. Como tatuar la piel implica herir ese órgano y generar un proceso inflamatorio [@serup2017], usaremos estudios sobre esos temas para entender la cuestión. Desde principios de la década de 1970, los estudios muestran los efectos de los ácidos grasos en la respuesta inmunitaria y en los procesos inflamatorios [@ferreira2012].
 

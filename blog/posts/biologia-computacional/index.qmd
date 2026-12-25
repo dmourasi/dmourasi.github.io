@@ -6,7 +6,7 @@ description-en: "An essay by Florian Markowetz: computational thinking and metho
 title-es: "Toda la biología es biología computacional"
 description-es: "Traducción del ensayo de Florian Markowetz: el pensamiento y los métodos computacionales ya son centrales para entender la vida."
 title-ja: "すべての生物学は計算生物学である"
-description-ja: "フロリアン・マルコヴェッツのエッセイの翻訳。計算の思考と手法は、すでに生命を理解するための中心にあります。"
+description-ja: "フロリアン・マルコヴェッツのエッセイの翻訳。計算論的な思考と手法は、生命を理解するうえで、すでに中心的な役割を担っています。"
 translation: https://doi.org/10.1371/journal.pbio.2002050
 translation-label: "Read the original in English"
 date: 2024-11-03

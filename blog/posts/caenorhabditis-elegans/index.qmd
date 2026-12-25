@@ -14,7 +14,7 @@ image: card.png
 image-alt: "Desenho em tinta de um verme ondulado com uma fileira de ovos alaranjados no corpo, o rastro que ele deixa e três ovos já postos."
 image-alt-en: "Ink drawing of a wavy worm with a row of orange eggs in its body, the trail it leaves and three eggs already laid."
 image-alt-es: "Dibujo en tinta de un gusano ondulado con una hilera de huevos anaranjados en el cuerpo, el rastro que deja y tres huevos ya puestos."
-image-alt-ja: "体内にオレンジ色の卵が一列に並ぶ、波打つ線虫の墨絵。進んだ跡と、産み落とされた三つの卵。"
+image-alt-ja: "体内にオレンジ色の卵が一列に並ぶ、波打つ線虫の墨絵。這った跡と、産み落とされた三つの卵。"
 lang: pt
 toc-title: "Neste texto"
 date-format: "D [de] MMMM [de] YYYY"

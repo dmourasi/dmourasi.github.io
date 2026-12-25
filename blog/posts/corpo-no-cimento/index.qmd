@@ -6,7 +6,7 @@ description-en: "Three real cases and one experiment show that concrete hides th
 title-es: "Un cuerpo en el cemento: ¿qué dice la ciencia forense?"
 description-es: "Tres casos reales y un experimento muestran que el concreto esconde el cuerpo, pero también preserva la evidencia."
 title-ja: "セメントの中の遺体：法科学は何を語るか"
-description-ja: "三つの実際の事件と一つの実験は、コンクリートが遺体を隠すだけでなく、証拠も保存することを示しています。"
+description-ja: "三つの実例と一つの実験から、コンクリートは遺体を隠すだけでなく、証拠も保存することがわかります。"
 translation: en.html
 date: 2024-11-19
 ink: true

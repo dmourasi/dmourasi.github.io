@@ -7,7 +7,7 @@
     pt: { name: "Idioma", blog: "Este blog também está em português.", text: "Este texto também está em português.", yes: "Ler em português", no: "Continuar assim" },
     en: { name: "Language", blog: "This blog is also in English.", text: "This text is also in English.", yes: "Read in English", no: "Keep as is" },
     es: { name: "Idioma", blog: "Este blog también está en español.", text: "Este texto también está en español.", yes: "Leer en español", no: "Seguir así" },
-    ja: { name: "言語", blog: "このブログは日本語でも読めます。", text: "この記事は日本語でも読めます。", yes: "日本語で読む", no: "このまま読む" },
+    ja: { name: "言語", blog: "このブログは日本語でも読めます。", text: "このページは日本語でも読めます。", yes: "日本語で読む", no: "このまま読む" },
   }[likely];
   const link = [...document.querySelectorAll(".translation a")].find((a) => a.lang === likely);
   let asked = false; try { asked = !!localStorage.getItem("lang-asked"); } catch {}

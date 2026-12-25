@@ -3,6 +3,7 @@
 // Cada _art/<post>.js é uma cena em 900x675, com os pincéis de assets/ink.js e as cores de styles/light.scss e dark.scss.
 // Grava em posts/<post>/: ink.webp e ink-dark.webp (home e abertura do post) e card.png (1200x630, compartilhamento).
 // O papel sai transparente no webp: com ele, a compressão mudaria um pouco a cor e o desenho apareceria dentro de um retângulo.
+// _art/sobre.js vai para sobre/, com os mesmos arquivos de um post.
 // _art/home.js é o compartilhamento da página inicial (assets/card.png) _art/jurema.js, as quatro árvores de jurema/, e _art/404.js, a página não encontrada (assets/404.webp).
 // `icone` não é cena: é a marca _brand/mandacaru-app.svg em PNG, para a tela inicial do celular (iPhone 180 px; Android 192 e 512, em assets/site.webmanifest). Precisa de Chrome ou Edge.
 import { spawn } from "node:child_process";
@@ -34,7 +35,7 @@ try {
     if (nome === "home") { grava("assets/card.png", await js(`pinta(false,1200,630,1)`)); continue; }
     if (nome === "jurema") { for (const noite of [false, true]) grava(`jurema/seasons${noite ? "-dark" : ""}.png`, await js(`pinta(${noite},1800,640,1.25)`)); continue; }
     if (nome === "404") { for (const noite of [false, true]) grava(`assets/404${noite ? "-dark" : ""}.webp`, await js(`pinta(${noite},900,510,4/3,1,0,0,"image/webp",true)`)); continue; }
-    const pasta = `posts/${nome}/`;
+    const pasta = nome === "sobre" ? "sobre/" : `posts/${nome}/`;
     for (const noite of [false, true]) grava(`${pasta}ink${noite ? "-dark" : ""}.webp`, await js(`pinta(${noite},900,675,4/3,1,0,0,"image/webp",true)`));
     grava(`${pasta}card.png`, await js(`pinta(false,1200,630,1,.9,195,11)`));
   }

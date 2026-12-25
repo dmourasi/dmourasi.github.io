@@ -9,6 +9,7 @@
   const WORDS = {
     Blog: { ja: "ブログ" },
     Publications: { pt: "Publicações", es: "Publicaciones", ja: "論文" },
+    "About this blog": { pt: "Sobre este blog", es: "Sobre este blog", ja: "このブログについて" },
     Email: { pt: "E-mail", es: "Correo", ja: "メール" },
     "Biologist and Data Scientist": { pt: "Biólogo e Cientista de Dados", es: "Biólogo y Científico de Datos", ja: "生物学者・データサイエンティスト" },
   };

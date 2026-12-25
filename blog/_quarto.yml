@@ -9,6 +9,7 @@ project:
     - index.qmd
     - 404.qmd
     - "jurema/*.qmd"
+    - "sobre/*.qmd"
     - "posts/**/*.qmd"
   resources:
     - "/posts/**/plate*.png"
@@ -50,7 +51,7 @@ website:
       ::: {.author}
       [![](/assets/photo.jpg){alt="Daniel Moura"}]{.portrait}
 
-      [**Daniel Moura [M.Sc.]{.degree}** Biologist and Data Scientist]{}
+      [**Daniel Moura [M.Sc.]{.degree}** Biologist and Data Scientist [About this blog](/sobre/index.qmd){.about}]{}
       :::
     right:
       - text: Email

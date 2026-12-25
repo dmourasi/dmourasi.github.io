@@ -35,11 +35,11 @@ website:
     collapse: false
     left:
       - text: Daniel Moura
-        href: https://www.dmoura.tech/
+        href: https://dmourasi.github.io/
       - text: Blog
         href: index.qmd
       - text: Publications
-        href: https://www.dmoura.tech/#/publications
+        href: https://dmourasi.github.io/#/publications
   page-footer:
     left: |
       ::: {.author}

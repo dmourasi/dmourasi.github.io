@@ -179,11 +179,12 @@
   const asked = Number(new URLSearchParams(location.search).get("month")), state = CALENDAR[asked >= 1 && asked <= 12 ? Math.floor(asked) - 1 : month];
   const season = { state, text: SEASONS[state] };
 
-  // Cenas em tinta, com os pincéis de ink.js. Cada uma devolve a escala, o tamanho em unidades de cena e o desenho
+  // Cenas em tinta, com os pincéis de ink.js. Cada uma devolve a escala, o tamanho em unidades de cena e o desenho.
+  // A versão larga segue o formato da moldura (aspect-ratio em base.scss), não a largura: assim as duas mudam juntas
   const SCENES = {
     // Faixa do alto. O contorno da serra é a duração do dia em Sapporo, do equinócio de março ao de setembro
     mountain(W, H) {
-      const wide = W >= 700, w = wide ? 1240 : 620, k = W / w, h = H / k, base = h - 62, tall = h - (wide ? 82 : 100), cx = w * (wide ? 0.6 : 0.56), half = tall * (wide ? 1.15 : 0.92), R = tall * 0.27;
+      const wide = W > 3 * H, w = wide ? 1240 : 620, k = W / w, h = H / k, base = h - 62, tall = h - (wide ? 82 : 100), cx = w * (wide ? 0.6 : 0.56), half = tall * (wide ? 1.15 : 0.92), R = tall * 0.27;
       const light = (u) => Math.max(0, (hours(SAPPORO, 172 + u * 93) - 12) / (hours(SAPPORO, 172) - 12));
       return { k, size: [w, h], draw(T) {
         T.sol(cx + half * 0.52, base - tall + R * 0.62, R);
@@ -199,13 +200,13 @@
     },
     // Rodapé: a jurema-preta como está neste mês. Em tela larga a esquerda fica vazia para a apresentação do autor
     jurema(W, H) {
-      const wide = W >= 900, w = wide ? 1240 : 560, k = W / w, h = H / k, base = h - 40, x0 = w * (wide ? 0.72 : 0.56), far = w * (wide ? 0.53 : 0.14), { state } = season, tall = state === "flor" ? 205 : 225, r = rng(4);
+      const wide = W > 3 * H, w = wide ? 1240 : 560, k = W / w, h = H / k, base = h - 40, cloud = base - (wide ? 254 : 274), x0 = w * (wide ? 0.72 : 0.56), far = w * (wide ? 0.53 : 0.14), { state } = season, tall = state === "flor" ? 205 : 225, r = rng(4);
       const Y = (x) => base + 7 * Math.sin(x / 150) + 4 * Math.sin(x / 61 + 1);
       return { k, size: [w, h], draw(T) {
         const band = (a, b, d, sw, o) => T.pincel(Array.from({ length: 12 }, (_, i) => { const x = a + ((b - a) * i) / 11; return [x, Y(x) + d]; }), sw, { duplo: true, seco: 0.8, ...o });
         if (state === "seca") T.sol(x0 + 74, base - 178, 46);
         T.nevoa({ base: base + 6, altura: 150, x0: wide ? w * 0.42 : 0, x1: w, some: [0.35, 0.25], forca: state === "chuva" || state === "primeira-chuva" ? 0.2 : 0.12 });
-        if (state === "primeira-chuva") for (let i = 0; i < 24; i++) { const x = x0 - 130 + r() * 290, y = 6 + r() * 70, l = 22 + r() * 36; T.pincel([[x, y], [x - l * 0.22, y + l]], 0.9, { opaco: 0.42, seco: 0, duplo: true, semente: i }); }
+        if (state === "primeira-chuva") for (let i = 0; i < 24; i++) { const x = x0 - 130 + r() * 290, y = cloud + r() * 70, l = 22 + r() * 36; T.pincel([[x, y], [x - l * 0.22, y + l]], 0.9, { opaco: 0.42, seco: 0, duplo: true, semente: i }); }
         T.jurema(far, Y(far) + 1, 58, { estacao: state, semente: 8, espelha: true, colorida: true });
         T.jurema(x0, Y(x0) + 2, tall, { estacao: state, colorida: true });
         band(0, w * 0.62, 3, 4); band(w * 0.45, w, 4, 4.6, { semente: 3 }); band(far + 20, x0 - 60, 20, 2.2, { opaco: 0.5 }); band(x0 + 20, w * 0.95, 21, 2.4, { opaco: 0.55, semente: 7 });

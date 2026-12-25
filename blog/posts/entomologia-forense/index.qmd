@@ -6,7 +6,7 @@ description-en: "How flies and beetles help estimate the time since death and te
 title-es: "Entomología forense"
 description-es: "Cómo moscas y escarabajos ayudan a estimar el tiempo transcurrido desde la muerte y a contar lo que le ocurrió a un cuerpo."
 title-ja: "法昆虫学"
-description-ja: "ハエや甲虫は、死後の経過時間を推定し、遺体に何が起きたのかを語る手がかりになります。"
+description-ja: "ハエや甲虫は、死後の経過時間を推定し、遺体に何が起きたのかを読み解く手がかりになります。"
 translation: en.html
 date: 2024-10-20
 ink: true

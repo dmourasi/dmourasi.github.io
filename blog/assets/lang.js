@@ -53,8 +53,10 @@
     select.addEventListener("change", () => go(select.value));
     tools.prepend(group);
   }
+  const about = document.querySelector(".nav-footer .about");
   function apply() {
     const l = root.dataset.ui;
+    if (about) about.href = about.href.replace(/[^/]*$/, `${l === "pt" ? "index" : l}.html`);
     if (home) root.lang = l === "pt" ? "pt-BR" : l;
     for (const [node, source, words] of nodes) { node.data = node.data.replace(node.data.trim(), words[l] || source); node.parentElement.lang = words[l] || l === "en" ? l : "en"; }
     for (const [el, name, pt] of labels) el.setAttribute(name, el.dataset[l] || pt);

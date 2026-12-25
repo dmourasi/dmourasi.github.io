@@ -11,7 +11,7 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-Sou Daniel Moura, formado em Ciências Biológicas e doutorando em Estatística Aplicada. Entre uma formação e outra, fiz mestrado em nematologia, na Bélgica, e o doutorado me levou a um período de pesquisa no Japão. Hoje trabalho como cientista de dados, também com ciência forense, e tenho curiosidade por inteligência artificial.
+Sou Daniel Moura, formado em Ciências Biológicas e doutorando em Estatística Aplicada. Entre uma formação e outra, fiz mestrado em nematologia, na Bélgica, e o doutorado me levou a um período de pesquisa no Japão. Hoje trabalho como cientista de dados e na pesquisa, com modelagem em saúde, meio ambiente e também em ciência forense, e tenho uma curiosidade enorme por inteligência artificial.
 
 Da biologia veio o interesse pelos organismos e pelo ambiente em que vivem. Da estatística, o cuidado com o que os dados permitem ou não afirmar. Boa parte do que escrevo fica entre as duas.
 

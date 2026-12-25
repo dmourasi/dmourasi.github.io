@@ -1,0 +1,20 @@
+---
+title: "Sobre este blog"
+description: "Quién escribe y sobre qué escribe."
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de una hamaca naranja vacía, colgada entre un umbuzeiro de copa ancha y un poste."
+title-block-banner: true
+toc: false
+lang: es
+template-partials:
+  - ../_templates/title-block.html
+---
+
+Soy Daniel Moura, graduado en Ciencias Biológicas y doctorando en Estadística Aplicada. Entre una formación y otra, hice un máster en nematología en Bélgica, y el doctorado me llevó a un período de investigación en Japón. Hoy trabajo como científico de datos y en investigación, con modelización en salud, medio ambiente y también en ciencia forense, y tengo una enorme curiosidad por la inteligencia artificial.
+
+De la biología vino el interés por los organismos y por el ambiente en que viven. De la estadística, el cuidado con lo que los datos permiten o no afirmar. Buena parte de lo que escribo queda entre las dos.
+
+Este blog no tiene una línea temática definida. Los temas surgen de ideas que voy teniendo, y escribo sobre las que me parecen interesantes. Las áreas que estudio aparecen con frecuencia, pero también hay espacio para métodos, hábitos, tecnología y otros asuntos. A veces escribo para explicar algo que ya conozco; a veces, para entender mejor lo que estoy aprendiendo.
+
+Los textos son para quien siente curiosidad por el tema, aunque no tenga formación en el área. Cuando uno de ellos se apoya en investigaciones, las referencias lo acompañan, para quien quiera ir a la fuente. Las correcciones, dudas y sugerencias de temas son bienvenidas: [escríbeme](mailto:dmouraslv@gmail.com).

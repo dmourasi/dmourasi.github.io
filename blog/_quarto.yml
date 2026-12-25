@@ -72,9 +72,11 @@ format:
     include-in-header:
       - text: |
           <script>/* idioma do menu, da home e do rodapé: escolha salva, depois Brasil pelo fuso horário, depois o idioma do navegador */(() => { let l = new URLSearchParams(location.search).get("lang"); try { l = l || localStorage.getItem("lang"); } catch {} if (!/^(pt|en|es|ja)$/.test(l)) { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; l = /^(Brazil\/|America\/(Sao_Paulo|Recife|Bahia|Fortaleza|Belem|Maceio|Araguaina|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Santarem|Rio_Branco|Porto_Acre|Eirunepe|Noronha)$)/.test(z) || /^pt/i.test(navigator.language) ? "pt" : (/^(es|ja)/i.exec(navigator.language) || ["en"])[0].toLowerCase(); } document.documentElement.dataset.ui = l; })();</script>
+          <script>/* leitura confortável, se o leitor a escolheu (assets/read.js) */try { if (localStorage.getItem("read") === "easy") document.documentElement.dataset.read = "easy"; } catch {}</script>
     include-after-body:
       - text: |
           <script src="/assets/lang.js" defer></script>
+          <script src="/assets/read.js" defer></script>
           <script src="/assets/ink.js" defer></script>
           <script src="/assets/notes.js" defer></script>
           <script src="/assets/home-art.js" defer></script>

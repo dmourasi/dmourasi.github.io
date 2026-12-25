@@ -42,4 +42,8 @@ cat("Sequential scale, lightness always in one direction:", paste(names(seq_ok),
 files <- setdiff(c(list.files(c("_R", "_brand", "_templates", "_filters", "assets", "posts"), "\\.(R|js|css|html|md|lua|qmd|svg)$", recursive = TRUE, full.names = TRUE), "styles/base.scss", "index.qmd", "_quarto.yml"), c("_brand/index.html", "assets/favicon.svg", "assets/mark.svg", "assets/mark-dark.svg"))   # gerados dos tokens por _R/brand_page.R
 loose <- unlist(lapply(files, function(f) { x <- readLines(f, warn = FALSE, encoding = "UTF-8"); i <- grep("#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\\b|\\brgba?\\([0-9]", x, perl = TRUE); if (length(i)) sprintf("%s:%d  %s", f, i, trimws(x[i])) }))
 cat("\nLoose colours:", length(loose), "\n"); if (length(loose)) cat(loose, sep = "\n")
-if (!all(cvd$ok) || any(two < 8) || !all(seq_ok) || any(out$ok == "FAIL") || length(loose)) quit(status = 1)
+# tamanhos de letra: só os da escala (IDENTITY.md, seção 13); em, a base em % e o select do celular (16 px, para o iPhone não ampliar) ficam de fora
+sizes <- unlist(lapply(c("styles/base.scss", "assets/mark.css"), function(f) { x <- readLines(f, warn = FALSE, encoding = "UTF-8"); m <- regmatches(x, gregexpr("(?<![-$])font-size: *[^;}]+", x, perl = TRUE)); sprintf("%s:%d  %s", f, rep(seq_along(m), lengths(m)), unlist(m)) }))
+sizes <- grep("var\\(--text-|[0-9]em$|[0-9]%$|: 16px$", sizes, value = TRUE, invert = TRUE)
+cat("\nLoose font sizes:", length(sizes), "\n"); if (length(sizes)) cat(sizes, sep = "\n")
+if (!all(cvd$ok) || any(two < 8) || !all(seq_ok) || any(out$ok == "FAIL") || length(loose) || length(sizes)) quit(status = 1)

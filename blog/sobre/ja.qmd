@@ -1,6 +1,6 @@
 ---
 title: "このブログについて"
-description: "書いている人と、書いていること。"
+description: "書き手と、書いていること。"
 ink: true
 image: card.png
 image-alt: "オレンジ色の空のハンモックを描いた墨絵。枝を広く張ったウンブーの木と杭のあいだに吊るされている。"

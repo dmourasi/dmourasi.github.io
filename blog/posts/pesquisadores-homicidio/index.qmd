@@ -23,7 +23,7 @@ related: [acarologia-forense, entomologia-forense]
 
 Restos mortais humanos foram encontrados em uma região da Suíça. Esse tipo de caso tende a ser de difícil investigação devido às informações escassas da cena, inclusive para estimar o tempo desde a morte.
 
-Um artigo publicado no mês de janeiro na *Scientific Reports* por pesquisadores da Universidade de Reading, na Inglaterra, e da Universidade de Neuchâtel, na Suíça, estudou o solo e outros organismos presentes nesse local [@szelecz2018].
+Um artigo publicado em janeiro de 2018 na *Scientific Reports* por pesquisadores da Universidade de Reading, na Inglaterra, e da Universidade de Neuchâtel, na Suíça, estudou o solo e outros organismos presentes nesse local [@szelecz2018].
 
 No solo de um corpo em decomposição podemos encontrar diversos organismos se alimentando desse processo, como bactérias, fungos, nematoides, ácaros, moscas, besouros e diversos outros eucariotos microscópicos. O grupo de especialistas analisou somente microrganismos. Eles acreditam que só olhando para esses componentes biológicos é possível obter informações que irão conduzir às investigações criminais.
 
@@ -37,7 +37,7 @@ Uma maior densidade de nematoides foi encontrada sob a parte superior do corpo e
 
 ![Larva do ácaro *Sancassania berlesei* encontrado na parte superior dos restos mortais que auxiliou na investigação.](foto-2.jpg){fig-alt="Ácaro translúcido visto ao microscópio, com escala de 200 micrômetros."}
 
-Uma diversidade de ácaros foi encontrada no cadáver, os quais não pertencem à diversidade da floresta. Eles são associados a fazendas de aves e porcos e pouco frequentes em áreas agrícolas de cereais. Esta mesma fauna indicou pelo seu desenvolvimento que o corpo esteve escondido por um determinado tempo em algum local úmido, talvez coberto por algum saco, roupas ou mesmo dentro de algum container [@szelecz2018].
+Uma diversidade de ácaros foi encontrada no cadáver, os quais não pertencem à diversidade da floresta. Eles são associados a fazendas de aves e porcos e pouco frequentes em áreas agrícolas de cereais. Esta mesma fauna indicou pelo seu desenvolvimento que o corpo esteve escondido por um determinado tempo em algum local úmido, talvez coberto por algum saco, roupas ou mesmo dentro de algum contêiner [@szelecz2018].
 
 Através dos microeucariotos, ácaros e nematoides, o intervalo de tempo do transporte do corpo para a floresta foi estimado em torno de um ano [@szelecz2018]. Traços de queimadura indicaram uma tentativa de queimar o corpo no local.
 

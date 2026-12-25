@@ -12,7 +12,11 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-En el Nordeste de Brasil, la Caatinga es un bosque tropical seco, rico en biodiversidad y cultura. Es también uno de los ambientes menos estudiados [@bragagnolo2017] y menos valorados del país. En el imaginario popular suele aparecer, erróneamente, como un desierto árido. Y eso importa: la Caatinga es el hogar de millones de personas [@melo2017] y de plantas que no existen en ningún otro lugar del mundo [@queiroz2017], y es difícil cuidar lo que se imagina vacío. La elección de la identidad visual de este blog es una forma de divulgar la riqueza de la Caatinga y de quienes viven con ella.
+En el Nordeste de Brasil, la Caatinga es un bosque tropical seco, rico en biodiversidad y cultura. Es también uno de los ambientes menos estudiados [@bragagnolo2017] y menos valorados del país. En el imaginario popular suele aparecer, erróneamente, como un desierto árido.
+
+En realidad, la Caatinga es el bosque seco más poblado del mundo: 28,6 millones de personas vivían en ella en 2010 [@melo2017]. De ella vienen leña, frutas, medicinas, madera y pasto para los animales [@albuquerque2017]. Aun así, el 63,3% del área ya había sido modificado por la acción humana hasta ese año [@silvabarbosa2017], y solo el 1,13% estaba en unidades de protección integral en 2017 [@fonseca2017]. Quien ve el bosque seco como tierra muerta no lo echa de menos cuando desaparece.
+
+La elección de la identidad visual de este blog es una forma de divulgar la riqueza de la Caatinga y de quienes viven con ella.
 
 ## El bosque blanco
 
@@ -86,11 +90,5 @@ El bosque aparece en casi todo lo que vino después:
 - **En la fe.** La jurema es sagrada en el Toré y en cultos afrobrasileños [@souza2008]. La *coroa-de-frade*, plantada en maceta, tiene fama de proteger de los malos espíritus [@bragagnolo2017].
 - **En la lectura del tiempo.** Los profetas de la lluvia observan las hormigas, el nido del hornero, el viento y la flor del cactus mandacaru para decir si el año será bueno. Cada enero se reúnen en Quixadá, en el estado de Ceará [@marques2025].
 - **En la música y el verso.** El baião de Luiz Gonzaga y los folletos de cordel cuentan la vida en el sertão [@bragagnolo2017]. En *O xote das meninas*, de Gonzaga y Zé Dantas, el mandacaru que florece en la sequía avisa que viene la lluvia.
-
-## Por qué importa
-
-La Caatinga es el bosque seco más poblado del mundo: 28,6 millones de personas vivían en ella en 2010 [@melo2017]. De ella vienen leña, frutas, medicinas, madera y pasto para los animales [@albuquerque2017].
-
-Aun así, el 63,3% del área ya había sido modificado por la acción humana hasta ese año [@silvabarbosa2017], y solo el 1,13% estaba en unidades de protección integral en 2017 [@fonseca2017]. Quien ve el bosque seco como tierra muerta no lo echa de menos cuando desaparece. Conocerlo es un comienzo.
 
 Como biólogo del Nordeste de Brasil, tengo un papel en mostrar la relevancia de este ambiente.

@@ -9,7 +9,7 @@ lang: en
 related: [entomologia-forense, corpo-no-cimento]
 ---
 
-### Taphonomy
+## Taphonomy
 
 Whenever crime scene investigators (CSI) find a body, whether in a homicide or a suicide, it is important to assess how long it has been decomposing. This makes it possible to estimate the postmortem interval, that is, how much time passed between the person's death and the discovery of the body. The science that studies and describes the processes involved in the decomposition of corpses is called taphonomy, from the Greek taphos (burial or grave) and nomos (laws), literally the laws of burial [@james2009]. The leading specialists in taphonomy are generally not CSIs but archeologists, paleontologists and anthropologists.
 

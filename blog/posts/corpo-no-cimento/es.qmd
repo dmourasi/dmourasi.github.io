@@ -11,7 +11,7 @@ date-format: "D [de] MMMM [de] YYYY"
 related: [estagios-da-decomposicao, entomologia-forense]
 ---
 
-Hace poco me sorprendió un video del programa **Cazadores de mitos** (*MythBusters*). Para quien no lo conoce, es un programa de entretenimiento que busca poner a prueba la veracidad de diversos mitos. Creado en los años 2000 y transmitido por Discovery Channel, al parecer sigue en activo. Aunque tengo una opinión negativa sobre la calidad metodológica de algunos experimentos y conclusiones del programa, creo que tiene un papel educativo relevante, sobre todo al animar al público a cuestionar y poner a prueba sus creencias. Además es, sin duda, una fuente de entretenimiento.
+Hace poco me sorprendió un video del programa **Cazadores de mitos** (*MythBusters*). Para quien no lo conoce, es un programa de entretenimiento que busca poner a prueba la veracidad de diversos mitos. Se emitió entre 2003 y 2018, con una pausa, casi siempre por Discovery Channel. Aunque tengo una opinión negativa sobre la calidad metodológica de algunos experimentos y conclusiones del programa, creo que tiene un papel educativo relevante, sobre todo al animar al público a cuestionar y poner a prueba sus creencias. Además es, sin duda, una fuente de entretenimiento.
 
 El video que me llamó la atención trataba de un experimento curioso: probar la eficacia de esconder un cuerpo dentro de una estructura de concreto, supuestamente para evitar que se descubra y contener los olores. Aunque el tema es bastante insólito, despertó mi curiosidad y me llevó a buscar estudios científicos y casos reales. Encontré artículos interesantes que exploran tanto experimentos como casos investigados en los que los sospechosos intentaron usar concreto para ocultar crímenes.
 

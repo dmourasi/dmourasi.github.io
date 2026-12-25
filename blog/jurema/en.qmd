@@ -12,7 +12,11 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-In the Northeast of Brazil, the Caatinga is a tropical dry forest, rich in biodiversity and culture. It is also one of the least studied [@bragagnolo2017] and least valued environments in the country. In the popular imagination it often appears, wrongly, as an arid desert. And that matters: the Caatinga is home to millions of people [@melo2017] and to plants found nowhere else in the world [@queiroz2017], and it is hard to care for a place we imagine to be empty. The visual identity of this blog was chosen as a way to share the richness of the Caatinga and of those who live with it.
+In the Northeast of Brazil, the Caatinga is a tropical dry forest, rich in biodiversity and culture. It is also one of the least studied [@bragagnolo2017] and least valued environments in the country. In the popular imagination it often appears, wrongly, as an arid desert.
+
+In fact, it is the most populated dry forest in the world: 28.6 million people lived in it in 2010 [@melo2017]. It gives them firewood, fruit, medicine, timber and fodder for their animals [@albuquerque2017]. Even so, 63.3% of the area had already been modified by human activity by that year [@silvabarbosa2017], and only 1.13% was under strict protection in 2017 [@fonseca2017]. Those who see the dry forest as dead land do not miss it when it disappears.
+
+The visual identity of this blog was chosen as a way to share the richness of the Caatinga and of those who live with it.
 
 ## The white forest
 
@@ -86,11 +90,5 @@ The forest shows up in almost everything that came after:
 - **In faith.** The jurema is sacred in the Toré and in Afro-Brazilian religions [@souza2008]. The friar's crown cactus, kept in a pot, is said to protect against evil spirits [@bragagnolo2017].
 - **In reading the weather.** The rain prophets watch the ants, the nest of the ovenbird, the wind and the flower of the mandacaru cactus to tell whether the year will be good. Every January they gather in Quixadá, in the state of Ceará [@marques2025].
 - **In music and verse.** The baião of Luiz Gonzaga and the cordel booklets tell of life in the sertão [@bragagnolo2017]. In *O xote das meninas*, by Gonzaga and Zé Dantas, the mandacaru that blooms in the drought announces that rain is coming.
-
-## Why it matters
-
-The Caatinga is the most populated dry forest in the world: 28.6 million people lived in it in 2010 [@melo2017]. It gives them firewood, fruit, medicine, timber and fodder for their animals [@albuquerque2017].
-
-Even so, 63.3% of the area had already been modified by human activity by that year [@silvabarbosa2017], and only 1.13% was under strict protection in 2017 [@fonseca2017]. Those who see the dry forest as dead land do not miss it when it disappears. Getting to know it is a start.
 
 As a biologist from the Northeast of Brazil, I have a part to play in showing why this environment matters.

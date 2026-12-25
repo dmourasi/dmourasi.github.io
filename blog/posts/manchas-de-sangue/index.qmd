@@ -39,7 +39,7 @@ Em casos em que o trajeto foi retilíneo, é fácil identificar a direção de c
 
 Para determinar o ângulo de origem, aplicam-se as propriedades trigonométricas do triângulo retângulo. A dimensão do comprimento da cabeça é equivalente à hipotenusa e a largura é equivalente ao cateto, sendo assim, o ângulo é o *arco seno* da largura pelo comprimento da mancha [@james2009]. Conhecendo a distância da mancha do ponto de origem da visão bidimensional e o ângulo de impacto da gota é possível calcular a origem tridimensional. Esse ponto de origem é a multiplicação entre a distância da mancha pela tangente do ângulo de impacto.
 
-![Representação esquemática de estimação do ponto de origem das gotas de sangue pela tangente do ângulo de impacto (tgθ) e da distância (d) entre a mancha de sangue e o ponto de origem bidimensional.](foto-4.jpg){fig-alt="Triângulo retângulo: a altura h da origem é a distância d vezes a tangente do ângulo teta."}
+![Representação esquemática da estimativa do ponto de origem das gotas de sangue pela tangente do ângulo de impacto (tgθ) e da distância (d) entre a mancha de sangue e o ponto de origem bidimensional.](foto-4.jpg){fig-alt="Triângulo retângulo: a altura h da origem é a distância d vezes a tangente do ângulo teta."}
 
 A velocidade de projeção do sangue contra a parede ou o chão também é refletida em seu padrão morfológico, podendo indicar qual mecanismo projetou tais manchas. Quanto maior a velocidade, maior será a energia mecânica que afetará a tensão superficial do sangue, diminuindo o diâmetro das manchas [@james2009].
 
@@ -47,7 +47,7 @@ As **Manchas de projeção de baixa velocidade** possuem uma velocidade de at�
 
 As **Manchas de projeção de média velocidade** estão na velocidade entre 1,5 e 7,6 m/s, com diâmetros de 1 a 3 mm [@diasfilho2016]. Costumam ser originadas por objetos perfurocortantes ou impactos consecutivos de objetos contundentes atingindo a mesma região.
 
-Dificilmente gotas de sangue causadas por instrumentos contundentes terão uma alta velocidade, mesmo que estejam acelerados, existindo uma grande diferença entre as armas de fogo. Por isso, acima de 30 m/s são classificadas como **Manchas de projeção de alta velocidade** e formam borrifas de sangue, pequenas gotículas dispersadas na superfície bem características [@diasfilho2016]. Elas são causadas exatamente pela perfuração de projéteis de arma de fogo no corpo ou por explosões.
+Dificilmente gotas de sangue causadas por instrumentos contundentes terão uma alta velocidade, mesmo que estejam acelerados, existindo uma grande diferença entre as armas de fogo. Por isso, acima de 30 m/s são classificadas como **Manchas de projeção de alta velocidade** e formam borrifos de sangue, pequenas gotículas dispersadas na superfície bem características [@diasfilho2016]. Elas são causadas exatamente pela perfuração de projéteis de arma de fogo no corpo ou por explosões.
 
 Essa classificação por velocidade ainda aparece em livros, mas caiu em desuso: a diferença entre média e alta velocidade passou a ser vista como subjetiva e sujeita ao viés de quem analisa [@ristenpart2013].
 

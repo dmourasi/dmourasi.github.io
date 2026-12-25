@@ -11,7 +11,7 @@ date-format: "D [de] MMMM [de] YYYY"
 related: [entomologia-forense, corpo-no-cimento]
 ---
 
-### La tafonomía
+## La tafonomía
 
 Cuando los peritos forenses (CSI) encuentran un cuerpo, sea un caso de homicidio o de suicidio, es importante evaluar el tiempo de descomposición. Con eso se puede estimar el intervalo de muerte, es decir, cuánto tiempo pasó entre la muerte de la persona y el hallazgo del cuerpo. La ciencia que estudia y describe los procesos de la descomposición de cadáveres se llama tafonomía, del griego taphos (entierro o sepultura) y nomos (leyes); traducido literalmente, se puede interpretar como las leyes del entierro [@james2009]. Los mayores especialistas en tafonomía no suelen ser los CSI, sino los arqueólogos, los paleontólogos y los antropólogos.
 

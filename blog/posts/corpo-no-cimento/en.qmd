@@ -9,7 +9,7 @@ lang: en
 related: [estagios-da-decomposicao, entomologia-forense]
 ---
 
-I was recently surprised by a video from the show ***MythBusters***. For those who do not know it, it is an entertainment program that tests whether various myths are true. Created in the 2000s and broadcast by the Discovery Channel, it is apparently still running. Although I have a negative view of the methodological quality of some of its experiments and conclusions, I believe it has a relevant educational role, especially in encouraging the public to question and test their beliefs. It is also, without a doubt, entertaining.
+I was recently surprised by a video from the show ***MythBusters***. For those who do not know it, it is an entertainment program that tests whether various myths are true. It aired between 2003 and 2018, with a break, mostly on the Discovery Channel. Although I have a negative view of the methodological quality of some of its experiments and conclusions, I believe it has a relevant educational role, especially in encouraging the public to question and test their beliefs. It is also, without a doubt, entertaining.
 
 The video that caught my attention was about a curious experiment: testing how well a body can be hidden inside a concrete structure, supposedly to prevent its discovery and hold back odors. The topic is quite unusual, but it made me curious enough to look for scientific studies and real cases. I found interesting articles covering both experiments and investigated cases in which suspects tried to use concrete to hide crimes.
 

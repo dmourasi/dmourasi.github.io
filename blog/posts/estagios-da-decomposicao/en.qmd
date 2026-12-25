@@ -1,0 +1,80 @@
+---
+title: "The stages of decomposition and why they matter in forensics"
+description: "The six stages Payne described in 1965, and how they help estimate the postmortem interval."
+date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Ink drawing of an ox skull on the ground with grass around it and an orange sun between the horns."
+lang: en
+related: [entomologia-forense, corpo-no-cimento]
+---
+
+## Taphonomy
+
+Whenever crime scene investigators (CSI) find a body, whether in a homicide or a suicide, it is important to assess how long it has been decomposing. This makes it possible to estimate the postmortem interval, that is, how much time passed between the person's death and the discovery of the body. The science that studies and describes the processes involved in the decomposition of corpses is called taphonomy, from the Greek taphos (burial or grave) and nomos (laws), literally the laws of burial [@james2009]. The leading specialists in taphonomy are generally not CSIs but archeologists, paleontologists and anthropologists.
+
+When a body is investigated, the many kinds of "physical evidence" must be sorted into three intervals: antemortem, perimortem and postmortem.
+
+- **Antemortem**: events that happened before the victim's death, often unrelated to the case, since they may be life experiences. They are characterized by healing of the skin or bones, which had time to regenerate.
+- **Perimortem**: events that happened during death or close to it. Unlike antemortem injuries, there was no time to heal.
+- **Postmortem**: there is no exact line that determines when the perimortem interval ends and the postmortem begins, which is a great challenge for specialists. But the processes of decomposition can indicate the transition [@james2009].
+
+We must keep in mind that these periods are artificial and used by convention to categorize evidence and injuries. Taphonomy focuses on studying and describing the processes of the postmortem interval (PMI), while those of the perimortem are studied by forensic pathologists.
+
+The decomposition of a body depends on many variables, the main ones being temperature and the access of insects to the body [@campobasso2001; @megyesi2005]. The PMI can therefore vary between places, especially in temperate and polar regions, where decomposition rates can be close to zero because the body freezes. It is therefore important to validate PMI estimates in many different parts of the world.
+
+## The stages of decomposition
+
+Although it is not a recent field, taphonomy still has no universal standard for the stages of decomposition. Here we follow one of the standards most used by researchers and CSIs, described by Payne [@payne1965], who defined six stages using pigs at an average soil temperature of 26.1 °C. (For reasons of quality, the images are from the website of the [Australian Museum](http://australianmuseum.net.au/).)
+
+**Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies may arrive, such as those of the family Sarcophagidae (widely used in forensic entomology).
+
+![Fresh stage.](foto-1.jpg){fig-alt="Dead piglet lying on its side, with pink, intact skin."}
+
+**Bloated** (day 1): named after the main feature of the stage, the swelling of the body as gases released by decomposition bacteria build up. The strong smell of putrefaction begins, along with other groups of flies, ants and some necrophagous beetles.
+
+![Bloated stage.](foto-2.jpg){fig-alt="The piglet with a swollen abdomen and grayish skin."}
+
+**Active decay** (day 3): insect larvae begin to penetrate orifices, skin and other tissues, so gases and body fluids are released into the environment in large quantities, attracting even more animals and speeding up decomposition.
+
+![Active decay stage.](foto-3.jpg){fig-alt="The piglet covered in flies, with broken, darkened skin."}
+
+**Advanced decay** (day 5): in this phase much of the viscera has been eaten by the insects and other organisms present. The bones are gradually exposed, the body loses volume and the strong smell begins to fade, as does the diversity of insects.
+
+![Advanced decay stage.](foto-4.jpg){fig-alt="The piglet, now without volume, with larvae and pupae around it."}
+
+**Dry** (day 7): only skin, cartilage and bone are found. Other arthropods and invertebrates, such as centipedes, snails and millipedes, take advantage of the reduced competition to obtain resources [@payne1965].
+
+![Dry stage.](foto-5.jpg){fig-alt="Dry skin, hair and parts of the bones remain."}
+
+**Remains**: it is hard to determine when the last phase begins, but the carcass will very probably be in this category within two weeks. The smell is very faint, though it clings to the soil and to nearby stones. All the flesh and skin are gone and only bones and hair are left, and the animals present belong to the environment and are not linked to decomposition [@payne1965].
+
+![Remains stage.](foto-6.jpg){fig-alt="Loose bones among many fly pupae."}
+
+## Common problems
+
+Another challenge for experts is that the rate of decomposition is not always the same across the body, so it is important to assess it carefully and use different techniques to reduce the imprecision of the estimate. Each feature of the different stages is fundamental to a detailed knowledge of decomposition: understanding how it works offers a great deal of information about the person's death. Any small variation can alter this chemical process, such as clothing, environment, moving the body, local biodiversity and, above all, the access of insects [@campobasso2001]. When insects cannot reach the body, it mummifies. One example is the German Manfred Fritz Bajorat, who died inside his boat.^[[Mummified body of German man found in yacht adrift off Philippines](https://www.theguardian.com/world/2016/mar/01/mummified-body-of-german-man-found-in-yacht-adrift-off-philippines), The Guardian, 2016.] Because the boat was adrift, insects could not reach the body, and it mummified.
+
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: mummified body</summary>
+```
+
+![Body of the German Manfred Fritz Bajorat, found in his drifting boat. Source: The Guardian](foto-7.jpg){fig-alt="Mummified body sitting slumped over the table in the cabin of a boat."}
+
+```{=html}
+</details>
+```
+
+## Decomposition studies and the body farm
+
+Pigs are widely used in PMI studies because they decompose in a similar way to humans. Some articles show that this can vary between animals, and that sheep are more similar in some respects [@stokes2013]. Although human bodies are hard to obtain, there are institutes, such as the forensic anthropology center of the University of Tennessee in the USA, that have a "body farm" [@perotti2009intro].^[[Beyond Decomposition: The use of ‘body farms’ in research](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/), Telltale Bones, 2016.] These institutes depend on bodies donated by people who fill in a form while alive, or by the family after a relative's death. They contribute to forensics by adding information about decomposition under different factors and improving the techniques for estimating the PMI.
+
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: human bodies under study</summary>
+```
+
+![Decomposition studies at a body farm.](foto-8.jpg){fig-alt="Decomposing bodies under metal cages on a lawn, with a person in the background."}
+
+```{=html}
+</details>
+```

@@ -1,0 +1,56 @@
+---
+title: "¿Qué animal comprende mejor la ciencia?"
+description: "No es la rata ni el ratón. Es un gusano de vida libre, del mismo filo que las lombrices intestinales."
+date: 2025-05-23
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de un gusano ondulado con una hilera de huevos anaranjados en el cuerpo, el rastro que deja y tres huevos ya puestos."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [pesquisadores-homicidio, acarologia-forense]
+---
+
+Si alguna vez te hiciste esta pregunta, probablemente imaginaste que la respuesta sería la rata (*Rattus norvegicus*) o el ratón (*Mus musculus*), muy utilizados en experimentos de fisiología y pruebas de medicamentos. Sin embargo, el animal mejor estudiado no es muy conocido por la población, o al menos su grupo no tiene muy buena fama: los nematodos.
+
+![*Caenorhabditis elegans*](foto-1.jpg){fig-alt="Gusano fino y curvo, en tonos de gris, visto al microscopio."}
+
+Por si no recuerdas las clases de biología, este es el filo popularmente conocido por las lombrices intestinales. Sí, esos gusanos de la barriga que casi todo el mundo tuvo de niño. No hace falta confundirse ni preguntarse por qué unos parásitos del intestino tienen ese título, porque la idea no es exactamente esa. En realidad, el mérito es del nematodo *Caenorhabditis elegans*, que, aunque está en el mismo filo que las lombrices intestinales, es un animal de vida libre y uno de los organismos modelo más importantes [@corsi2015].
+
+## Pero ¿por qué un nematodo se convirtió en un organismo modelo?
+
+El filo Nematoda tiene una diversidad impresionante de especies, con distintos aspectos en su biología, sobre todo porque incluye gusanos de vida libre, parásitos de animales y también de plantas, muchas veces extremadamente adaptados a un ambiente específico. Aunque la especie *Ascaris suum* es un modelo para estudios médicos, no es un buen modelo para estudios más generales.
+
+La historia de *C. elegans* en la ciencia comenzó con Sydney Brenner, alrededor de 1962. Brenner era un sudafricano con doctorado de la Universidad de Oxford que trabajaba junto a Francis Crick en el Medical Research Council Laboratory of Molecular Biology, en Cambridge. Ellos creían que era necesario ampliar los estudios sobre el desarrollo celular y el sistema nervioso. A pesar de eso, la mayoría de los investigadores no los apoyaba y afirmaba que se alejaba mucho del foco del laboratorio. Brenner insistió en su idea y presentó una propuesta en octubre de 1963, que fue aceptada.
+
+![*Caenorhabditis elegans* con proteína verde fluorescente (GFP)](foto-2.jpg){fig-alt="El mismo gusano en verde brillante sobre fondo negro."}
+
+En esa propuesta describía al nematodo *Caenorhabditis briggsae* como un posible candidato para estudiar el desarrollo de procesos multicelulares. Más tarde se cambió por *C. elegans* [@corsi2015]. Su justificación era que los estudios de genética molecular habían tenido éxito porque organismos como las bacterias o los virus eran extremadamente simples. Pero están limitados porque casi no tienen desarrollo celular, por lo que era más adecuado usar un organismo multicelular, con un ciclo de vida corto y fácil de manipular y cultivar en el laboratorio. Así se podrían estudiar pocas células, linajes y fenotipos.
+
+Su primer trabajo con *C. elegans* se publicó en 1974 (The Genetics of *Caenorhabditis elegans*) [@brenner1974]. Esto atrajo a varios estudiantes a trabajar con Brenner, que después volvieron a sus laboratorios y formaron a sus propios estudiantes, lo que elevó el número de investigadores y publicaciones con *C. elegans*. En 1988 se celebró la primera conferencia de *C. elegans*, con 75 científicos que discutieron el futuro de las investigaciones con el nematodo como modelo. Hoy este evento es bienal y ya cuenta con más de 2 mil participantes.
+
+![Esquema simple del linaje del desarrollo embrionario celular de *C. elegans*](foto-3.png){fig-alt="Árbol que parte del cigoto y se divide en linajes: hipodermis, neurona, músculo, intestino y línea germinal."}
+
+Al principio, los estudios con *C. elegans* se centraban en el desarrollo nervioso, pero ahora también se utiliza en otros campos, como la morfología, la genética y la biología experimental, entre otros. Sus estudios fueron tan importantes que varias personas ya recibieron el Nobel. En 2002 lo ganaron Sydney Brenner, Howard Robert Horvitz y John Sulston (Fisiología o Medicina), por los trabajos sobre la genética del desarrollo de los órganos y la apoptosis (muerte celular programada), tan minuciosos que se mapearon todas las células embrionarias [@sulston1983]. En 2006, lo recibieron Andrew Fire y Craig Cameron Mello (Fisiología o Medicina), por el descubrimiento del mecanismo de RNAi (ARN de interferencia). En 2008, Martin Chalfie (Química), por el trabajo con la proteína verde fluorescente (GFP) [@corsi2015]. En 2024, Victor Ambros y Gary Ruvkun recibieron el premio de Fisiología o Medicina por el descubrimiento del microARN, hecho en estudios con el mismo gusano [@nobel2024].
+
+Además de todos estos trabajos importantes, que facilitan nuevos estudios, *C. elegans* es básicamente un organismo muy simple, por su ciclo de vida corto, su fácil manejo y su cultivo en altas densidades, y se puede almacenar en nitrógeno líquido. Por eso las propiedades de este gusano son muy atractivas para investigadores y para profesores en sus clases de biología y química [@corsi2015].
+
+## Importancia en otras áreas
+
+Los nematodos, aunque microscópicos, son fundamentales para el equilibrio de los ecosistemas. Su diversidad funcional los sitúa en múltiples niveles tróficos, donde actúan como reguladores de la cadena alimentaria del suelo y facilitadores del ciclo de nutrientes. Al alimentarse de microorganismos como bacterias y hongos, liberan nutrientes esenciales como el nitrógeno y el fósforo, lo que favorece la fertilidad y la productividad de los suelos. Además, su sensibilidad a los factores ambientales los convierte en excelentes bioindicadores de la salud del suelo [@neher2001], que permiten evaluar los impactos de contaminantes, del cambio climático y de las prácticas agrícolas.
+
+En la agricultura, sin embargo, ciertos nematodos fitoparásitos representan una amenaza crítica y causan pérdidas de miles de millones a la producción mundial, también en Brasil. Especies como *Meloidogyne spp.*, *Pratylenchus spp.* y *Heterodera glycines* [@jones2013] causan agallas, lesiones y daños en el sistema radicular, lo que dificulta la absorción de nutrientes y favorece infecciones secundarias. Su manejo exige estrategias integradas (químicas, biológicas, culturales y varietales) que prioricen la convivencia con poblaciones por debajo del umbral de daño económico, en lugar de la erradicación.
+
+En el campo de la salud pública, los nematodos parásitos humanos son responsables de enfermedades tropicales desatendidas [@hotez2008], como la anquilostomiasis, la ascariasis, la estrongiloidiasis, la oncocercosis y la filariasis linfática. Estas infecciones afectan a millones de personas en contextos de vulnerabilidad social y causan anemia, desnutrición, ceguera y elefantiasis. El control eficaz de estas enfermedades requiere inversiones en saneamiento básico, educación sanitaria, control de vectores y programas de administración masiva de medicamentos (MDA), siempre integrando medidas sociales, ambientales y farmacológicas.
+
+Así, los nematodos ponen de manifiesto la necesidad de un enfoque científico transversal. La investigación en nematología, que abarca desde la biología molecular y la ecología de poblaciones hasta el desarrollo de nuevas estrategias de control (biológico, químico, cultural, vacunal y de saneamiento), es un pilar insustituible para mitigar los impactos negativos y, al mismo tiempo, aprovechar el potencial de los nematodos benéficos. La colaboración interdisciplinaria, que incluye agronomía, medicina, ecología, biotecnología y otras áreas, es esencial para afrontar estos desafíos complejos, junto con un conocimiento científico profundo.
+
+## Más información
+
+Wood, W.B. 1988. The Nematode Caenorhabditis elegans. Cold Spring Harbor Laboratory Press.
+
+[http://www.wormbase.org/](http://www.wormbase.org/)
+
+[http://www.wormbook.org/](http://www.wormbook.org/)
+
+[http://wormclassroom.org/](http://wormclassroom.org/)

@@ -1,0 +1,6 @@
+/_site/
+/_publish/
+/.quarto/
+**/*.quarto_ipynb
+Rplots.pdf
+/_charts/

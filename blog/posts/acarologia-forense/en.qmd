@@ -1,0 +1,46 @@
+---
+title: "Forensic acarology: when insects are not the evidence"
+description: "Mites get where insects cannot, and they can help estimate the time since death."
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a mite seen through a magnifying glass; on the ground it is only an orange dot."
+lang: en
+related: [entomologia-forense, pesquisadores-homicidio]
+---
+
+## Mites
+
+Mites are microscopic organisms of the same class as spiders and scorpions. The name of the group, "acari", comes from the Greek *akares*, a reference to their small size. They are very peculiar and cosmopolitan, which means they can be found in almost every type of ecosystem. Land habitats, lakes, rivers, seas, animals, the curtains at home, our clothes and the pores of our skin are all colonized by mites [@perotti2009intro].
+
+The subclass Acari has been recorded since the 19th century, but because of their size and the lack of studies, mites were always left aside in forensic practice. Today these tiny arthropods are considered a powerful investigative tool because of their capacity for dispersal and colonization, their species richness and their abundance [@perotti2009intro].
+
+We should remember that insects are one of the two main factors in the decomposition of a body [@campobasso2001], and when the environment is hard for them to reach, the body goes through mummification. This makes it harder to calculate the [PMI](https://universoracionalista.org/os-estagios-da-decomposicao-e-sua-importancia-na-forense/) (postmortem interval), or for forensic entomology to provide any information. Such cases are not unusual: all it takes is a closed place such as a car or a bedroom, or a body that was walled in. This is when forensic acarology is applied to obtain information and evidence, because mites can colonize these places and are almost certain to be found at the crime scene [@perotti2009intro; @frost2009].
+
+Mites disperse very efficiently: through the air, by walking, by the transfer of materials and by [phoresis](https://en.wikipedia.org/wiki/Phoresis_(biology)) [@perotti2009phoretic]. In this last case, when mites are associated with carrion animals, they indicate that those animals visited the body even if they are no longer found later on. Mites are also remarkably abundant in soil, which helps in environmental analysis as well.
+
+The group has more than 50,000 described species [@skoracka2015], and this high diversity often reflects great specialization in microenvironments. For example, the mites that live in our clothes do not belong to the same taxon as those on our skin or on the sofa [@perotti2009intro; @frost2009]. This degree of specialization and spatial resolution in diversity is hard to find in any other group of organisms.
+
+## The first case
+
+The body of a newborn was found in Paris, on Rue Rochebrune, in January 1878 [@perotti2009intro]. The scene was described as a completely mummified body, covered with a damp linen cloth whose rotten ends touched the ground. According to the pathologist of the time, the mummified body sounded like cardboard. Moth larvae and adults were collected and identified as the species *Aglossa pinguinalis* and *A. caprealis*. But even with the moths present, no attempt was made to estimate the age of the larvae. The moths may have arrived early, since the larvae take months to build their characteristic silk tubes, but the report does not mention such structures; they may also have been attracted later, by the damp linen [@perotti2009intro].
+
+There was also a brown layer 2 mm thick, made up of a single species of mite, *Tyroglyphus longior*. The mites were also present inside the skull. They are known to be associated with carcasses, feces and, in particular, environments with low temperatures [@perotti2009intro].
+
+From the little information available, a minimum PMI can be worked out from the speed at which *T. longior* colonizes. The surface of the newborn's body had an area of 3,000 cm², including the inside of the skull. Since the analysis indicated at least 4 adults (living or dead) or eggs per mm³, there was a total of 2,400,000 mites on the body. Based on studies of the biology of *T. longior* and *T. mycophagus*, we can say that each female would give rise to 10 other females and 5 males, which mature in 15 days. In three months there would then be 1,500,000 mites. Taking other environmental factors into account, the specialist estimated that the body had been exposed for 6 to 8 months [@perotti2009intro]. This case is still debated today [@perotti2009megnin] and shows the great potential these arthropods offer to criminal investigation.
+
+## Mites and corpses
+
+The newborn of Paris was not an isolated case of mites taking part in decomposition. They are present at every stage, from fresh to the driest ones [@braig2009], and can sometimes even be seen with the naked eye. Still, they are often overlooked, or even mistaken for mold or sawdust [@perotti2009intro]. Several other cases of mummified bodies with a "brown layer" have been reported, but without any microscopic analysis to confirm that the layers were made of mites [@braig2009].
+
+Some species are associated with decomposition, whether of corpses or feces. Because they are so abundant in soil, they easily reach bodies buried in shallow or deep graves. They have also been recorded on bodies that were submerged in lakes [@braig2009]. In temperate regions, some flies may be absent at certain times of the year. Mites, however, are always present or are opportunistic, and can offer experts other information. In archeology they are already used as indicators of habitat, human social aspects, economic activities and livestock [@perotti2009intro].
+
+In the first 72 hours after death, medical parameters are used more often to calculate the PMI. It has been noted, however, that mites of the genus *Demodex*, which live in the follicles of the eyelashes [@perotti2009intro; @frost2009], follow their host in death. The density of the mites on the skin around the eyes also varies with the person's age.
+
+On top of all this, mites have a shorter life cycle and faster turnover of generations than insects, which can give an even more precise PMI [@perotti2009intro]. Sex ratios can be another PMI tool, because many species are [haplodiploid](http://geneticavirtual.webnode.com.br/genetica-virtual-home/prefacio/determina%C3%A7%C3%A3o%20e%20heran%C3%A7a%20do%20sexo/sistema-haploide-diploide/) and only the females have a phoretic stage, so the first generation is entirely male and the ratio changes over the generations. These tiny invertebrates can even inhabit artificial aquatic environments such as swimming pools and aquariums, which can be used as investigative traces because they are usually colonized by a single species [@perotti2009intro].
+
+![Mite of the genus *Demodex*, commonly found on human skin.](foto-1.jpg){fig-alt="Elongated mite with short legs near the head, on skin, in a colorized electron micrograph."}
+
+## Conclusion
+
+Mites have a wide range of uses in investigation and as bioindicators. The difficulty of working with them in forensic science lies not only in their size but also in the lack of specialists who can build more solid knowledge on the subject. Still, the growth of molecular techniques brings a more optimistic view of the importance of forensic acarology for science and investigation [@perotti2009intro].

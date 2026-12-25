@@ -1,0 +1,36 @@
+---
+title: "Introducción a la ciencia forense"
+description: "El caso de Jennifer Thompson muestra por qué la memoria de un testigo no basta."
+date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de un ojo abierto, con el iris anaranjado que se desvanece hacia abajo."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [estagios-da-decomposicao, manchas-de-sangue]
+---
+
+## El caso de Jennifer Thompson
+
+En 1984, Jennifer Thompson vivió una experiencia terrible: un hombre entró en su casa, le puso un cuchillo en el cuello, amenazó su vida y la violó violentamente. Al ver que no iba a conseguir ayuda, Jennifer decidió memorizar todos los rasgos que pudiera del agresor, para ser una buena testigo ocular durante la investigación. El policía que la entrevistó fue Mike Gauldin, que esperaba encontrarla triste o en estado de shock, como cualquier víctima de violación. Sin embargo, el agente afirmó que ella mostraba una concentración y una determinación muy grandes para encontrar al sospechoso, algo que nunca había visto en ningún otro caso de violación. Pudieron trabajar en cada detalle del rostro del sospechoso, como los labios, las mejillas, la nariz y las orejas, todo lo que ella pudiera recordar, y elaborar el retrato hablado.
+
+Varios sospechosos fueron llevados a la comisaría a partir de denuncias y, poco a poco, quedaron descartados por la identificación visual de Jennifer, hasta que ella se encontró con un joven llamado Ronald Cotton. Entonces empezó a temblar, a sudar frío y a tener taquicardia. Por el reconocimiento visual de la víctima, Ronald fue condenado a cadena perpetua más 54 años. Él nunca admitió haber cometido el crimen y, después de algún tiempo preso, se encontró en la misma prisión con Bobby Poole, acusado de una serie de violaciones. Increíblemente, los dos se parecían mucho, y Bobby se jactaba ante otros presos de haber violado a Jennifer Thompson. Cotton solo fue exculpado gracias al análisis de ADN, pero eso le costó más de 10 años de libertad.^[El caso está descrito en [Thompson y Cotton](https://web.archive.org/web/20200322065225/http://nersp.osg.ufl.edu/~malavet/evidence/notes/thompson_cotton.htm).]
+
+![Foto que muestra el parecido entre Bobby Poole y Ronald Cotton.](foto-1.jpg){fig-alt="Dos retratos policiales lado a lado, Poole y Cotton, con rasgos parecidos."}
+
+## La importancia de la ciencia forense
+
+Este caso muestra que la identificación visual puede ser extremadamente falible y no debe considerarse una prueba sólida, sino una ayuda para la investigación. De hecho, los errores de identificación visual por parte de la víctima son una de las mayores causas de condenas erróneas: en Estados Unidos, tuvieron un papel en más del 70% de las 358 condenas anuladas por pruebas de ADN desde 1989, según un artículo de 2018 [@wixted2018].
+
+Ante un crimen, o incluso un accidente, al testigo le resulta extremadamente difícil recordar cada detalle del lugar, de lo ocurrido o del sospechoso. Si alguna vez jugaste a esos juegos de memoria en los que tienes pocos segundos para memorizar los objetos de una imagen, imagina ahora tener que usar la memoria para algo totalmente inesperado, que muchas veces deja al testigo (o a la víctima) psicológicamente afectado, por el estrés de la situación y por otros factores, como los emocionales, que varían de una persona a otra y pueden llegar a afectar la cordura.
+
+Así se entiende la gran necesidad del análisis forense: usar la ciencia para conducir investigaciones, e incluso para condenar o no a un sospechoso, a partir de la evidencia. Esto crea una perspectiva neutral (o casi) del proceso de investigación y del juicio. Se considera una de las características principales de un buen perito criminal (CSI, *Crime Scene Investigator*), además de defender la validez de su evidencia cuando los abogados de la parte contraria intenten desacreditar la ciencia ante el jurado. Por ese motivo, y por la habilidad de explicar un proceso complejo de forma sencilla para que lo entiendan personas legas, al perito se le llama científico público.
+
+Esta ciencia aplicada tiene un valor moral muy importante a través del sistema de leyes de cada país, al imponer el castigo a los culpables y exaltar el valor de la vida humana ante el orden social para el bien común. Sin ello viviríamos en un caos, que el filósofo Thomas Hobbes describió como una guerra de todos contra todos que hace la vida desagradable, brutal y corta [@james2009].
+
+## ¿Cómo es ser científico forense?
+
+En el laboratorio, un científico trabaja en experimentos dentro de un ambiente en el que controla las variables necesarias para poner a prueba su hipótesis. Eso no ocurre en una escena del crimen, donde el perito debe estar preparado para un caos de evidencia poco clara y contaminada, como media huella dactilar en un vaso o el lugar de una explosión con rastros quemados y evidencia prácticamente destruida. Por eso la deducción se vuelve una herramienta muy útil, aplicada junto con leyes de la naturaleza como la ley de Fick, la ley de Fourier, las leyes de Newton, la ley de Ohm y las leyes de Mendel, entre otras [@james2009]. En esencia, el perito tendrá que trabajar con desorden, caos, contaminación, explicaciones específicas, aproximaciones a las leyes de la naturaleza e incertidumbre.
+
+Debido a la complejidad de las situaciones, a las variables y a la necesidad de conocimientos muy diversos, la ciencia forense se divide en varias áreas, en las que los profesionales intentan comprender al máximo su campo particular para obtener evidencia de una escena. Entre ellas están la patología, la enfermería, la toxicología, la investigación de muertes traumáticas, la odontología, la antropología, la tafonomía, la entomología, los patrones de manchas de sangre, la genética, las huellas dactilares, la informática, la ingeniería, la reconstrucción de accidentes (de vehículos y aeronaves), la psicología, la psiquiatría y la elaboración de perfiles criminales [@james2009].

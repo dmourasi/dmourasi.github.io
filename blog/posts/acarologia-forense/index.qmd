@@ -1,0 +1,58 @@
+---
+title: "Acarologia Forense: quando os insetos não são vestígios"
+description: "Os ácaros chegam aonde os insetos não chegam e podem ajudar a estimar o tempo desde a morte."
+title-en: "Forensic acarology: when insects are not the evidence"
+description-en: "Mites get where insects cannot, and they can help estimate the time since death."
+title-es: "Acarología forense: cuando los insectos no son la evidencia"
+description-es: "Los ácaros llegan adonde los insectos no llegan y pueden ayudar a estimar el tiempo transcurrido desde la muerte."
+title-ja: "法ダニ学：昆虫が証拠にならないとき"
+description-ja: "ダニは昆虫の入れない場所にも入り込み、死後の経過時間を推定する助けになります。"
+translation: en.html
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um ácaro visto por uma lupa; no chão, ele é só um ponto alaranjado."
+image-alt-en: "Ink drawing of a mite seen through a magnifying glass; on the ground it is only an orange dot."
+image-alt-es: "Dibujo en tinta de un ácaro visto con una lupa; en el suelo es solo un punto anaranjado."
+image-alt-ja: "虫眼鏡で見たダニの墨絵。地面の上では、ただのオレンジ色の点。"
+lang: pt
+toc-title: "Neste texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [entomologia-forense, pesquisadores-homicidio]
+---
+
+## Os Ácaros
+
+Ácaros são organismos microscópicos da mesma Classe das aranhas e escorpiões, o nome do grupo “acari” é originado do grego *akares,* uma referência ao seu pequeno tamanho. São seres bem peculiares e cosmopolitas, ou seja, podem ser encontrados em quase todos os tipos de ecossistema. Habitats terrestres, lagos, rios, mares, em animais, na cortina da casa, nas nossas roupas e nos poros da nossa pele, todos esses ambientes são colonizados pelos ácaros [@perotti2009intro].
+
+A subclasse Acari tem sido registrada desde o século XIX, porém devido ao seu tamanho e falta de estudos na área, foram sempre deixados de lado nas práticas forenses. Atualmente, esses minúsculos artrópodes são considerados uma ferramenta poderosa de investigação devido à sua capacidade de dispersão, colonização, riqueza de espécies e abundância [@perotti2009intro].
+
+Devemos lembrar que os insetos são um dos dois principais fatores de decomposição de um cadáver [@campobasso2001] e quando o ambiente é de difícil acesso para esses animais o corpo passa pelo processo de mumificação. Assim, o cálculo de [IPM](https://universoracionalista.org/os-estagios-da-decomposicao-e-sua-importancia-na-forense/) se torna mais difícil, assim como a entomologia forense fornecer alguma informação. Casos assim não são incomuns, basta ser um local fechado como carro, quarto ou até mesmo em casos que os corpos foram emparedados. Nesse momento é quando a acarologia forense é aplicada para obter informações e evidências, pois os ácaros são capazes de colonizar esses locais, é quase certo que eles serão encontrados na cena do crime [@perotti2009intro; @frost2009].
+
+A capacidade de dispersão dos ácaros é muito eficiente, podendo ocorrer pelo ar, deslocamento, transferência de materiais e [forésia](https://pt.wikipedia.org/wiki/For%C3%A9sia) [@perotti2009phoretic]. Nesse último caso, quando em associação com animais cadavéricos, se torna um indicador de que eles visitaram o cadáver mesmo que não sejam mais encontrados tardiamente. Sem contar com sua absurda abundância no solo, que ajuda também nas análises ambientais.
+
+O grupo possui mais de 50 mil espécies já descritas [@skoracka2015] e essa alta diversidade mostra uma grande especialidade de microambiente em diversos casos. Por exemplo, os ácaros que vivem nas nossas roupas não pertencem ao mesmo *táxon* da nossa pele ou do sofá [@perotti2009intro; @frost2009]. Essa capacidade de especialização e resolução espacial em diversidade dificilmente é encontrada em outro grupo de organismo.
+
+## Primeiro caso
+
+O corpo de um recém-nascido foi encontrado em Paris na rua Rochebrune em janeiro de 1878 [@perotti2009intro]. A cena foi descrita da seguinte forma, um corpo completamente mumificado, coberto com um pano de linho umedecido e com pontas apodrecidas que tocavam no solo. Segundo o patologista da época, o corpo mumificado soava como papelão. Larvas de mariposa e os adultos foram coletados e identificados das espécies *Aglossa pinguinalis* e *A. caprealis*. Porém, mesmo com a presença das mariposas, não houve tentativa de estimar a idade das larvas. As mariposas podem ter chegado cedo, pois as larvas levam meses até construir os tubos de seda característicos, mas o relatório não menciona essas estruturas; também é possível que tenham sido atraídas mais tarde, pelo pano úmido [@perotti2009intro].
+
+Além disso, uma camada marrom de 2 mm de espessura estava presente, composta de uma única espécie de ácaro, *Tyroglyphus longior.* Eles também estavam presentes no interior do crânio. Estes ácaros são conhecidos por estarem relacionados com carcaças, fezes e em particular, ambientes com baixas temperaturas [@perotti2009intro].
+
+Com base nas poucas informações existentes, é possível fazer um IPM mínimo, através da velocidade de colonização do *T. longior.* A superfície do corpo do recém-nascido possuía uma área de 3.000 cm², incluindo a parte interna do crânio. Considerando que a análise indicou que existiam pelo menos 4 adultos (vivos ou mortos) ou ovos por cada mm³, tinha um total de 2.400.000 ácaros no corpo. Baseado em estudos da biologia de *T. longior* e *T. mycophagus,* podemos dizer que cada fêmea daria origem a 10 outras fêmeas e 5 machos, que maturam em 15 dias. Então, em três meses teria 1.500.000 ácaros, levando em conta outros fatores ambientais o especialista estimou que o corpo esteve exposto entre 6–8 meses [@perotti2009intro]. Este foi um caso que ainda é debatido até hoje [@perotti2009megnin] e que demonstra o grande potencial que esses artrópodes podem oferecer às perícias criminais.
+
+## Ácaros e cadáveres
+
+O caso do recém-nascido de Paris não foi um caso isolado sobre a relação dos ácaros no processo de decomposição. Na verdade, eles estão presentes em todos os estágios, desde o fresco até os estágios mais secos [@braig2009], em alguns momentos até possíveis de serem vistos a olho nu. E ainda assim, são frequentemente negligenciados, até confundidos com mofo ou com serragem [@perotti2009intro]. Diversos outros casos de corpos mumificados com uma “camada marrom” foram relatados, porém sem qualquer análise microscópica para confirmar se essas camadas eram de ácaros [@braig2009].
+
+Algumas espécies são relacionadas com o processo de decomposição, sejam cadáveres ou fezes. E por serem muito abundantes no solo, conseguem facilmente chegar em corpos que estão enterrados em covas rasas ou fundas. Eles também já foram registrados em corpos que estavam submersos em lagos [@braig2009]. Em regiões temperadas, algumas moscas podem ser ausentes em certos períodos do ano. Contudo, os ácaros estão sempre presentes ou são oportunistas, podendo oferecer outras informações aos peritos. Na arqueologia, eles já são usados como indicadores de habitat, aspectos sociais humanos, atividades econômicas e pecuária [@perotti2009intro].
+
+Nas primeiras 72 horas da morte os parâmetros médicos são mais utilizados para calcular o IPM, entretanto, foi notado que os ácaros do gênero *Demodex,* que vivem nos folículos de pelo dos cílios [@perotti2009intro; @frost2009], seguem a morte do hospedeiro. Os ácaros presentes na pele ocular também variam sua densidade de acordo com a idade do indivíduo.
+
+Além de tudo isso, os ácaros possuem um ciclo de vida e troca de gerações mais curto do que os insetos, isso pode determinar um cálculo ainda mais preciso do IPM [@perotti2009intro]. Além disso, as proporções entre os sexos podem ser outra ferramenta de IPM, pois muitas espécies são [haplodiploides](http://geneticavirtual.webnode.com.br/genetica-virtual-home/prefacio/determina%C3%A7%C3%A3o%20e%20heran%C3%A7a%20do%20sexo/sistema-haploide-diploide/) para determinação do sexo e somente as fêmeas possuem o estágio de forésia, dessa forma a primeira geração será inteiramente de machos e variando ao longo das gerações. Esses invertebrados minúsculos são, inclusive, capazes de habitar ambientes aquáticos artificiais, como piscinas e aquários, o que pode ser utilizado como traços investigativos, pois costumam ser colonizados por uma única espécie [@perotti2009intro].
+
+![Ácaro do gênero *Demodex.* Costumam ser encontrados na pele humana.](foto-1.jpg){fig-alt="Ácaro alongado, com pernas curtas perto da cabeça, sobre a pele, em microscopia eletrônica colorida."}
+
+## Conclusão
+
+Ácaros possuem uma vasta aplicação para investigação e bioindicadores, porém a dificuldade de trabalhar com ácaros na ciência forense não é só pelo tamanho, mas também devido à falta de especialistas que possam desenvolver mais conhecimento sólido sobre o assunto. Contudo, devido ao crescimento das técnicas moleculares promove-se um pensamento mais otimista à importância da acarologia forense para os fins científicos e investigativos [@perotti2009intro].

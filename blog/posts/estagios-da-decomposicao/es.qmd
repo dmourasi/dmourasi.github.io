@@ -1,0 +1,82 @@
+---
+title: "Las etapas de la descomposición y su importancia en la ciencia forense"
+description: "Las seis etapas descritas por Payne en 1965 y por qué importan para estimar el intervalo post mortem."
+date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de una calavera de buey en el suelo, con hierba alrededor y un sol anaranjado entre los cuernos."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [entomologia-forense, corpo-no-cimento]
+---
+
+## La tafonomía
+
+Cuando los peritos forenses (CSI) encuentran un cuerpo, sea un caso de homicidio o de suicidio, es importante evaluar el tiempo de descomposición. Con eso se puede estimar el intervalo de muerte, es decir, cuánto tiempo pasó entre la muerte de la persona y el hallazgo del cuerpo. La ciencia que estudia y describe los procesos de la descomposición de cadáveres se llama tafonomía, del griego taphos (entierro o sepultura) y nomos (leyes); traducido literalmente, se puede interpretar como las leyes del entierro [@james2009]. Los mayores especialistas en tafonomía no suelen ser los CSI, sino los arqueólogos, los paleontólogos y los antropólogos.
+
+Cuando se investiga un cuerpo, las más diversas "evidencias físicas" deben clasificarse en tres intervalos: *ante mortem*, *peri mortem* y *post mortem*.
+
+- ***Ante mortem***: se refiere al intervalo de hechos ocurridos antes de la muerte de la víctima, muchas veces sin relación con el caso, pues puede tratarse de experiencias de vida. Se caracteriza por la cicatrización de la piel o de los huesos, que tuvieron tiempo de regenerarse.
+- ***Peri mortem***: se refiere al intervalo y a los hechos ocurridos durante la muerte o cerca de ella. A diferencia de las lesiones *ante mortem*, aquí no hubo tiempo de cicatrización.
+- ***Post mortem***: no hay una barrera exacta que determine cuándo termina el intervalo *peri mortem* y cuándo empieza el *post mortem*, lo que es un desafío muy grande para los especialistas. Pero los procesos de descomposición pueden indicar la transición [@james2009].
+
+Hay que tener en cuenta que estos períodos son artificiales y se usan por convención para clasificar evidencias y lesiones. La tafonomía tiene como prioridad estudiar y describir los procesos que ocurren en el intervalo *post mortem* (IPM, o PMI por *postmortem interval* en inglés); los del *peri mortem* los estudian los patólogos forenses.
+
+La descomposición del cuerpo depende de diversas variables; las principales son la temperatura y el acceso de los insectos al cadáver [@campobasso2001; @megyesi2005]. Por eso el IPM puede variar entre las más diversas localidades, sobre todo en regiones templadas y polares, donde las tasas de descomposición pueden acercarse a cero porque el cuerpo se congela. Por lo tanto, es importante validar la estimación del IPM en los más diversos lugares del mundo.
+
+## Las etapas de la descomposición
+
+Aunque no es un estudio reciente, la tafonomía todavía no tiene un patrón universal para las etapas de la descomposición. Aquí abordaremos uno de los patrones más utilizados por investigadores y por CSI, descrito por Payne [@payne1965], que la dividió en seis etapas usando cerdos, con una temperatura media del suelo de 26,1 °C. (Por su calidad, las imágenes son del sitio del [Museo Australiano](http://australianmuseum.net.au/)).
+
+**Fresca** (día 0): etapa inicial, en la que básicamente no se ve ninguna característica fuerte de la descomposición [@payne1965]. Es justo aquí donde está la dificultad de separar el intervalo *peri mortem* del *post mortem*. El olor sigue siendo el que tenía el animal (o la persona) en vida. Después de un tiempo (minutos u horas, según la localidad), pueden llegar las primeras moscas, como las de la familia Sarcophagidae (muy utilizada en la entomología forense).
+
+![Etapa fresca.](foto-1.jpg){fig-alt="Lechón muerto acostado de lado, con la piel rosada e intacta."}
+
+**Hinchada** (día 1): el nombre viene de la principal característica de la etapa, la hinchazón del cuerpo por la concentración de gases liberados por la acción de las bacterias ligadas a la descomposición. Empieza a sentirse el fuerte olor a putrefacción y aparecen otros grupos de moscas, hormigas y también algunos escarabajos necrófagos.
+
+![Etapa hinchada.](foto-2.jpg){fig-alt="El lechón con el abdomen hinchado y la piel grisácea."}
+
+**Descomposición activa** (día 3): las larvas de insectos empiezan a penetrar en orificios, piel y otros tejidos, y así se liberan al ambiente grandes cantidades de gases y fluidos corporales, que atraen a más animales y aceleran el proceso de descomposición.
+
+![Etapa de descomposición activa.](foto-3.jpg){fig-alt="El lechón cubierto de moscas, con la piel rota y oscurecida."}
+
+**Descomposición avanzada** (día 5): en esta fase, buena parte de las vísceras ya fue devorada por los insectos y otros organismos presentes. Los huesos quedan expuestos poco a poco, el cuerpo pierde volumen y el fuerte olor empieza a disminuir, igual que la diversidad de insectos.
+
+![Etapa de descomposición avanzada.](foto-4.jpg){fig-alt="El lechón ya sin volumen, con larvas y pupas alrededor."}
+
+**Seca** (día 7): solo se encuentran piel, cartílago y hueso. Otros artrópodos y animales, como ciempiés, caracoles y milpiés, aprovechan la menor competencia para obtener recursos [@payne1965].
+
+![Etapa seca.](foto-5.jpg){fig-alt="Quedan piel seca, pelos y partes de los huesos."}
+
+**Restos**: es difícil determinar cuándo empieza la última fase, pero es muy probable que en dos semanas el cadáver ya esté en esta categoría. El olor es muy débil, pero ha impregnado bastante el suelo y las piedras cercanas. Ya no queda carne ni piel, solo huesos y pelo, y los animales presentes son los del ambiente, no los ligados al proceso de descomposición [@payne1965].
+
+![Etapa de restos.](foto-6.jpg){fig-alt="Huesos sueltos entre muchas pupas de mosca."}
+
+## Problemas comunes
+
+Otro desafío para los peritos es que la descomposición no siempre ocurre de forma homogénea en el cadáver, por lo que es importante evaluar con cuidado y usar distintas técnicas para reducir la imprecisión de la estimación. Las características de las distintas etapas son fundamentales para conocer en detalle el proceso de descomposición, entender cómo funciona y, en consecuencia, obtener información sobre la muerte de la persona. Cualquier otra variación pequeña puede alterar este proceso químico, como la ropa, el ambiente, el cambio de lugar del cuerpo, la biodiversidad local y, sobre todo, el acceso de los insectos [@campobasso2001]. Cuando los insectos no logran acceder al cuerpo, ocurre el proceso de momificación. Un ejemplo fue el caso del alemán Manfred Fritz Bajorat, que falleció dentro de su barco.^[[Mummified body of German man found in yacht adrift off Philippines](https://www.theguardian.com/world/2016/mar/01/mummified-body-of-german-man-found-in-yacht-adrift-off-philippines), The Guardian, 2016.] Como el barco estaba a la deriva, era imposible que los insectos llegaran al cuerpo, que se momificó.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensible: cuerpo momificado</summary>
+```
+
+![Cuerpo del alemán Manfred Fritz Bajorat encontrado en su barco a la deriva. Fuente: The Guardian](foto-7.jpg){fig-alt="Cuerpo momificado sentado e inclinado sobre la mesa de la cabina de un barco."}
+
+```{=html}
+</details>
+```
+
+## Los estudios de descomposición y la granja de cuerpos
+
+Los cerdos se utilizan mucho en los estudios de IPM porque su descomposición se parece a la de los humanos. Algunos artículos demuestran que esto puede variar entre animales y que, en algunos aspectos, las ovejas son más parecidas [@stokes2013]. Aunque es difícil conseguir cuerpos humanos, hay algunos institutos, como el centro de antropología forense de la Universidad de Tennessee, en Estados Unidos, que tienen una "granja de cuerpos" (en inglés, "body farm") [@perotti2009intro].^[[Beyond Decomposition: The use of 'body farms' in research](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/), Telltale Bones, 2016.] Estos institutos dependen de la donación de cuerpos de personas que llenan un formulario en vida, o de la donación de la familia tras el fallecimiento de un pariente. Así contribuyen a la ciencia forense, amplían la información sobre la descomposición en distintas condiciones y perfeccionan las técnicas para estimar el IPM.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensible: cuerpos humanos en estudio</summary>
+```
+
+![Estudios de descomposición en una granja de cuerpos.](foto-8.jpg){fig-alt="Cuerpos en descomposición bajo jaulas de metal en un césped, con una persona al fondo."}
+
+```{=html}
+</details>
+```

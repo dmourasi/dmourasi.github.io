@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <path fill="var(--ink)" d="M0 13H6V15H0ZM11 13H16V15H11Z"/>
+  <path fill="var(--ink)" d="M7 15V3C7 1.9 7.6 1.4 8.5 1.4S10 1.9 10 3V8.2C11.2 8.2 11.7 7.8 11.7 6.8V5.6C11.7 4.7 12.2 4.2 12.9 4.2S14.1 4.7 14.1 5.6V7C14.1 9.4 12.7 10.4 10 10.4V15Z"/>
+  <circle fill="var(--sun)" cx="3.3" cy="4.6" r="2.4"/>
+</svg>

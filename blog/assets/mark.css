@@ -1,0 +1,22 @@
+/* celular estreito: o menu encolhe para caber com o idioma, a leitura confortável e o modo escuro */
+@media (max-width: 389px) {
+  #quarto-header { --text-note: .72rem; --text-meta: .82rem; }
+  #quarto-header .navbar .navbar-nav { gap: .35rem; }
+  #quarto-header .navbar .nav-link { font-size: var(--text-note); }
+  #quarto-header .navbar .nav-item:first-child .nav-link { font-size: var(--text-meta); }
+}
+@media (max-width: 374px) { #quarto-header .navbar > .navbar-container { padding-inline: .8rem !important; } }
+@media (max-width: 340px) { #quarto-header .navbar .navbar-nav { gap: .2rem; } #quarto-header .lang-switch { margin-right: 0; } }
+
+/* Rodapé: o chão da marca, em pincel, com o mandacaru no vão. As formas são máscaras; a cor vem dos tokens. */
+.nav-footer { --plant: calc(100% - var(--edge) - 4.5rem); position: relative; }
+.nav-footer::before, .nav-footer::after { content: ""; position: absolute; }
+.nav-footer::before {
+  inset: -4px 0 auto; height: 8px; background: var(--ink);
+  mask: url("horizon.svg") 0 0 / 100% 100% no-repeat, linear-gradient(to right, black calc(var(--plant) - 15px), transparent 0 calc(var(--plant) + 15px), black 0);
+  mask-composite: intersect;
+}
+.nav-footer::after {
+  left: calc(var(--plant) - 11px); bottom: calc(100% - 4px); width: 46px; height: 98px; background: var(--leaf);
+  mask: url("mandacaru.svg") 0 0 / 100% 100% no-repeat;
+}

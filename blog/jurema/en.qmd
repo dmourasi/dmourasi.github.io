@@ -1,0 +1,94 @@
+---
+title: "Caatinga, the white forest"
+description: "The Caatinga and the jurema-preta, the tree at the foot of this blog: the dry season, the return of the green, the wealth of species and the culture of those who live with them."
+image: seasons.png
+image-alt: "The same tree four times: bare, in flower, under the first rain and in full leaf."
+title-block-banner: true
+toc: false
+lang: en
+bibliography: ../references.bib
+csl: ../ieee.csl
+template-partials:
+  - ../_templates/title-block.html
+---
+
+In the Northeast of Brazil, the Caatinga is a tropical dry forest, rich in biodiversity and culture. It is also one of the least studied [@bragagnolo2017] and least valued environments in the country. In the popular imagination it often appears, wrongly, as an arid desert.
+
+In fact, it is the most populated dry forest in the world: 28.6 million people lived in it in 2010 [@melo2017]. It gives them firewood, fruit, medicine, timber and fodder for their animals [@albuquerque2017]. Even so, 63.3% of the area had already been modified by human activity by that year [@silvabarbosa2017], and only 1.13% was under strict protection in 2017 [@fonseca2017]. Those who see the dry forest as dead land do not miss it when it disappears.
+
+The visual identity of this blog was chosen as a way to share the richness of the Caatinga and of those who live with it.
+
+## The white forest
+
+The name comes from Tupi and means “white forest”, perhaps from the sight of a sea of leafless trees [@silva2017]. It is the largest continuous area of tropical dry forest in the Americas [@queiroz2017] and covers about a tenth of Brazil.
+
+## The time of water
+
+The heat changes little through the year. Water is what marks time: most of the rain falls in three consecutive months, and in some places plants go without water for 7 to 10 months a year [@silva2017]. So leaves are small, branches have thorns and cacti store water. Most trees drop their leaves in the dry season and sprout again when the rain begins [@queiroz2017].
+
+::: {.drawing}
+![](caatingas.png){.only-light fig-alt="Three landscapes at the same scale: tall trees whose crowns touch, scattered shrubs, and low sparse bushes with a rider on horseback."}
+![](caatingas-dark.png){.only-dark fig-alt="Three landscapes at the same scale: tall trees whose crowns touch, scattered shrubs, and low sparse bushes with a rider on horseback."}
+:::
+
+There is also more than one Caatinga. There are tall forests with closed crowns, scattered shrubs, and low, sparse bushes [@sa2024]. The three drawings are at the same scale.
+
+## Jurema
+
+The jurema-preta (*Mimosa tenuiflora*) is a prickly tree of the Brazilian semi-arid. It reaches about 7 m, branches from low on the trunk and has an open crown, and its small white flowers grow in spikes [@carvalho2010]. The name jurema means “succulent thorn”, according to the same source. In some areas of the Caatinga that were altered again and again, it is almost the only species present.
+
+::: {.drawing}
+![](seasons.png){.only-light fig-alt="The same tree four times: bare in front of an orange sun, with flower spikes in faded orange, under the first rain with pale green young leaves, and in full dark green leaf."}
+![](seasons-dark.png){.only-dark fig-alt="The same tree four times: bare in front of an orange sun, with flower spikes in faded orange, under the first rain with pale green young leaves, and in full dark green leaf."}
+:::
+
+From left to right: dry season, in flower, first rain and full leaf. The real flower is white; here it takes the orange of the sun, faded, which is the color of this blog. The drawings follow four field visits to Santa Teresinha, in the state of Paraíba, by Azevêdo et al. [@azevedo2014]. In August 2008, in the dry season, the trees had 30% green leaves; in April, at the end of the rains, 100%. The following August, with 20% of their leaves, they were in flower.
+
+The same paper gives August to November as the usual flowering period. The jurema is out of step with its neighbors: Caatinga plants usually grow, flower and fruit in the wet season [@silva2017].
+
+It also resprouts after cutting, and survives better when cut in the dry season than in the rains [@albuquerque2017].
+
+The jurema is also sacred. Indigenous peoples of the Northeast use it to prepare a ritual drink for the Toré ceremony, and the plant entered Afro-Brazilian religions [@souza2008].
+
+The jurema-preta is the tree at the foot of every page of this blog, and the month decides which drawing appears. Four visits to one place do not make a calendar for the whole region, so the months between them are my estimate.
+
+## Mandacaru and other cacti
+
+The jurema gets through the dry season with few leaves; the cactus, with stored water. The best known is perhaps the mandacaru (*Cereus jamacaru*) [@bragagnolo2017], a spiny column that can reach 12 m. Its white flowers, more than 20 cm long, open at night and are visited by large moths. Mass flowering tends to come as the dry season ends and the first rains begin [@albuquerquelima2023]. Perhaps that is why it is said to announce the rain.
+
+::: {.drawing}
+![](mandacaru.png){.only-light fig-alt="Mandacaru cactus at night, with white flowers open along its columns, the moon behind and an orange moth in front of one of the flowers."}
+![](mandacaru-dark.png){.only-dark fig-alt="Mandacaru cactus at night, with white flowers open along its columns, the moon behind and an orange moth in front of one of the flowers."}
+:::
+
+The flowers are larger than in real scale, so that they can be seen in the drawing.
+
+The mandacaru has plenty of company, and about half of the cacti of the Caatinga exist only there [@queiroz2017]. When pasture runs out, the mandacaru and the xique-xique feed the animals. The low, round friar's crown goes into cakes and biscuits [@bragagnolo2017]. One of its relatives, *Melocactus ernestii*, has the help of a lizard, which pollinates the flowers, eats the fruit and spreads the seeds [@leal2017].
+
+## When it rains
+
+The green comes back fast. Euclides da Cunha described it in *Os Sertões*, his 1902 book about the backlands [@cunha1902]:
+
+> And on returning from the crossing the traveler, astonished, no longer sees the desert. Over the ground, carpeted with amaryllis, the tropical flora rises again in triumph.
+
+The desert that many people imagine is only the forest in the dry season. A little further on, Euclides sums it up: “And the sertão is a paradise...”. Both passages were translated from the Portuguese for this page.
+
+## A forest full of life
+
+So far 3,150 species of flowering plants, 548 of birds, 183 of mammals, 98 of amphibians and 79 of lizards have been cataloged in the Caatinga, and the count is still growing [@tabarelli2017]. Almost a quarter of those plants exist nowhere else in the world [@queiroz2017].
+
+Some of this life is tiny. More than 100 species of trees and shrubs depend on ants to spread their seeds: the ant carries the seed to its nest, eats the part it wants and leaves the rest, which can sprout there [@leal2017].
+
+## Living with the Caatinga
+
+The culture of the sertão, the dry backlands, was born from the meeting of Indigenous, African and Portuguese peoples, and from the way they all adapted to this land [@bragagnolo2017]. That history was violent: cattle ranching advanced with a long war against the Indigenous peoples who had lived there for thousands of years [@silva2017].
+
+The forest shows up in almost everything that came after:
+
+- **In clothing.** A leather jacket, hat and trousers protect the vaqueiro, the cowhand of the sertão, from the thorns [@bragagnolo2017].
+- **In food.** Sun-dried beef, goat, cassava and umbu, a native fruit. The umbu tree is often left standing even where other trees are cut [@albuquerque2017]. Euclides called it the “sacred tree of the sertão” [@cunha1902].
+- **In faith.** The jurema is sacred in the Toré and in Afro-Brazilian religions [@souza2008]. The friar's crown cactus, kept in a pot, is said to protect against evil spirits [@bragagnolo2017].
+- **In reading the weather.** The rain prophets watch the ants, the nest of the ovenbird, the wind and the flower of the mandacaru cactus to tell whether the year will be good. Every January they gather in Quixadá, in the state of Ceará [@marques2025].
+- **In music and verse.** The baião of Luiz Gonzaga and the cordel booklets tell of life in the sertão [@bragagnolo2017]. In *O xote das meninas*, by Gonzaga and Zé Dantas, the mandacaru that blooms in the drought announces that rain is coming.
+
+As a biologist from the Northeast of Brazil, I have a part to play in showing why this environment matters.

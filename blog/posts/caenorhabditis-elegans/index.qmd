@@ -1,0 +1,66 @@
+---
+title: "Qual o animal mais compreendido pela Ciência?"
+description: "Não é o rato nem o camundongo. É um verme de vida livre, do mesmo filo das lombrigas."
+title-en: "Which animal does science understand best?"
+description-en: "Not the rat, nor the mouse. It is a free-living worm from the same phylum as intestinal roundworms."
+title-es: "¿Qué animal comprende mejor la ciencia?"
+description-es: "No es la rata ni el ratón. Es un gusano de vida libre, del mismo filo que las lombrices intestinales."
+title-ja: "科学が最もよく理解している動物は？"
+description-ja: "ラットでもマウスでもありません。回虫と同じ門に属し、自由生活をする線虫です。"
+translation: en.html
+date: 2025-05-23
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um verme ondulado com uma fileira de ovos alaranjados no corpo, o rastro que ele deixa e três ovos já postos."
+image-alt-en: "Ink drawing of a wavy worm with a row of orange eggs in its body, the trail it leaves and three eggs already laid."
+image-alt-es: "Dibujo en tinta de un gusano ondulado con una hilera de huevos anaranjados en el cuerpo, el rastro que deja y tres huevos ya puestos."
+image-alt-ja: "体内にオレンジ色の卵が一列に並ぶ、波打つ線虫の墨絵。進んだ跡と、産み落とされた三つの卵。"
+lang: pt
+toc-title: "Neste texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [pesquisadores-homicidio, acarologia-forense]
+---
+
+Se essa pergunta passou pela sua cabeça, provavelmente deve ter imaginado que a resposta da mesma seria o rato (*Rattus norvegicus*) ou o camundongo (*Mus musculus*), que são extremamente utilizados em experimentos de fisiologia e testes de medicamentos. Porém, o animal mais bem estudado não é muito bem conhecido pela população, ou pelo menos o seu grupo não tem uma fama muito boa, os nematoides.
+
+![*Caenorhabditis elegans*](foto-1.jpg){fig-alt="Verme fino e curvo, em tons de cinza, visto ao microscópio."}
+
+Caso não se lembre das aulas de biologia, esse é um filo que é popularmente conhecido pelas lombrigas. Sim, aqueles vermes de barriga que quase todo mundo teve quando era criança. Não precisa ficar confuso e se perguntar o motivo de parasitas de intestino terem esse título porque o pensamento não é bem esse. Na verdade, esse mérito vai para o nematoide *Caenorhabditis elegans*, que apesar de estar no mesmo filo das lombrigas, são animais de vida livre e um dos mais importantes organismos modelo [@corsi2015].
+
+## Mas por que um nematoide se tornou um organismo modelo?
+
+O filo Nematoda possui uma diversidade impressionante de espécies e com diferentes aspectos da sua biologia. Principalmente, por terem vermes de vida livre, parasitas de animais e também de plantas, muitas vezes extremamente adaptados a um ambiente específico. Apesar da espécie *Ascaris suum* ser um modelo de estudo para estudos médicos, não é um bom modelo para estudos mais gerais.
+
+A história do *C. elegans* na ciência começou através de Sydney Brenner, em torno de 1962. Brenner era um sul-africano com doutorado na Universidade de Oxford e trabalhava junto com Francis Crick no Medical Research Council Laboratory of Molecular Biology em Cambridge. Eles acreditavam que era necessário ter um crescimento de estudos em desenvolvimento celular e sistema nervoso. Apesar disso, a maioria dos pesquisadores não apoiava e afirmava que fugia muito do foco do laboratório. Brenner insistiu em sua ideia e submeteu uma proposta em outubro de 1963 e foi aceita.
+
+![*Caenorhabditis elegans* com proteína verde fluorescente (GFP)](foto-2.jpg){fig-alt="O mesmo verme em verde brilhante sobre fundo preto."}
+
+Nessa proposta, ele descrevia o nematoide *Caenorhabditis briggsae* como um possível potencial de estudo para desenvolvimento de processos multicelulares. Tardiamente, foi mudado para *C. elegans* [@corsi2015]. Sua justificativa era de que os estudos de genética molecular foram bem-sucedidos porque organismos como bactérias ou vírus eram extremamente simples. Porém são limitados por terem quase nenhum (ou reduzido) desenvolvimento celular, por isso era mais adequado usar um organismo multicelular, com o ciclo de vida curto e fácil manuseio e cultivo em laboratório. Assim poderia se estudar poucas células, linhagens e fenótipos.
+
+O seu primeiro trabalho com *C. elegans* foi publicado em 1974 (The Genetics of *Caenorhabditis elegans*) [@brenner1974]. Isso atraiu diversos estudantes a trabalharem com Brenner e depois voltarem aos seus laboratórios e formarem seus próprios estudantes, elevando o número de pesquisadores e publicações com *C. elegans*. Em 1988 aconteceu a primeira conferência *C. elegans* com 75 cientistas, discutindo o futuro das pesquisas utilizando o nematoide como modelo. Hoje este evento é bienal e já conta com mais de 2 mil participantes.
+
+![Esquema simples da linhagem do desenvolvimento embrionário celular de *C. elegans*](foto-3.png){fig-alt="Árvore que parte do zigoto e se divide em linhagens: hipoderme, neurônio, músculo, intestino e linhagem germinativa."}
+
+Inicialmente o foco de estudos com *C. elegans* era no desenvolvimento nervoso, mas agora também é utilizado em outros campos como morfologia, genética, biologia experimental, entre outros. Seus estudos foram tão importantes que diversas pessoas já foram premiadas com o Nobel, como Sydney Brenner, Howard Robert Horvitz e John Sulston em 2002 (Fisiologia e Medicina) pelos trabalhos de desenvolvimento genético de órgãos e apoptose (morte celular programada), os trabalhos foram tão minuciosos que todas as células embrionárias foram mapeadas [@sulston1983]. Andrew Fire e Craig Cameron Mello em 2006 (Fisiologia e Medicina) pela descoberta do mecanismo de RNAi (RNA de interferência) e em 2008 por Martin Chalfie (Química) pelo trabalho com a proteína verde fluorescente (GFP) [@corsi2015]. Em 2024, Victor Ambros e Gary Ruvkun receberam o prêmio de Fisiologia ou Medicina pela descoberta do microRNA, feita em estudos com o mesmo verme [@nobel2024].
+
+Além de todos esses importantes trabalhos que facilitam mais estudos, o *C. elegans* basicamente é um organismo muito simples pelo seu curto ciclo de vida, fácil manuseio, cultivo em altas densidades e pode ser armazenado em nitrogênio líquido. Por isso as propriedades desse verme são muito atrativas para pesquisadores e para professores em suas aulas de biologia e química [@corsi2015].
+
+## Importância em outras áreas
+
+Os nematoides, apesar de microscópicos, são fundamentais para o equilíbrio dos ecossistemas. Sua diversidade funcional os posiciona em múltiplos níveis tróficos, atuando como reguladores da cadeia alimentar do solo e facilitadores da ciclagem de nutrientes. Ao se alimentarem de microrganismos como bactérias e fungos, liberam nutrientes essenciais como nitrogênio e fósforo, promovendo a fertilidade e produtividade dos solos. Além disso, sua sensibilidade a fatores ambientais os torna excelentes bioindicadores da saúde do solo [@neher2001], permitindo avaliar impactos de poluentes, mudanças climáticas e práticas agrícolas.
+
+Na agricultura, no entanto, certos nematoides fitoparasitas representam uma ameaça crítica, causando prejuízos bilionários à produção global, inclusive no Brasil. Espécies como *Meloidogyne spp.*, *Pratylenchus spp.* e *Heterodera glycines* [@jones2013] causam galhas, lesões e comprometimento do sistema radicular, dificultando a absorção de nutrientes e favorecendo infecções secundárias. Seu manejo demanda estratégias integradas — químicas, biológicas, culturais e varietais — que priorizem a convivência com populações abaixo do limiar de dano econômico, em vez da erradicação.
+
+No campo da saúde pública, os nematoides parasitas humanos são responsáveis por doenças tropicais negligenciadas [@hotez2008], como ancilostomíase, ascaridíase, estrongiloidíase, oncocercose e filariose linfática. Essas infecções afetam milhões de pessoas em contextos de vulnerabilidade social, causando anemia, desnutrição, cegueira e elefantíase. O controle eficaz dessas enfermidades requer investimentos em saneamento básico, educação sanitária, controle de vetores e programas de administração em massa de medicamentos (MDA), sempre integrando medidas sociais, ambientais e farmacológicas.
+
+Assim, os nematoides evidenciam a necessidade de uma abordagem científica transversal.  A pesquisa em nematologia, abrangendo desde a biologia molecular e a ecologia de populações até o desenvolvimento de novas estratégias de controle (biológico, químico, cultural, vacinal e de saneamento), é um pilar insubstituível para mitigar os impactos negativos e, ao mesmo tempo, aproveitar o potencial dos nematoides benéficos. A colaboração interdisciplinar – envolvendo agronomia, medicina, ecologia, biotecnologia e outras áreas – é essencial para enfrentar esses desafios complexos e um conhecimento científico profundo.
+
+## Mais informações
+
+Wood, W.B. 1988. The Nematode Caenorhabditis elegans. Cold Spring Harbor Laboratory Press.
+
+[http://www.wormbase.org/](http://www.wormbase.org/)
+
+[http://www.wormbook.org/](http://www.wormbook.org/)
+
+[http://wormclassroom.org/](http://wormclassroom.org/)

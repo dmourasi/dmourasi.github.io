@@ -1,0 +1,22 @@
+---
+pagetitle: "Blog | Daniel Moura"
+description: "Notas de um biólogo sobre ciência, tecnologia e produtividade."
+lang: pt
+image: assets/card.png
+image-alt: "Desenho em tinta de uma serra com um sol alaranjado atrás, um mandacaru e um pequeno vaqueiro."
+page-layout: custom
+home: true
+body-classes: home
+template-partials:
+  - _templates/title-block.html
+listing:
+  id: posts
+  contents: "posts/*/index.qmd"
+  template: _templates/posts.ejs.md
+  sort: "date desc"
+  fields: [title, description, title-en, description-en, title-es, description-es, title-ja, description-ja, translation, date, reading-time, image, image-alt, image-alt-en, image-alt-es, image-alt-ja, ink, art, art-note]
+  feed: true
+---
+
+::: {#posts}
+:::

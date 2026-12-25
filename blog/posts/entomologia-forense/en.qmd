@@ -1,0 +1,76 @@
+---
+title: "Forensic entomology"
+description: "How flies and beetles help estimate the time since death and tell what happened to a body."
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a sickle with three flies around it; the one on the blade is orange."
+lang: en
+related: [estagios-da-decomposicao, acarologia-forense]
+---
+
+## History of forensic entomology
+
+A man's body was found on a road in China. The investigator's first hypothesis was robbery followed by murder. But on a closer look at the scene, he noticed that all the valuables were still there and that the victim had ten wounds, and he suspected that the weapon had been a sickle. He then decided to find the widow and ask whether her late husband had any enemies, opening a new line of investigation. She answered: "My husband doesn't usually have enemies, only a man who asked to borrow money, but my husband refused. The man then said something to him, but nothing very serious."
+
+The investigator examined the victim's house and asked his assistant to collect every sickle from the families living nearby. In China at that time it was very common for families to own their own tools. The search was thorough, and anyone who tried to hide a sickle could be considered a suspect.
+
+Between 70 and 80 sickles were collected and laid on the ground. It did not take long for the first flies to land on one of them. It belonged to the man the widow had mentioned. The suspect was questioned and did not confess, but when confronted with the traces of blood on the sickle he fell to his knees and confessed.
+
+This happened in the 13th century and is the first case on record in which insects were used to solve an investigation [@benecke2001; @joseph2011]. It was published by Sung Tz'u in The Washing Away of Wrongs. Even so, the relationship between insects and corpses had already been well described by much older civilizations, such as Babylon, where flies appeared on cylinder seals, and Egypt, where they were used in amulets and maggots were mentioned in a papyrus found in the mouth of a mummy [@greenberg2002].
+
+![Excerpt from the book "The Washing Away of Wrongs", published by Sung Tz'u in China in the 13th century.](foto-1.png){fig-alt="Page printed in Chinese, with the text in columns."}
+
+Only in 1855 did Bergeret d'Arbois use insects to estimate the [*postmortem* interval](https://universoracionalista.org/os-estagios-da-decomposicao-e-sua-importancia-na-forense/) (PMI) of a newborn baby's body. Although he was wrong about much of the development of the insects, his work was extremely innovative [@benecke2001]. The theoretical foundations were published in 1894 in the book "La faune des cadavres: application de l'entomologie à la médecine légale" by Jean Pierre Mégnin [@benecke2001; @perotti2009megnin], still one of the most important books on the subject. Even with Mégnin's work, forensic entomology was forgotten for some years, with few papers published until the 20th century, when manuals and specialized research groups appeared and the use of insects became routine in investigations [@benecke2001].
+
+## Applications of forensic entomology
+
+Forensic entomology is divided into three investigative areas: medicolegal, stored products and urban [@catts1992].
+
+- Homicide, torture, mass accidents, genocide and other cases involving violence against people belong to the **medicolegal** area. It is used mostly to determine the PMI, but insects can also reveal other information, such as the presence of drugs or poison, disturbance of the body, cause of death and the link between a suspect and the crime scene.
+- The **stored products** area deals with food or other products that must be kept in storage for some time, in any quantity. Insects indicate contamination and infestation, and the aim is to determine when it occurred or simply to control quality.
+- **Urban** forensic entomology deals with structures, goods and buildings. The most common cases are termite infestations, in which insects can determine the period of infestation and indicate who was responsible for the property at that time.
+
+Among all these applications, estimating the PMI is the most important for research and investigation.
+
+## The body and the insects
+
+Decomposition begins with autolysis, and the bacteria of the gastrointestinal tract start to destroy the soft tissue. As bacterial activity grows, various gases and liquids with volatile molecules are released and attract insects to the body. These gases and liquids are called apneumones and are generally carbon dioxide, methane, ammonia, sulfur dioxide, hydrogen and hydrogen sulfide [@joseph2011].
+
+Many different animals are found on a corpse [@payne1965], and not all of them are attracted by the apneumones; some come for the wealth of nutrients at the site. The animals are therefore classified into four groups: **necrophagous species**, which feed on the carcass; **predators and parasites**, which feed on the previous group; **omnivores**, which feed on the carcass and on other arthropods; and **adventitious or accidental species**, which use the carcass as part of their environment, for shelter or to look for food [@catts1992; @joseph2011]. Within this great richness of animals, two orders are of forensic interest: Diptera (flies) and Coleoptera (beetles).
+
+![Fly of the family Calliphoridae, one of the most common groups of necrophagous insects. Source: Karol Ox](foto-2.jpg){fig-alt="Metallic green fly with red eyes resting on a leaf."}
+
+Flies are usually the first to arrive. Those of the families Calliphoridae and Sarcophagidae may appear within minutes of death [@joseph2011; @payne1965], but this is not a rule: arrival and egg laying depend on access to the body [@catts1992] and on conditions such as temperature and cloud cover [@campobasso2001]. Their main interest is feeding and reproducing. The whole microenvironment affected by the body is called the cadaver decomposition island (CDI) and has a high availability of organic matter. The most abundant flies belong to the family Calliphoridae, followed by Sarcophagidae and Muscidae [@campobasso2001; @joseph2011].
+
+In general, flies go through three larval stages, then pupa and adult. Size and development time are influenced by temperature [@james2009; @megyesi2005], which can vary through the year and between regions. That is why studies need to be replicated in many different situations, to build a reference database. The first larval stage, or first instar, is a very delicate larva that feeds on liquid protein. Because it cannot penetrate the skin, it is very common to find large concentrations of larvae in orifices or wounds. The second instar begins after the first molt; these larvae are wider than the first and can produce protease, which helps them penetrate the skin. Larvae of the last instar are extremely robust and voracious, and eat a large amount of tissue faster than the earlier stages [@james2009]. After the larval stages comes the pupa: the insect stops feeding and goes through physiological changes in preparation for adulthood. In this last phase the flies are sexually mature and, thanks to their wings, can disperse widely.
+
+![Colonization of a snake carcass by dermestid beetles. Source: Mail Online](foto-3.jpg){fig-alt="Black beetles on the coiled skeleton of a snake."}
+
+When fly colonization of the body begins to decline, beetles get their chance, and they are easily found in advanced decomposition. They appear late because of competition with flies during the wetter phases of decomposition [@santos2014]. Among the many beetles, the families Dermestidae and Silphidae are the most important in forensics. Both occur in Brazil, but Silphidae are predominant in humid environments, so records from dry environments such as the Caatinga are rare [@santos2014].
+
+### How is the PMI estimated with insects?
+
+There are two ways to calculate the PMI through entomology [@james2009; @joseph2011]. The first is based on the development of fly larvae: the taxon must be identified, the instar or pupal stage determined and the result compared with existing data for that location (and temperature). This technique is used for a short PMI, when the body is found soon after death and is still in the first stages of decomposition. The second is for more advanced decomposition, when the expert must analyze the succession of colonization as different types of insects visit the body. With this second method, entomology becomes less precise.
+
+![Large concentration of larvae on a carcass. Source: the author](foto-4.jpg){fig-alt="Dense mass of pale larvae covering a carcass."}
+
+### Disturbance or movement of the body
+
+In some cases insects can offer signs that the body was disturbed or moved to a secondary location [@catts1992; @james2009]. An adult body is heavy, so the suspect will have some difficulty carrying or moving it and often ends up spreading biological material such as blood, skin, urine and even feces, which attract insects.
+
+It is also not rare for the suspect to leave the body and come back later. There may be several reasons for this visit: the killer may have been under the influence of drugs during the crime, may be seeking help or tools to remove the body, or may even be fantasizing about the murder. In the meantime flies may have begun to colonize the body, and since insects and eggs are hardly ever seen as evidence, they help the expert's work.
+
+If the body is disturbed or moved a short distance, insects leave traces as they disperse and create small clusters away from the body. The larvae or adults there can be used to calculate a "PMI" for that spot and compare it with that of the body. When the body is moved to a remote place, the insects can be compared because colonization, abundance or even species may differ between urban, rural and coastal areas [@catts1992]. In other situations, the body may decompose unevenly (because one part is buried and another is not), which creates different successions of larvae and adults at different points of the body.
+
+### Wounds
+
+Flies are attracted to lay their first eggs in wounds, because first-instar larvae cannot penetrate the skin [@james2009]. In an old case, a woman's death had been classified as undetermined or suicide. A forensic anthropologist examined the photos and identified a concentration of larvae on the victim's chest and the palms of the hands. The palms are rarely colonized, which suggested defensive wounds. The court ordered an exhumation and the case was reopened as a homicide [@james2009]. Colonization patterns can also help in cases of advanced decomposition, when wounds and the cause of death are hard to locate. In cases of abuse or neglect, insects can also be attracted to these wounds and feed on the dead tissue, so their presence, or even the development of the larvae, is evidence that can be used in this type of investigation [@catts1992; @james2009].
+
+### Presence of drugs or poison
+
+Larvae feed on the tissue of the body, so certain substances will affect their development and the colonization of the body in some way. In advanced decomposition, toxicology tests on the body can hardly provide valid information, but the insects can be analyzed and reveal the identity of the toxin. In another case, it was possible to identify the region the victim came from by the level of mercury in the body, measured in the larvae, because the area where the victim lived was polluted with it [@james2009]. Drugs can also affect the insects: cocaine and heroin speed up the development of the larvae [@catts1992], and malathion delays the colonization of the body [@joseph2011], giving clues for the toxicology analysis and the investigation. We must remember, however, that alcohol is present in the decomposition process itself, so it will hardly affect colonization by insects [@james2009].
+
+## Conclusion
+
+Entomology therefore has a fundamental use in investigations, from homicides to property disputes. Here we covered the most common examples in the work of a forensic expert. It is important, however, that the professional has good perception and creativity to relate the insects to the case at hand, since every situation is unique.

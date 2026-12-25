@@ -1,0 +1,133 @@
+---
+title: "How much daylight separates Recife and Sapporo?"
+description: "Latitude and a calendar are enough to work out the length of any day. Here is the calculation, for two cities on opposite sides of the equator."
+date: 2026-12-20
+image: card.png
+draft: true
+hero: daylight
+image-alt: "Day length over a year: nearly flat in Recife, swinging from about 9 to over 15 hours in Sapporo."
+art: daylight
+related: [pca-units, rarefaction]
+---
+
+::: {.sample-note}
+Sample post, written to test the design of the blog.
+:::
+
+```{r}
+#| include: false
+source("_R/theme_dmoura.R")
+source("_R/daylength.R")
+recife  <- -8.05
+sapporo <- 43.06
+hm <- function(h) { m <- round(h * 60); ifelse(m < 60, sprintf("%d minutes", m), sprintf("%d h %02d min", m %/% 60, m %% 60)) }
+rng <- function(lat) range(daylength(lat, 1:365))
+```
+
+::: {.lede}
+Any study that relates sleep, mood or physiology to light has to deal with a simple fact: the amount of daylight depends on where you are and when you measure. Two samples collected in the same month, in two cities, may have lived under very different skies.
+:::
+
+Recife sits 8 degrees south of the equator and Sapporo 43 degrees north. Over a year, the day in Recife varies by `r hm(diff(rng(recife)))`. In Sapporo it varies by `r hm(diff(rng(sapporo)))`.
+
+## The geometry
+
+Day length depends on two angles: the latitude $\varphi$ and the solar declination $\delta$, which is how far north or south of the equator the sun stands on a given date.^[The declination moves between about 23.4° south in December and 23.4° north in June. That tilt is the whole reason seasons exist.] The number of hours between sunrise and sunset is
+
+$$
+D = 24 - \frac{24}{\pi}\,\arccos\!\left(\frac{\sin p + \sin\varphi\,\sin\delta}{\cos\varphi\,\cos\delta}\right)
+$$ {#eq-day}
+
+where $p$ is how far below the horizon the centre of the sun is when we call it sunset. Using $p = 0.8333°$ accounts for the radius of the solar disc and for refraction in the atmosphere. This form, with an approximation for $\delta$, is one of the models compared by Forsythe and colleagues [@forsythe1995].
+
+## In R
+
+@eq-day takes four lines:
+
+```{r}
+#| eval: false
+daylength <- function(lat, doy) {
+  rad  <- pi / 180
+  decl <- asin(0.39795 * cos(0.2163108 +
+            2 * atan(0.9671396 * tan(0.00860 * (doy - 186)))))
+  x <- (sin(0.8333 * rad) + sin(lat * rad) * sin(decl)) /
+       (cos(lat * rad) * cos(decl))
+  24 - (24 / pi) * acos(pmin(pmax(x, -1), 1))
+}
+```
+
+The `pmin` and `pmax` calls keep the function defined inside the polar circles, where the sun may not rise or set at all.
+
+## A year in both cities
+
+::: {#fig-year}
+```{r}
+#| label: year
+#| echo: false
+d <- rbind(data.frame(city = "Recife", doy = 1:365, h = daylength(recife, 1:365)),
+           data.frame(city = "Sapporo", doy = 1:365, h = daylength(sapporo, 1:365)))
+year_plot <- function(mode) {
+  k <- dmoura_cols(mode)
+  ggplot(d, aes(doy, h, colour = city)) +
+    geom_line(linewidth = 1.1) +
+    annotate("text", x = 172, y = 15.8, label = "Sapporo", colour = k$ink, family = dmoura_font(), size = 4.6) +
+    annotate("text", x = 172, y = 11.2, label = "Recife", colour = k$sun_text, family = dmoura_font(), size = 4.6) +
+    scale_colour_manual(values = c(Recife = k$sun, Sapporo = k$ink), guide = "none") +
+    scale_x_continuous(breaks = c(15, 105, 196, 288), labels = c("Jan", "Apr", "Jul", "Oct"), expand = c(0, 0)) +
+    scale_y_continuous(breaks = seq(8, 16, 2), limits = c(8, 16)) +
+    labs(x = NULL, y = "Hours of daylight") +
+    theme_dmoura(mode) + theme(panel.grid.major.x = element_blank())
+}
+fig_dmoura(year_plot, "Line chart. Recife stays close to 12 hours all year. Sapporo rises from about 9 hours in December to over 15 hours in June.", ratio = 0.55)
+```
+
+Day length through the year at the latitudes of Recife (8.05° S) and Sapporo (43.06° N).
+:::
+
+The curves in @fig-year cross twice, close to the equinoxes, when every latitude gets roughly 12 hours. The largest gaps are at the solstices:
+
+```{r}
+#| label: tbl-solstice
+#| echo: false
+#| tbl-cap: "Day length at the solstices."
+s <- c("June 21" = 172, "December 21" = 355)
+knitr::kable(data.frame(Date = names(s), Recife = hm(daylength(recife, s)), Sapporo = hm(daylength(sapporo, s)), row.names = NULL))
+```
+
+## Every latitude at once
+
+The two cities are two horizontal slices of a larger map. @fig-atlas gives the day length for every latitude outside the polar circles and every day of the year.
+
+::: {#fig-atlas .column-page-right}
+```{r}
+#| label: atlas
+#| echo: false
+atlas <- expand.grid(doy = seq(1, 365, 2), lat = seq(-60, 60, 0.5))
+atlas$h <- daylength(atlas$lat, atlas$doy)
+atlas_plot <- function(mode) {
+  k <- dmoura_cols(mode)
+  pale <- dmoura_cols("light")
+  cities <- data.frame(lat = c(recife, sapporo), name = c("Recife", "Sapporo"))
+  ggplot(atlas, aes(doy, lat)) +
+    geom_raster(aes(fill = h), interpolate = TRUE) +
+    geom_contour(aes(z = h), breaks = seq(6, 18, 0.5), colour = pale$ink, linewidth = 0.15, alpha = 0.5) +
+    geom_contour(aes(z = h), breaks = seq(6, 18, 2), colour = pale$ink, linewidth = 0.5) +
+    geom_hline(data = cities, aes(yintercept = lat), colour = pale$paper, linewidth = 0.7) +
+    geom_text(data = cities, aes(x = 6, y = lat + 3, label = name), colour = pale$paper, family = dmoura_font(), size = 4.6, hjust = 0) +
+    scale_fill_dmoura_seq("light", reverse = TRUE, breaks = seq(6, 18, 3), labels = function(x) paste(x, "h")) +
+    scale_x_continuous(breaks = c(15, 105, 196, 288), labels = c("Jan", "Apr", "Jul", "Oct"), expand = c(0, 0)) +
+    scale_y_continuous(breaks = seq(-60, 60, 30), labels = c("60° S", "30° S", "Equator", "30° N", "60° N"), expand = c(0, 0)) +
+    labs(x = NULL, y = NULL, fill = NULL) +
+    theme_dmoura(mode) + theme(panel.grid = element_blank())
+}
+fig_dmoura(atlas_plot, "Map of day length by date and latitude. Contours are flat near the equator and close into ovals at high latitudes around the solstices.", width = "page", ratio = 0.51, narrow_ratio = 1.1)
+```
+
+Day length by date and latitude. Thick lines are two hours apart, thin lines half an hour. Near the equator the year is almost uniform; towards the poles the seasons take over.
+:::
+
+## What this means for a study design
+
+If a study compares people in the two cities in March, daylight is nearly the same for both. In June or December, any difference between the groups is mixed with several hours of light. Recording the date and the place of each measurement costs nothing, and it lets you put day length in the model as a covariate later.
+
+Day length is not light exposure, though. Clouds, windows, work hours and habits decide how much of that light reaches a person. The calculation gives the ceiling, not the dose.

@@ -1,0 +1,92 @@
+---
+title: "Os estágios da decomposição e a sua importância na Forense"
+description: "As seis etapas descritas por Payne em 1965 e por que elas importam para estimar o intervalo pós-morte."
+title-en: "The stages of decomposition and why they matter in forensics"
+description-en: "The six stages Payne described in 1965, and how they help estimate the postmortem interval."
+title-es: "Las etapas de la descomposición y su importancia en la ciencia forense"
+description-es: "Las seis etapas descritas por Payne en 1965 y por qué importan para estimar el intervalo post mortem."
+title-ja: "死体分解の段階と法科学における重要性"
+description-ja: "1965年にペインが示した六つの段階と、それが死後経過時間の推定に重要な理由。"
+translation: en.html
+date: 2024-10-19
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de uma caveira de boi no chão, com capim em volta e um sol alaranjado entre os chifres."
+image-alt-en: "Ink drawing of an ox skull on the ground with grass around it and an orange sun between the horns."
+image-alt-es: "Dibujo en tinta de una calavera de buey en el suelo, con hierba alrededor y un sol anaranjado entre los cuernos."
+image-alt-ja: "地面に置かれた牛の頭骨の墨絵。まわりに草、角の間にオレンジ色の太陽。"
+lang: pt
+toc-title: "Neste texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [entomologia-forense, corpo-no-cimento]
+---
+
+## A tafonomia
+
+Sempre que os peritos forenses (CSI) encontram um corpo, seja em caso de homicídio ou suicídio, é importante que o tempo de decomposição seja avaliado. Com isso é possível fazer a estimativa do intervalo de morte, ou seja, quanto tempo se passou entre a morte do indivíduo até o corpo ser encontrado. A ciência que estuda e descreve os processos envolvidos na decomposição de cadáveres é chamada de Tafonomia, originada do grego taphos (enterro ou sepultura) e nomos (leis), traduzindo literalmente pode ser interpretado como as leis do enterro [@james2009]. Os maiores especialistas em tafonomia geralmente não são os CSI, mas sim arqueólogos, paleontólogos e antropólogos.
+
+Quando se investiga um corpo, as mais diversas “evidências físicas” precisam ser categorizadas em três intervalos: Antemortem, Perimortem e Postmortem.
+
+- **Antemortem** — refere-se ao intervalo de fatos que aconteceram antes da morte da vítima, muitas vezes não sendo relacionada com o caso, pois pode se tratar de experiências de vida. São característicos pela cicatrização da pele ou dos ossos, pois tiveram tempo de se regenerar.
+- **Perimortem** — refere-se ao intervalo e a fatos que aconteceram durante a morte ou próximos a ela. Diferente das injúrias antemortem, aqui não existiu um tempo de cicatrização.
+- **Postmortem** — Não existe uma barreira exata que determine quando termina o intervalo perimortem e quando começa o postmortem, sendo um desafio muito grande para os especialistas. Mas os processos de decomposição podem indicar a transição [@james2009].
+
+É preciso ter em mente que estes períodos são artificiais e utilizados por convenção para categorizar evidências e injúrias. A tafonomia tem como prioridade estudar e descrever os processos que ocorrem no intervalo postmortem (IPM ou PMI do inglês Postmortem interval), sendo os do perimortem estudados por patologistas forenses.
+
+A decomposição do corpo possui diversas variáveis, sendo as principais a temperatura e o acesso de insetos no cadáver [@campobasso2001; @megyesi2005]. Por isso, o IPM pode variar nas mais diferentes localidades, principalmente quando se trata de regiões temperadas e polares, onde as taxas de decomposição podem ficar próximas a zero, pois o corpo é congelado. Portanto, é importante validar a estimação do IPM nos mais diversos lugares do mundo.
+
+## Os estágios da decomposição
+
+Apesar de não ser um estudo recente, a tafonomia ainda não possui um padrão universal para os estágios de decomposição. Porém iremos abordar um dos padrões mais utilizados por pesquisadores e por CSI, descrito por Payne [@payne1965], que o dividiu em seis etapas utilizando porcos em uma temperatura média de 26,1 °C do solo. (Por questão de qualidade as imagens são do site do [Museu Australiano](http://australianmuseum.net.au/)).
+
+**Fresco** (dia 0) — estágio inicial, basicamente nenhuma característica forte da decomposição é visível [@payne1965]. Aqui é exatamente onde se encontra a dificuldade de dividir o intervalo perimortem com o postmortem. O cheiro ainda é o presente no animal (ou pessoa) quando vivo. Depois de um tempo (minutos ou horas, varia de acordo com a localidade), podem chegar as primeiras moscas, como as da família Sarcophagidae (muito utilizada na Entomologia Forense).
+
+![Estágio fresco.](foto-1.jpg){fig-alt="Leitão morto deitado de lado, com a pele rosada e intacta."}
+
+**Inchado** (dia 1) — o nome é dado pela principal característica do estágio, o inchamento do corpo devido à concentração de gases liberados pela ação de bactérias ligadas à decomposição. O cheiro forte de putrefação começa a estar presente, assim como outros grupos de moscas, formigas e também alguns besouros necrófagos.
+
+![Estágio inchado.](foto-2.jpg){fig-alt="O leitão com o abdome inchado e a pele acinzentada."}
+
+**Decomposição ativa** (dia 3) — as larvas de insetos começam a penetrar em orifícios, pele e outros tecidos, assim os gases e fluidos corpóreos são liberados em grande quantidade no ambiente, atraindo ainda mais outros animais e acelerando o processo de decomposição.
+
+![Estágio de decomposição ativa.](foto-3.jpg){fig-alt="O leitão coberto de moscas, com a pele rompida e escurecida."}
+
+**Decomposição avançada** (dia 5) — Nessa fase, boa parte das vísceras foi devorada pelos insetos e outros organismos presentes. Os ossos são expostos pouco a pouco, o corpo perde volume e o forte cheiro começa a diminuir, assim como a diversidade de insetos.
+
+![Estágio de decomposição avançada.](foto-4.jpg){fig-alt="O leitão já sem volume, com larvas e pupas em volta."}
+
+**Seco** (dia 7) — Somente pele, cartilagem e osso são encontrados. Outros artrópodes aproveitam a diminuição da competição para obter recursos, como centopeias, caracóis, milipedes, entre outros [@payne1965].
+
+![Estágio seco.](foto-5.jpg){fig-alt="Restam pele seca, pelos e partes dos ossos."}
+
+**Restos mortais** — É difícil determinar quando inicia a última fase, porém é bem provável que dentro de duas semanas a carcaça já esteja nessa categoria. O cheiro é bem fraco, porém bastante impregnado no solo e em pedras próximas. Toda a carne e pele já não se encontram presentes, somente ossos e cabelo e os animais presentes são do ambiente, e não ligados ao processo de decomposição [@payne1965].
+
+![Estágio restos.](foto-6.jpg){fig-alt="Ossos soltos entre muitas pupas de mosca."}
+
+## Problemas comuns
+
+Outro desafio para os peritos é que nem sempre a decomposição ocorre de forma homogênea no cadáver, sendo importante avaliar com cuidado e utilizar as diferentes técnicas para diminuir a imprecisão da estimativa. As características dos diferentes estágios são fundamentais para o conhecimento detalhado do processo de decomposição, entendendo como é o funcionamento e por consequência oferecendo diversas informações sobre a morte do indivíduo. Qualquer outra variação pequena pode alterar este processo químico, como roupas, ambiente, mudança de local do corpo, biodiversidade local e principalmente o acesso dos insetos [@campobasso2001]. Quando os insetos não conseguem acessar o corpo, acontece o processo de mumificação. Um exemplo foi o caso do alemão Manfred Fritz Bajorat, que faleceu dentro do barco.^[[Mummified body of German man found in yacht adrift off Philippines](https://www.theguardian.com/world/2016/mar/01/mummified-body-of-german-man-found-in-yacht-adrift-off-philippines), The Guardian, 2016.] Como o barco estava à deriva, seria impossível os insetos chegarem ao seu corpo, e ele mumificou.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensível: corpo mumificado</summary>
+```
+
+![Corpo do alemão Manfred Fritz Bajorat encontrado no seu barco à deriva. Fonte: The Guardian](foto-7.jpg){fig-alt="Corpo mumificado sentado e debruçado sobre a mesa da cabine de um barco."}
+
+```{=html}
+</details>
+```
+
+## Estudos de decomposição e a fazenda de corpos
+
+Os porcos são bastante utilizados para estudos de IPM, devido à sua semelhança de decomposição com os humanos. Alguns artigos demonstram que isso pode variar entre animais, e que em alguns aspectos ovelhas são mais semelhantes [@stokes2013]. Apesar de corpos humanos serem difíceis de conseguir, existem alguns institutos como o centro de antropologia forense da Universidade do Tennessee, nos EUA, que possuem uma “fazenda de corpos” (do inglês “body farm”) [@perotti2009intro].^[[Beyond Decomposition: The use of ‘body farms’ in research](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/), Telltale Bones, 2016.] Esses institutos vivem com a doação de corpos de pessoas que preenchem um formulário quando vivas ou com a doação da família após o falecimento do parente, contribuindo com a forense, aumentando as informações sobre a decomposição em diferentes fatores e aperfeiçoando as técnicas de estimar o IPM.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensível: corpos humanos em estudo</summary>
+```
+
+![Estudos de decomposição em uma Fazenda de corpos.](foto-8.jpg){fig-alt="Corpos em decomposição sob gaiolas de metal em um gramado, com uma pessoa ao fundo."}
+
+```{=html}
+</details>
+```

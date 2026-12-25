@@ -1,0 +1,78 @@
+---
+title: "Entomología forense"
+description: "Cómo moscas y escarabajos ayudan a estimar el tiempo transcurrido desde la muerte y a contar lo que le ocurrió a un cuerpo."
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de una hoz con tres moscas cerca; la que se posó en la hoja es anaranjada."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [estagios-da-decomposicao, acarologia-forense]
+---
+
+## Historia de la entomología forense
+
+El cuerpo de un hombre fue encontrado en un camino de China. La hipótesis inicial del investigador era un robo seguido de muerte. Sin embargo, al evaluar la escena con más claridad, notó que todas las pertenencias de valor seguían en el lugar y que la víctima había sufrido diez heridas, y sospechó que el arma utilizada había sido una hoz. Entonces decidió buscar a la viuda y preguntarle si su marido recién fallecido tenía algún enemigo, y así abrió una nueva línea de investigación. Ella respondió: "Mi marido no solía tener enemigos, solo un hombre que le pidió dinero prestado, pero mi marido se negó. Entonces el hombre le dijo algo, pero nada muy serio."
+
+El investigador examinó la casa de la víctima y pidió a su ayudante que recogiera todas las hoces de las familias cercanas a la residencia. En aquella época, en China era muy común que las familias tuvieran sus propias herramientas. La búsqueda fue minuciosa, y quien intentara esconder la hoz podía ser considerado sospechoso.
+
+Se recogieron entre 70 y 80 hoces y se colocaron todas en el suelo. No pasó mucho tiempo hasta que las primeras moscas empezaron a posarse en una de ellas. El arma pertenecía al hombre que la viuda había mencionado. El sospechoso fue interrogado y no confesó el crimen, pero cuando lo confrontaron con los rastros de sangre en la hoz, confesó de rodillas.
+
+Este caso ocurrió en el siglo XIII y es el primer registro de la historia en el que se usaron insectos para resolver una investigación [@benecke2001; @joseph2011]. Lo publicó Sung Tz'u en The Washing Away of Wrongs (El lavado de los errores, traducción libre). A pesar de eso, la relación entre insectos y cadáveres ya estaba bien descrita por otras civilizaciones muy antiguas, como Babilonia, donde las moscas aparecían en sellos cilíndricos, y Egipto, donde se usaban en amuletos y donde las larvas se mencionaban en un papiro encontrado en la boca de una momia [@greenberg2002].
+
+![Fragmento del libro "The Washing Away of Wrongs", publicado por Sung Tz'u en el siglo XIII en China.](foto-1.png){fig-alt="Página impresa en chino, con el texto en columnas."}
+
+Solo en 1855 Bergeret d'Arbois utilizó los insectos para estimar el [intervalo *post mortem*](https://universoracionalista.org/os-estagios-da-decomposicao-e-sua-importancia-na-forense/) (IPM) en el cuerpo de un bebé recién nacido. Aunque asumió de forma equivocada buena parte de la información sobre el desarrollo de los insectos, su trabajo fue extremadamente innovador [@benecke2001]. Los fundamentos teóricos se publicaron en el libro "La faune des cadavres: application de l'entomologie à la médecine légale", de 1894, de Jean Pierre Mégnin [@benecke2001; @perotti2009megnin], que sigue siendo uno de los libros más importantes sobre el tema. Incluso con el trabajo de Mégnin, la entomología forense quedó olvidada durante algunos años, con pocos trabajos publicados hasta el siglo XX, cuando la aparición de manuales y grupos de investigación especializados convirtió el uso de los insectos en rutina en las investigaciones [@benecke2001].
+
+## Las aplicaciones de la entomología forense
+
+La entomología forense se divide en tres subáreas de investigación: médico-legal, de productos almacenados y urbana [@catts1992].
+
+- Los homicidios, la tortura, los accidentes masivos, los genocidios y otros casos que implican algún tipo de violencia contra las personas son asuntos de la subárea **médico-legal**. Suele utilizarse sobre todo para determinar el IPM, pero los insectos también pueden revelar otra información, como la presencia de drogas o veneno, perturbaciones del cadáver, la causa de la muerte y la relación del sospechoso con la escena del crimen.
+- La aplicación en **productos almacenados** se da en alimentos u otros productos que deben guardarse durante un tiempo determinado, sea cual sea su duración: indica contaminación e infestaciones e intenta determinar cuándo ocurrieron, o simplemente sirve para el control de calidad.
+- La entomología forense **urbana** se relaciona con estructuras, bienes e inmuebles. Los casos más comunes son las infestaciones de termitas: los insectos permiten determinar el período de infestación e indicar quién era responsable del inmueble en ese momento.
+
+Dentro de esta gama de aplicaciones de la entomología forense, la estimación del IPM es la de mayor importancia para la investigación científica y criminal.
+
+## El cadáver y los insectos
+
+La descomposición comienza con el proceso de autólisis, y las bacterias del sistema gastrointestinal empiezan a destruir el tejido blando. Con el aumento de la actividad bacteriana se liberan diversos gases y líquidos de moléculas volátiles que atraen a los insectos hasta el cadáver. Estos gases y líquidos se llaman apneumonas y suelen ser dióxido de carbono, metano, amoníaco, dióxido de azufre, hidrógeno y sulfuro de hidrógeno [@joseph2011].
+
+A pesar de la gran diversidad de animales que se encuentra en el cadáver [@payne1965], no todos son atraídos por las apneumonas: algunos llegan por la riqueza de nutrientes del lugar. Por eso los animales se clasifican en cuatro grupos: **especies necrófagas**, que se alimentan del cadáver; **depredadores y parásitos**, que se alimentan del grupo anterior; **omnívoros**, que se alimentan del cadáver y de otros artrópodos; y **adventicias o accidentales**, que aprovechan el cadáver como parte de su ambiente, ya sea para refugiarse o para buscar alimento [@catts1992; @joseph2011]. Dentro de esta gran riqueza de animales, dos órdenes tienen interés forense: los dípteros (moscas) y los coleópteros (escarabajos).
+
+![Mosca de la familia Calliphoridae, uno de los grupos más comunes entre los insectos necrófagos. Fuente: Karol Ox](foto-2.jpg){fig-alt="Mosca verde metálico de ojos rojos posada en una hoja."}
+
+Los dípteros suelen ser los primeros en llegar. Las moscas de las familias Calliphoridae y Sarcophagidae pueden aparecer pocos minutos después de la muerte [@joseph2011; @payne1965], pero eso no es una regla: la llegada y la puesta de huevos dependen del acceso al cuerpo [@catts1992] y de condiciones como la temperatura y la nubosidad [@campobasso2001]. El principal interés de las moscas es la alimentación y la reproducción, y todo ese microambiente afectado por el cadáver, con una elevada disponibilidad de materia orgánica, se llama isla de descomposición (CDI, por sus siglas en inglés). Los grupos de moscas más abundantes son los de la familia Calliphoridae, seguida de Sarcophagidae y Muscidae [@campobasso2001; @joseph2011].
+
+En general, las moscas tienen tres estadios de larva, además de pupa y adulto. El tamaño y el tiempo de desarrollo dependen de la temperatura [@james2009; @megyesi2005], que puede variar a lo largo del año y entre regiones. Por eso es importante que haya réplicas en las más diversas situaciones y una base de datos como referencia. El primer estadio, o primer ínstar, es una larva muy sensible que se alimenta de proteína líquida. Como es incapaz de penetrar la piel, es muy común que haya una gran concentración de larvas en orificios o heridas. El segundo ínstar comienza tras la primera muda; las larvas son más anchas que las primeras y capaces de producir proteasa, que facilita la penetración de la piel. Las larvas del último ínstar son extremadamente robustas y voraces, y se alimentan de una gran cantidad de tejido más rápido que en los estadios anteriores [@james2009]. Después de los estadios larvarios viene la pupa: el insecto deja de alimentarse y pasa por modificaciones fisiológicas, preparándose para la fase adulta. En esta última fase, las moscas ya tienen madurez sexual y una gran capacidad de dispersión gracias a las alas.
+
+![Colonización de escarabajos Dermestidae en el cadáver de una serpiente. Fuente: Mail Online](foto-3.jpg){fig-alt="Escarabajos negros sobre el esqueleto enrollado de una serpiente."}
+
+Cuando la colonización de moscas sobre el cadáver empieza a disminuir, surge la oportunidad para los escarabajos, que se encuentran con facilidad en la descomposición avanzada. Su aparición tardía se debe a la competencia con las moscas en los momentos más húmedos de la descomposición [@santos2014]. Dentro de la riqueza de los coleópteros, las familias Dermestidae y Silphidae son las de mayor importancia forense. En Brasil están presentes las dos, pero Silphidae predomina en ambientes húmedos y es un registro raro en ambientes secos como la Caatinga [@santos2014].
+
+### ¿Cómo se estima el IPM con insectos?
+
+Hay dos formas de calcular el IPM mediante la entomología [@james2009; @joseph2011]. La primera se basa en el desarrollo de las larvas de mosca: hay que identificar el taxón, determinar el ínstar o el estadio de pupa y comparar con los datos existentes de la localidad (y la temperatura). Esta técnica se utiliza para calcular un IPM corto, cuando la muerte ocurrió poco antes de encontrar el cadáver y el cuerpo todavía está en las primeras etapas de la descomposición. La segunda forma es para casos de descomposición más avanzada, en los que el perito debe analizar la dinámica de sucesión de la colonización, a medida que distintos tipos de insectos visitan el cuerpo. Con este último método, la entomología se vuelve más imprecisa.
+
+![Gran concentración de larvas en un cadáver. Fuente: el autor](foto-4.jpg){fig-alt="Masa densa de larvas claras que cubre un cadáver animal."}
+
+### Perturbación o movimiento del cuerpo
+
+En algunos casos, los insectos pueden ofrecer indicios de que el cuerpo fue perturbado o trasladado a un lugar secundario [@catts1992; @james2009]. El cuerpo de un adulto es pesado, por lo que el sospechoso tendrá cierta dificultad para cargarlo o moverlo y con frecuencia acaba esparciendo material biológico, como sangre, piel, orina e incluso heces, que atraerá insectos.
+
+Tampoco es raro que el sospechoso se vaya, deje el cuerpo y vuelva más tarde. Esta visita puede tener varias razones: que el asesino estuviera bajo la influencia de drogas durante el crimen, que busque ayuda o utensilios que faciliten retirar el cuerpo, o incluso que fantasee con el asesinato. En ese intervalo puede comenzar una colonización de moscas, y difícilmente se piensa en los insectos y los huevos como evidencia, lo que ayuda al trabajo del perito.
+
+Con la perturbación del cuerpo o un traslado corto, los insectos dejan rastros por su dispersión y forman pequeños focos de concentración fuera del cuerpo. Las larvas o los adultos se pueden usar para calcular un "IPM" de ese punto y compararlo con el del cuerpo. Cuando el cuerpo se traslada a un lugar remoto, los insectos se pueden comparar, porque la colonización, la abundancia e incluso las especies varían entre áreas urbanas, rurales o costeras [@catts1992]. También pueden darse otras situaciones por una descomposición desigual a lo largo del cuerpo (porque una parte está enterrada y la otra no), lo que crea distintas sucesiones de larvas y adultos en distintos puntos del cadáver.
+
+### Heridas
+
+Las moscas son atraídas para poner sus huevos primero en las heridas, pues las larvas del primer ínstar no son capaces de penetrar la piel [@james2009]. En un antiguo caso de una mujer, clasificado como indeterminado o suicidio, un antropólogo forense analizó las fotos e identificó una concentración de larvas en el tórax y en las palmas de las manos de la víctima. Las palmas rara vez son colonizadas, por lo que era un indicio de heridas de defensa. El tribunal decidió exhumar el cuerpo y el caso se reabrió como homicidio [@james2009]. Los patrones de colonización también pueden ayudar en casos de descomposición avanzada, en los que es difícil localizar las heridas y la causa de la muerte. En casos de abuso o abandono, los insectos también pueden ser atraídos y alimentarse de los tejidos muertos de esas heridas, de modo que su presencia, o incluso el desarrollo larvario, es evidencia que se puede utilizar en este tipo de investigación [@catts1992; @james2009].
+
+### Presencia de drogas o veneno
+
+Las larvas se alimentan del tejido del cuerpo, por lo que la presencia de ciertas sustancias influirá de alguna forma en el desarrollo y la colonización. En casos de descomposición avanzada, las pruebas toxicológicas difícilmente logran aportar información válida, pero el análisis se puede hacer en los insectos y revelar la identidad de la toxina. En otro caso fue posible identificar la región de la víctima por los niveles de mercurio del cuerpo, detectados en las larvas, ya que en la región donde vivía había contaminación por ese compuesto [@james2009]. Las drogas también pueden afectar a los insectos: la cocaína y la heroína aceleran el desarrollo de las larvas [@catts1992], y el malatión retrasa la colonización del cuerpo [@joseph2011], lo que ofrece pistas para el análisis toxicológico y la investigación. Sin embargo, debemos recordar que el alcohol es una sustancia presente en el proceso de descomposición, por lo que difícilmente afectará la colonización de los insectos [@james2009].
+
+## Conclusión
+
+Por lo tanto, la entomología tiene una aplicación fundamental en las investigaciones, ya sea en casos de homicidio o incluso en cuestiones inmobiliarias. Aquí abordamos los ejemplos más comunes en el trabajo de un perito. Sin embargo, es importante que el profesional tenga buena percepción y creatividad para relacionar los insectos con el caso analizado, ya que cada situación es única.

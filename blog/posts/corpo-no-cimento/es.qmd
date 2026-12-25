@@ -1,0 +1,80 @@
+---
+title: "Un cuerpo en el cemento: ¿qué dice la ciencia forense?"
+description: "Tres casos reales y un experimento muestran que el concreto esconde el cuerpo, pero también preserva la evidencia."
+date: 2024-11-19
+ink: true
+image: card.png
+image-alt: "Dibujo en tinta de un bloque de concreto agrietado con una huella dactilar anaranjada en la cara."
+lang: es
+toc-title: "En este texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [estagios-da-decomposicao, entomologia-forense]
+---
+
+Hace poco me sorprendió un video del programa **Cazadores de mitos** (*MythBusters*). Para quien no lo conoce, es un programa de entretenimiento que busca poner a prueba la veracidad de diversos mitos. Se emitió entre 2003 y 2018, con una pausa, casi siempre por Discovery Channel. Aunque tengo una opinión negativa sobre la calidad metodológica de algunos experimentos y conclusiones del programa, creo que tiene un papel educativo relevante, sobre todo al animar al público a cuestionar y poner a prueba sus creencias. Además es, sin duda, una fuente de entretenimiento.
+
+El video que me llamó la atención trataba de un experimento curioso: probar la eficacia de esconder un cuerpo dentro de una estructura de concreto, supuestamente para evitar que se descubra y contener los olores. Aunque el tema es bastante insólito, despertó mi curiosidad y me llevó a buscar estudios científicos y casos reales. Encontré artículos interesantes que exploran tanto experimentos como casos investigados en los que los sospechosos intentaron usar concreto para ocultar crímenes.
+
+En este texto presentaré algunos casos documentados y, a continuación, exploraré el proceso de descomposición de los cuerpos dentro del concreto.
+
+> **Advertencia**: el contenido es sensible y puede resultar perturbador para algunas personas.
+
+## Casos reales de cuerpos ocultos en concreto
+
+Aunque esconder un cuerpo en concreto parezca una estrategia eficaz, la práctica presenta varios problemas. Al principio, el concreto puede dificultar la localización del cadáver; sin embargo, también preserva el cuerpo y la evidencia, lo que puede perjudicar a los criminales. A continuación describo algunos casos ilustrativos.
+
+### Caso 1: El esqueleto bajo la acera en Los Ángeles
+
+En Los Ángeles, unos trabajadores encontraron el esqueleto de una persona dentro de la acera [@toms2008]. Los peritos tuvieron todo el cuidado al analizar los restos para obtener la mayor información posible, e incluso intentaron preservar la propia "tumba de cemento". Para ello usaron prácticas de excavación arqueológica y encontraron una fosa a por lo menos 50 centímetros de la superficie. Bajo la acera había una capa de tierra y después el concreto con el cuerpo boca arriba, con los brazos cruzados.
+
+Por la posición en que se preservó la ropa, fue posible describir cómo se vertió el cemento sobre el cuerpo, a la altura del tórax. Se usó un detector de metales para buscar minuciosamente posible evidencia, además de una búsqueda manual, que encontró una cajetilla de cigarrillos. La cajetilla estaba desgastada, pero aun así fue posible reconstruirla e identificar la marca, el color y otra información impresa. Eran cigarrillos Liggett & Myers Menthol Long, distribuidos como prueba de mercado de marzo de 1974 a marzo de 1975 [@toms2008]. Con esa información ya se pudo establecer el período en que se ocultó el cuerpo.
+
+El concreto también se analizó en detalle y se vio que tenía una textura fina. Entonces lo rellenaron con silicona para reconstruir la mano y el rostro de la víctima. El rostro reconstruido se llevó a un artista forense, que creó el retrato para los medios de comunicación, y la mano se usó para obtener las huellas dactilares. Ambos permitieron identificar a la víctima.
+
+![Modelo de silicona de la mano derecha de la víctima, hecho para obtener las huellas dactilares.](foto-1.jpg){fig-alt="Molde de una mano cerrada junto a una regla."}
+
+En la autopsia se encontraron en el cráneo más de 30 marcas de un instrumento punzocortante, lo que lleva a pensar que se usó un cuchillo, algo confirmado por la punta que se encontró en una radiografía. Esta evidencia confirma que la muerte fue un homicidio.
+
+El sospechoso identificado fue la persona dueña de la casa en 1974. Un vecino confirmó que esa misma persona había hecho la acera, y la víctima vivía con el acusado ese mismo año [@toms2008].
+
+![Cráneo de la víctima con marcas visibles, indicadas por las flechas, causadas por un objeto punzocortante.](foto-2.jpg){fig-alt="Lateral de un cráneo con flechas que señalan pequeñas perforaciones."}
+
+### Caso 2: La niña en el tambor de concreto
+
+El segundo caso fue el de una niña de 8 años [@toms2008]. El cuerpo se encontró gracias a la denuncia del tío de la víctima, que avisó a la policía de que lo habían puesto en un bote de basura lleno de concreto. Contenía unos 130 litros de cemento, y el bote, que pesaba unos 200 kg, estaba en la parte trasera de la casa de la tía de la víctima.
+
+Con un fluoroscopio, un equipo de rayos X, fue posible ver la posición del cuerpo, colocado cabeza abajo cuando el bote ya estaba parcialmente lleno de basura. El análisis con el equipo médico también permitió comprobar una fractura curada en la mano izquierda. El examen del cuerpo encontró además una hemorragia y un edema bajo el cuero cabelludo, algunas contusiones y hemorragias en el rostro, una perforación en la parte posterior de la cabeza, quemaduras de cigarrillo, laceraciones posteriores a la muerte (probablemente por el movimiento del cuerpo) y las palmas arrugadas por la exposición a un ambiente húmedo.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensible: víctima parcialmente expuesta en el concreto</summary>
+```
+
+![Cabeza de la víctima parcialmente expuesta al comenzar a retirar el cuerpo del concreto.](foto-3.jpg){fig-alt="Parte de la cabeza visible entre bloques rotos de concreto."}
+
+```{=html}
+</details>
+```
+
+A pesar de estas señales de tortura, la causa de la muerte se identificó mediante el examen toxicológico, que detectó niveles altos de etanol y desipramina (medicación para la depresión) en la sangre, en el hígado y también en el contenido estomacal. Además, el síndrome del niño maltratado y la asfixia se registraron como condiciones contribuyentes [@toms2008].
+
+La tía y el tío de la víctima admitieron que solían encerrar a la niña como castigo y que la encontraron muerta en el clóset, al parecer por una sobredosis de medicamentos y alcohol, y que por eso intentaron esconder el cuerpo.
+
+### Caso 3: La mujer en el bloque de concreto
+
+El tercer caso fue el de una mujer de 33 años encontrada en el sótano, dentro de un bloque de cemento que parecía un banco [@preuss2006]. El cuerpo, con cuatro meses de descomposición, fue localizado con la ayuda de un perro rastreador. La víctima se había mudado a la casa después de sufrir un derrame cerebral y quedó al cuidado de su exnovio y de la esposa actual de este. Sin embargo, las dos mujeres tenían conflictos frecuentes, y la esposa acabó matándola por asfixia en el dormitorio, algo que también le exigía su marido como prueba de amor para la relación. El cuerpo fue envuelto en film plástico y cinta adhesiva antes de ser cubierto con cemento.
+
+![Bloque de concreto usado para ocultar el cuerpo de la víctima, tras el asesinato cometido por el exnovio y su esposa actual.](foto-5.jpg){fig-alt="Bloque rectangular de concreto apoyado contra una pared de piedra."}
+
+## Estudios científicos sobre la descomposición en concreto
+
+Además de varios casos descritos por especialistas, también hay experimentos documentados que se realizaron para entender mejor cómo se descompone un cuerpo cuando se oculta dentro del cemento.
+
+Un estudio italiano sobre la descomposición de cadáveres de cerdos enterrados en cemento exploró las alteraciones macroscópicas y microscópicas de los tejidos [@gibelli2013]. El experimento usó cuatro cerdos que murieron por causas naturales, colocados en bloques de cemento y analizados después de 1, 2, 3 y 6 meses. Se eligieron lechones por su semejanza anatómica con los humanos y por su tamaño práctico para el experimento. La metodología incluyó análisis macroscópicos e histológicos de las alteraciones en los tejidos, y documentó fases de la descomposición como la putrefacción inicial, la momificación y la formación de adipocira (conocida por el proceso de saponificación).
+
+Los resultados macroscópicos indicaron que la descomposición en cemento comienza rápidamente, pero el cemento parece frenar el proceso a largo plazo. En el sexto mes se observó una preservación significativa de los tejidos por la formación de adipocira, sobre todo en áreas ricas en tejido adiposo. Los análisis histológicos demostraron que, incluso después de meses, algunas estructuras, como la dermis, seguían siendo identificables, lo que sugiere que el cemento retrasa las alteraciones histológicas en comparación con otros ambientes [@gibelli2013].
+
+Se destacó que el ambiente de cemento tiene propiedades únicas que influyen en la descomposición, como la preservación de los tejidos y la formación de adipocira. A diferencia de otros estudios, los resultados muestran que el cemento puede preservar patrones histológicos útiles para los análisis forenses incluso después de largos períodos [@gibelli2013]. Esto refuerza la importancia de hacer análisis histológicos, incluso en casos avanzados de descomposición.
+
+## Consideraciones finales
+
+Con base en los casos mostrados y en el experimento discutido, podemos ver que cubrir el cuerpo con cemento retrasa la descomposición y preserva varios detalles del cuerpo que son extremadamente útiles para la investigación y el análisis forense [@gibelli2013; @toms2008]. También es posible localizar el cuerpo mediante una investigación. Lógicamente, estos puntos pueden variar según la técnica empleada y la profundidad a la que se entierra el cuerpo, pero también varían en un cadáver enterrado en el suelo.

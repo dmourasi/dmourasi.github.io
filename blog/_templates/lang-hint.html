@@ -1,0 +1,25 @@
+<script>
+/* sugestão de idioma, abaixo do menu e escrita na língua que ela oferece: aparece se o idioma provável do leitor (data-likely, decidido no <head>) for outro e houver versão nele.
+   Fica aqui, e não em assets/lang.js, para entrar antes de a página ser pintada e não empurrar o texto. */
+(() => {
+  const root = document.documentElement, home = document.body.classList.contains("home"), likely = root.dataset.likely;
+  const words = {
+    pt: { name: "Idioma", blog: "Este blog também está em português.", text: "Este texto também está em português.", yes: "Ler em português", no: "Continuar assim" },
+    en: { name: "Language", blog: "This blog is also in English.", text: "This text is also in English.", yes: "Read in English", no: "Keep as is" },
+    es: { name: "Idioma", blog: "Este blog también está en español.", text: "Este texto también está en español.", yes: "Leer en español", no: "Seguir así" },
+    ja: { name: "言語", blog: "このブログは日本語でも読めます。", text: "この記事は日本語でも読めます。", yes: "日本語で読む", no: "このまま読む" },
+  }[likely];
+  const link = [...document.querySelectorAll(".translation a")].find((a) => a.lang === likely);
+  let asked = false; try { asked = !!localStorage.getItem("lang-asked"); } catch {}
+  if (!words || asked || likely === (home ? root.dataset.ui : root.lang.slice(0, 2)) || !(home || link)) return;
+  const make = (tag, set) => Object.assign(document.createElement(tag), set), keep = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+  const hint = make("aside", { className: "lang-hint wrap", lang: likely, ariaLabel: words.name });
+  /* original em outro site: vale o texto do próprio link */
+  const yes = make("a", { href: home ? "?lang=" + likely : link.href, textContent: home || link.origin === location.origin ? words.yes : link.textContent });
+  const no = make("button", { type: "button", textContent: words.no });
+  yes.addEventListener("click", () => keep("lang", likely));
+  no.addEventListener("click", () => { keep("lang-asked", "1"); hint.remove(); });
+  hint.append(make("p", { textContent: home ? words.blog : words.text }), yes, no);
+  document.querySelector("#quarto-header").after(hint);
+})();
+</script>

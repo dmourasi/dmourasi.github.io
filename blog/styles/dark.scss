@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+// Tokens do modo Night. Fonte única: o R lê estas linhas (_R/theme_dmoura.R)
+// e o JavaScript usa as variáveis CSS. Nenhum outro arquivo define cor.
+$paper: #15191a;
+$ink: #e4e6df;
+$ink-muted: #a3aba6;
+$concrete: #3e4443;
+$sun: #ee6a38;
+$sun-text: #ee6a38;
+$leaf: #a5d08c;
+// Dados sem ordem, até quatro grupos: só em gráfico, nunca na interface.
+$data-blue: #26a9f1;
+$data-ochre: #8a600a;
+$data-rose: #e274ab;
+$data-violet: #6d57af;

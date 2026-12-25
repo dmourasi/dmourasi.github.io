@@ -1,0 +1,61 @@
+# Base de implementações verificadas deste projeto (skill implementacoes-verificadas)
+
+- id: duracao_do_dia_cbm
+  metodo: Duração do dia por latitude e dia do ano (modelo CBM)
+  referencia:
+    bib: null
+    doi: 10.1016/0304-3800(94)00034-F
+  linguagem: R
+  pacote: geosphere
+  versao_min: 1.6.8
+  funcoes:
+    - nome: daylength
+      args: [lat, doy]
+  repo: https://github.com/cran/geosphere
+  armadilhas: []
+  usado_em: [blog/_R/daylength.R]
+  status: verificado
+  verificado_em: 2026-12-22
+  proveniencia: "Fórmula lida em cran/geosphere R/daylength.R, 2026-12-22; blog/_R/daylength.R reimplementa e é comparada numericamente ao pacote. DOI resolvido no CrossRef."
+  pendencias: []
+
+- id: pca_prcomp
+  metodo: Análise de componentes principais, com e sem padronização
+  referencia:
+    bib: null
+    doi: null
+  linguagem: R
+  pacote: stats
+  versao_min: 4.6.1
+  funcoes:
+    - nome: prcomp
+      args: [x, scale.]
+  repo: null
+  armadilhas: []
+  usado_em: [blog/_R/covers.R, blog/posts/pca-units/index.qmd]
+  status: verificado
+  verificado_em: 2026-12-22
+  proveniencia: "Função do R base; argumentos conferidos em 2026-12-22."
+  pendencias: ["DOI da referência clássica não levantado; o post não cita artigo."]
+
+- id: rarefacao_hurlbert
+  metodo: Rarefação da riqueza de espécies
+  referencia:
+    bib: null
+    doi: null
+  linguagem: R
+  pacote: vegan
+  versao_min: 2.7.5
+  funcoes:
+    - nome: rarefy
+      args: [x, sample]
+    - nome: rarecurve
+      args: [x, step, tidy]
+    - nome: specnumber
+  repo: https://github.com/vegandevs/vegan
+  armadilhas: []
+  usado_em: [blog/_R/covers.R, blog/posts/rarefaction/index.qmd]
+  status: verificado
+  verificado_em: 2026-12-22
+  proveniencia: "Argumentos conferidos no pacote instalado em 2026-12-22."
+  pendencias: ["DOI da referência clássica não levantado; o post não cita artigo."]

@@ -26,3 +26,7 @@ dist-ssr
 
 # dados pessoais (CPF, RG etc.) — nunca publicar
 lattes.xml
+
+# ferramentas locais, nunca versionar
+.claude/
+graphify-out/

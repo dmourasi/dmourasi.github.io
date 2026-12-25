@@ -1,0 +1,90 @@
+---
+title: "Corpo morto no cimento: O que diz a ciência forense?"
+description: "Três casos reais e um experimento mostram que o concreto esconde o corpo, mas também preserva as evidências."
+title-en: "A body in concrete: what does forensic science say?"
+description-en: "Three real cases and one experiment show that concrete hides the body but also preserves the evidence."
+title-es: "Un cuerpo en el cemento: ¿qué dice la ciencia forense?"
+description-es: "Tres casos reales y un experimento muestran que el concreto esconde el cuerpo, pero también preserva la evidencia."
+title-ja: "セメントの中の遺体：法科学は何を語るか"
+description-ja: "三つの実際の事件と一つの実験は、コンクリートが遺体を隠すだけでなく、証拠も保存することを示しています。"
+translation: en.html
+date: 2024-11-19
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um bloco de concreto rachado com uma impressão digital alaranjada na face."
+image-alt-en: "Ink drawing of a cracked concrete block with an orange fingerprint on its face."
+image-alt-es: "Dibujo en tinta de un bloque de concreto agrietado con una huella dactilar anaranjada en la cara."
+image-alt-ja: "ひび割れたコンクリートの塊の墨絵。表面にオレンジ色の指紋。"
+lang: pt
+toc-title: "Neste texto"
+date-format: "D [de] MMMM [de] YYYY"
+related: [estagios-da-decomposicao, entomologia-forense]
+---
+
+Recentemente, fui surpreendido por um vídeo do programa **Caçadores de Mitos** (*MythBusters*). Para quem não conhece, é um programa de entretenimento que busca testar a veracidade de diversos mitos. Foi exibido entre 2003 e 2018, com um intervalo, quase sempre pelo Discovery Channel. Apesar de eu ter uma opinião negativa sobre a qualidade metodológica de alguns experimentos e conclusões do programa, acredito que ele tenha um papel educativo relevante, especialmente ao incentivar o público a questionar e testar suas crenças. Além disso, é, sem dúvida, uma fonte de entretenimento.
+
+O vídeo que me chamou a atenção tratava de um experimento curioso: testar a eficácia de esconder um corpo dentro de uma estrutura de concreto, supostamente para evitar sua descoberta e inibir odores. Embora o tema seja bastante inusitado, ele despertou minha curiosidade, levando-me a buscar estudos científicos e casos reais sobre o assunto. Encontrei artigos interessantes que exploram tanto experimentos quanto casos investigados em que suspeitos tentaram utilizar concreto para ocultar crimes.
+
+Neste texto, apresentarei alguns casos documentados e, em seguida, explorarei o processo de decomposição de corpos dentro do concreto.
+
+> **Alerta**: o conteúdo é sensível e pode ser perturbador para algumas pessoas.
+
+## Casos reais de corpos ocultados em concreto
+
+Embora esconder um corpo em concreto pareça uma estratégia eficaz para ocultação, essa prática apresenta diversas problemáticas. Inicialmente, o concreto pode dificultar a localização do cadáver; no entanto, ele também preserva o corpo e as evidências, o que pode ser desvantajoso para os criminosos. A seguir, descrevo alguns casos ilustrativos.
+
+### Caso 1: O esqueleto sob a calçada em Los Angeles
+
+Em Los Angeles, trabalhadores encontraram um esqueleto de uma pessoa dentro da calçada [@toms2008]. Os peritos tiveram todo o cuidado para fazer a análise desse resto mortal para obter o máximo de informações possíveis, inclusive tentar preservar a própria “cova de cimento”. Para isso usaram práticas de escavação arqueológicas encontrando assim uma cova que estava a pelo menos 50 centímetros da superfície. Abaixo da calçada tinha uma camada de terra e em seguida o concreto com o corpo em decúbito dorsal com os braços cruzados.
+
+Pela posição que as roupas foram preservadas, foi possível descrever como foi o despejo de cimento sobre o corpo, que foi realizado no seu tórax. Um detector de metal foi utilizado para fazer uma análise minuciosa de potenciais evidências, assim como a análise manual, que encontrou uma carteira de cigarro. Esta carteira de cigarro estava desgastada, mas ainda assim foi possível fazer a sua reconstrução e identificar informações como a marca, a cor e outros conteúdos informativos. O cigarro era um Liggett & Myers Menthol Long, distribuído como um teste de marketing de março de 1974 até março de 1975 [@toms2008]. Com essa informação já foi possível ver o período em que o corpo foi ocultado.
+
+O concreto também foi analisado detalhadamente e visto que possuía uma textura fina. Então preencheram esse concreto com silicone para reconstruir a mão e o rosto da vítima. O rosto reconstruído foi conduzido a um artista forense para criar o retrato falado que seria levado para mídia e a mão foi utilizada para obter as impressões digitais. Ambas tiveram sucesso na identificação da vítima.
+
+![Modelo de silicone da mão direita da vítima, produzido para obtenção de impressões digitais.](foto-1.jpg){fig-alt="Molde de uma mão fechada ao lado de uma régua."}
+
+Na autópsia do corpo, em seu crânio foram encontradas mais de 30 marcas de instrumento perfurocortante, o que induz a entender que uma faca foi utilizada, confirmada pela sua ponta que foi encontrada através de uma radiografia. Essas evidências confirmam que a causa da morte foi um homicídio.
+
+O suspeito identificado foi o dono da casa no período de 1974, o seu vizinho confirma que o mesmo foi quem havia feito a calçada e que a vítima morava com o acusado nesse mesmo ano [@toms2008].
+
+![Crânio da vítima com marcas visíveis, indicadas pela seta, causadas por um objeto perfurocortante.](foto-2.jpg){fig-alt="Lateral de um crânio com setas apontando pequenas perfurações."}
+
+### Caso 2: A criança no tambor de concreto
+
+O segundo caso foi de uma criança de 8 anos do sexo feminino [@toms2008]. O corpo foi encontrado graças à denúncia do tio da vítima, que avisou à polícia que o corpo foi colocado em uma lata de lixo preenchida com concreto. Tinha em torno de 130 litros de cimento com a lata pesando em torno de 200 kg no fundo da residência da tia da vítima.
+
+Utilizando um fluoroscópico, um equipamento de raio X, foi possível ver a posição do corpo, colocado de cabeça para baixo quando a lata já estava parcialmente cheia de lixo. Com a análise do equipamento médico também foi possível verificar uma fratura curada na mão esquerda. A análise do corpo também encontrou uma hemorragia e um edema abaixo do couro cabeludo, algumas contusões e hemorragias no rosto, uma perfuração na parte de trás da cabeça, queimaduras de cigarro, lacerações após a morte (provavelmente devido à movimentação do corpo) e as palmas enrugadas devido à exposição em ambiente úmido.
+
+```{=html}
+<details class="sensitive"><summary>Foto sensível: vítima parcialmente exposta no concreto</summary>
+```
+
+![Cabeça da vítima parcialmente exposta durante o início da remoção do corpo do concreto.](foto-3.jpg){fig-alt="Parte da cabeça visível entre blocos quebrados de concreto."}
+
+```{=html}
+</details>
+```
+
+Apesar dessas características de tortura, a causa da morte foi identificada pelo exame toxicológico, que identificou altos níveis de etanol e desipramina (medicação para depressão) no sangue, no fígado e também no seu conteúdo estomacal. Além disso, a síndrome da criança maltratada e a asfixia foram listadas como condições contribuintes [@toms2008].
+
+A tia e o tio da vítima admitiram que tinham o hábito de confinar a criança como método de castigo e que encontraram ela morta no closet, aparentemente morta por overdose de remédio e álcool e por isso tentaram esconder o corpo.
+
+### Caso 3: A mulher no bloco de concreto
+
+O terceiro caso foi o de uma mulher de 33 anos encontrada dentro do porão, em um bloco de cimento que parecia um banco [@preuss2006]. O corpo de quatro meses de decomposição foi localizado com a ajuda de um cão farejador. A vítima passou a morar na casa após sofrer um derrame e ficou sob os cuidados do ex-namorado e da sua atual esposa. Porém as duas mulheres tinham conflitos frequentes, onde a esposa acabou matando-a por sufocamento no quarto, uma exigência também de seu marido como prova de amor para o relacionamento. O corpo foi enrolado em filme plástico e fita adesiva antes de ser cimentado.
+
+![Bloco de concreto utilizado para ocultar o corpo da vítima, após o assassinato cometido pelo ex-namorado e sua atual esposa.](foto-5.jpg){fig-alt="Bloco retangular de concreto encostado em uma parede de pedra."}
+
+## Estudos científicos sobre decomposição em concreto
+
+Além de diversos casos reportados por especialistas, também existe a documentação de experimentos realizados para se entender melhor como é a decomposição do corpo nesses casos em que eles são ocultados dentro do cimento.
+
+Um estudo italiano sobre a decomposição de carcaças de porcos enterrados em cimento foi realizado para explorar alterações macroscópicas e microscópicas de tecidos [@gibelli2013]. O experimento utilizou quatro porcos que morreram de causas naturais, os quais foram colocados em blocos de cimento e analisados após períodos de 1, 2, 3 e 6 meses. A escolha de leitões se deu por sua semelhança anatômica com humanos e pelo tamanho prático para o experimento. A metodologia incluiu análises macroscópicas e histológicas das alterações nos tecidos, documentando as fases de decomposição como putrefação inicial, mumificação e formação de adipocera (conhecida pelo processo de saponificação).
+
+Os resultados macroscópicos indicaram que a decomposição em cimento inicia-se rapidamente, mas o cimento parece desacelerar o processo em longo prazo. No sexto mês, foi observada uma preservação significativa de tecidos através da formação de adipocera, especialmente em áreas ricas em tecido adiposo. As análises histológicas demonstraram que, mesmo após meses, algumas estruturas, como a derme, permaneciam identificáveis, o que sugere que o cimento retarda as alterações histológicas em comparação a outros ambientes [@gibelli2013].
+
+Foi destacado que o ambiente de cimento tem propriedades únicas que influenciam a decomposição, como a preservação dos tecidos e a formação de adipocera. Em contraste com outros estudos, os resultados mostram que o cimento pode preservar padrões histológicos que são úteis para análises forenses mesmo após longos períodos [@gibelli2013]. Isso reforça a importância de realizar análises histológicas, mesmo em casos avançados de decomposição.
+
+## Considerações finais
+
+Com base nos casos demonstrados e no experimento discutido, podemos ver que cimentar o corpo leva a retardar a decomposição e a preservar diversos detalhes do corpo extremamente úteis para a investigação e análise forense [@gibelli2013; @toms2008]. Bem como também é possível identificar a localização do corpo mediante uma investigação. Logicamente, esses pontos podem variar de acordo com a técnica empregada e a profundidade na qual o corpo é enterrado, mas esses pontos também irão variar mesmo em um cadáver enterrado em solo.

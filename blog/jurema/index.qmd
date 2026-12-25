@@ -1,0 +1,94 @@
+---
+title: "Caatinga, a mata branca"
+description: "A Caatinga e a jurema-preta, a árvore no rodapé deste blog: a seca, a volta do verde, a riqueza de espécies e a cultura de quem vive com elas."
+image: seasons.png
+image-alt: "A mesma árvore quatro vezes: sem folhas, em flor, sob a primeira chuva e com a copa cheia."
+title-block-banner: true
+toc: false
+lang: pt
+bibliography: ../references.bib
+csl: ../ieee.csl
+template-partials:
+  - ../_templates/title-block.html
+---
+
+No Nordeste brasileiro, a Caatinga é uma floresta tropical seca, rica em biodiversidade e cultura. É também um dos ambientes menos estudados [@bragagnolo2017] e menos valorizados do Brasil. No imaginário popular, ela costuma aparecer, erroneamente, como um deserto árido.
+
+Na verdade, ela é a floresta seca mais povoada do mundo: 28,6 milhões de pessoas viviam nela em 2010 [@melo2017]. Dela vêm lenha, frutas, remédios, madeira e pasto para os animais [@albuquerque2017]. Mesmo assim, 63,3% da área já tinha sido modificada pela ação humana até aquele ano [@silvabarbosa2017], e só 1,13% estava em unidades de proteção integral em 2017 [@fonseca2017]. Quem vê a mata seca como terra morta não sente falta quando ela some.
+
+A escolha da identidade visual deste blog é uma forma de divulgar a riqueza da Caatinga e de quem vive com ela.
+
+## A mata branca
+
+O nome vem do tupi e quer dizer “mata branca”, talvez pela vista de um mar de árvores sem folhas [@silva2017]. É a maior área contínua de floresta tropical seca das Américas [@queiroz2017] e ocupa cerca de um décimo do Brasil.
+
+## O tempo da água
+
+O calor muda pouco ao longo do ano. O que marca o tempo é a água: a maior parte da chuva cai em três meses seguidos, e há lugares em que falta água para as plantas de 7 a 10 meses por ano [@silva2017]. Por isso as folhas são pequenas, os galhos têm espinhos e os cactos guardam água. A maioria das árvores solta as folhas na seca e brota de novo quando começa a chover [@queiroz2017].
+
+::: {.drawing}
+![](caatingas.png){.only-light fig-alt="Três paisagens na mesma escala: árvores altas com as copas se tocando, arbustos espalhados, e arbustos baixos e ralos com um vaqueiro a cavalo."}
+![](caatingas-dark.png){.only-dark fig-alt="Três paisagens na mesma escala: árvores altas com as copas se tocando, arbustos espalhados, e arbustos baixos e ralos com um vaqueiro a cavalo."}
+:::
+
+A Caatinga também não é uma só. Há matas altas de copas fechadas, arbustos espalhados e moitas baixas e ralas [@sa2024]. Os três desenhos estão na mesma escala.
+
+## Jurema
+
+A jurema-preta (*Mimosa tenuiflora*) é uma árvore espinhosa do semiárido brasileiro. Chega a cerca de 7 m, ramifica desde baixo no tronco e tem a copa aberta, e suas flores pequenas e brancas crescem em espigas [@carvalho2010]. O nome jurema quer dizer “espinho suculento”, segundo a mesma fonte. Em algumas áreas da Caatinga alteradas repetidas vezes, é quase a única espécie presente.
+
+::: {.drawing}
+![](seasons.png){.only-light fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores em laranja desbotado, sob a primeira chuva com folhas novas em verde claro, e com a copa cheia em verde escuro."}
+![](seasons-dark.png){.only-dark fig-alt="A mesma árvore quatro vezes: sem folhas diante de um sol alaranjado, com espigas de flores em laranja desbotado, sob a primeira chuva com folhas novas em verde claro, e com a copa cheia em verde escuro."}
+:::
+
+Da esquerda para a direita: seca, em flor, primeira chuva e copa cheia. A flor de verdade é branca; aqui ela leva o laranja do sol, desbotado, que é a cor deste blog. Os desenhos seguem quatro visitas de campo a Santa Teresinha, na Paraíba, feitas por Azevêdo et al. [@azevedo2014]. Em agosto de 2008, na seca, as árvores tinham 30% de folhas verdes; em abril, no fim das chuvas, 100%. No agosto seguinte, com 20% das folhas, estavam em flor.
+
+O mesmo artigo dá agosto a novembro como o período normal de floração. A jurema foge do costume: em geral, as plantas da Caatinga crescem, florescem e dão frutos na estação chuvosa [@silva2017].
+
+Ela também rebrota depois do corte, e sobrevive mais quando é cortada na seca do que na chuva [@albuquerque2017].
+
+A jurema também é sagrada. Povos indígenas do Nordeste preparam com ela uma bebida ritual, usada no Toré, e a planta entrou em cultos afro-brasileiros [@souza2008].
+
+É a jurema-preta que aparece no rodapé de cada página deste blog, e o mês decide qual desenho entra. Quatro visitas a um só lugar não fazem um calendário para a região inteira, então os meses entre elas são estimativa minha.
+
+## Mandacaru e outros cactos
+
+A jurema atravessa a seca com poucas folhas; o cacto, com água guardada. O mais conhecido deles talvez seja o mandacaru (*Cereus jamacaru*) [@bragagnolo2017], uma coluna de espinhos que pode chegar a 12 m. Suas flores brancas, com mais de 20 cm, abrem à noite e são visitadas por mariposas grandes. A floração em massa costuma vir na passagem do fim da seca para as primeiras chuvas [@albuquerquelima2023]. Talvez venha daí a fama de anunciar a chuva.
+
+::: {.drawing}
+![](mandacaru.png){.only-light fig-alt="Mandacaru à noite, com flores brancas abertas nas colunas, a lua ao fundo e uma mariposa alaranjada diante de uma das flores."}
+![](mandacaru-dark.png){.only-dark fig-alt="Mandacaru à noite, com flores brancas abertas nas colunas, a lua ao fundo e uma mariposa alaranjada diante de uma das flores."}
+:::
+
+As flores estão maiores do que na escala real, para aparecerem no desenho.
+
+Ele tem muita companhia, e cerca de metade dos cactos da Caatinga só existe ali [@queiroz2017]. Quando falta pasto, o mandacaru e o xique-xique alimentam os animais. A coroa-de-frade, baixa e redonda, vira bolo e biscoito [@bragagnolo2017]. Uma de suas parentes, *Melocactus ernestii*, conta com um lagarto: ele poliniza as flores, come os frutos e espalha as sementes [@leal2017].
+
+## Quando chove
+
+A volta do verde é rápida. Euclides da Cunha a descreveu em *Os Sertões*, de 1902 [@cunha1902]:
+
+> E ao tornar da travessia o viajante, pasmo, não vê mais o deserto. Sobre o solo, que as amarílis atapetam, ressurge triunfalmente a flora tropical.
+
+O deserto que muita gente imagina é só a mata na seca. Pouco adiante, Euclides resume: “E o sertão é um paraíso...”.
+
+## Uma mata cheia de vida
+
+Já foram catalogadas na Caatinga 3.150 espécies de plantas com flores, 548 de aves, 183 de mamíferos, 98 de anfíbios e 79 de lagartos, e a conta ainda cresce [@tabarelli2017]. Quase um quarto dessas plantas não existe em nenhum outro lugar do mundo [@queiroz2017].
+
+Parte dessa vida é miúda. Mais de 100 espécies de árvores e arbustos dependem das formigas para espalhar as sementes: a formiga carrega a semente até o ninho, come a parte que lhe interessa e deixa o resto, que ali pode brotar [@leal2017].
+
+## Viver com a Caatinga
+
+A cultura sertaneja nasceu do encontro entre povos indígenas, africanos e portugueses, e da adaptação de todos eles a essa terra [@bragagnolo2017]. A história teve violência: a criação de gado avançou pelo sertão com uma guerra longa contra os indígenas, que viviam ali havia milhares de anos [@silva2017].
+
+A mata aparece em quase tudo o que veio depois:
+
+- **Na roupa.** O gibão, o chapéu e a calça de couro protegem o vaqueiro dos espinhos [@bragagnolo2017].
+- **Na comida.** Carne de sol, bode, mandioca e umbu. O umbuzeiro costuma ficar de pé mesmo onde outras árvores são cortadas [@albuquerque2017]. Euclides o chamou de “árvore sagrada do sertão” [@cunha1902].
+- **Na fé.** A jurema é sagrada no Toré e em cultos afro-brasileiros [@souza2008]. A coroa-de-frade, plantada em vaso, tem fama de proteger dos maus espíritos [@bragagnolo2017].
+- **Na leitura do tempo.** Os profetas da chuva observam as formigas, o ninho do joão-de-barro, o vento e a flor do mandacaru para dizer se o ano será bom. Todo mês de janeiro, eles se reúnem em Quixadá, no Ceará [@marques2025].
+- **Na música e no verso.** O baião de Luiz Gonzaga e os folhetos de cordel contam a vida no sertão [@bragagnolo2017]. Em *O xote das meninas*, de Gonzaga e Zé Dantas, o mandacaru que floresce na seca avisa que a chuva vem.
+
+Como biólogo nordestino, tenho um papel em mostrar a relevância desse ambiente.

@@ -1,0 +1,12 @@
+author: "Daniel Moura"
+citation: true
+title-block-banner: true
+toc: true
+toc-location: left
+toc-title: "In this post"
+fig-cap-location: bottom
+bibliography: ../references.bib
+csl: ../ieee.csl
+date-format: "MMMM D, YYYY"
+template-partials:
+  - ../_templates/title-block.html

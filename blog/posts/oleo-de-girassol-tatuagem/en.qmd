@@ -1,0 +1,37 @@
+---
+title: "Does sunflower oil help tattoos heal better?"
+description: "The advice is common, but studies of fatty acids in wounds are few and have flaws in their methods."
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Ink drawing of a sunflower with an orange drop of oil beside it."
+lang: en
+---
+
+You have probably heard this advice from your tattoo artist or from a friend who used it after getting inked. It has become quite a common practice, but what does science have to say about it?
+
+Sunflower oil contains fatty acids, compounds that animals do not synthesize, which is why they matter in the diet, especially in ours, as human beings.
+
+They help build biological membranes, are precursors of messengers inside the cell and contribute to immunity and inflammatory processes. But that is when we eat them, not when we apply them to the skin. Since tattooing wounds the skin and triggers inflammation [@serup2017], we will use studies on these topics to understand the question. Since the early 1970s, studies have shown the effects of fatty acids on the immune response and on inflammation [@ferreira2012].
+
+![Main products that contain fatty acids, including nuts and oils.](foto-1.jpg){fig-alt="Salmon, walnuts, almonds, seeds, capsules and a bottle of oil."}
+
+Despite all this time, there are few studies of their use in healing and almost none in humans. Reviews show that these studies have flawed methods, with no control over the dose, the components of the product tested or the experimental design [@ferreira2012; @manhezi2008; @pieper2003].
+
+The evidence for the effectiveness of the oil and of fatty acids is therefore weak, and there is no scientific basis for recommending topical use in humans. A randomized controlled trial in humans is still needed to understand the real effect on wounds [@ferreira2012].
+
+![Review article on the use of fatty acids in wounds.](foto-2.png){fig-alt="Title and authors of a Portuguese-language article: Use of fatty acids in the treatment of wounds: an integrative review of the national literature."}
+
+There are also studies that show no improvement in healing with these acids, alone or combined, which may suggest that this line of research has low potential. Cochrane says there is no evidence for diets based on these compounds for people with eczema [@bathhextall2012].
+
+![Authors' conclusions from the Cochrane review on supplements in eczema.](foto-3.png){fig-alt="Authors' conclusions: there is no convincing evidence of the benefit of dietary supplements in eczema."}
+
+**"Authors' conclusions:**
+
+There is no convincing evidence of the benefit of dietary supplements in eczema, and they cannot be recommended for the public or for clinical practice at present. Whilst some may argue that at least supplements do not do any harm, high doses of vitamin D may give rise to serious medical problems, and the cost of long-term supplements may also mount up."
+
+"But a lack of evidence does not mean it doesn't work!" True, but it is not a good idea to recommend products without knowing their effects and risks. Some authors say there are no contraindications [@manhezi2008], but there are too few studies in humans to be sure it is safe on a fresh tattoo.
+
+## Further reading
+
+Baranska, A. *et al.* (2018). [Unveiling skin macrophage dynamics explains both tattoo persistence and strenuous removal](https://doi.org/10.1084/jem.20171608). *Journal of Experimental Medicine* 215(4), 1115–1133.

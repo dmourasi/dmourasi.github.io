@@ -1,0 +1,49 @@
+---
+title: "O uso de óleo de girassol nas tatuagens ajuda a cicatrizar melhor?"
+description: "A recomendação é comum, mas os estudos sobre ácidos graxos em feridas são poucos e têm falhas de método."
+title-en: "Does sunflower oil help tattoos heal better?"
+description-en: "The advice is common, but studies of fatty acids in wounds are few and have flaws in their methods."
+title-es: "¿El aceite de girasol ayuda a que los tatuajes cicatricen mejor?"
+description-es: "La recomendación es común, pero los estudios sobre ácidos grasos en heridas son pocos y tienen fallas de método."
+title-ja: "ひまわり油でタトゥーの治りはよくなるのか"
+description-ja: "よく聞くすすめですが、傷に対する脂肪酸の研究は少なく、方法にも問題があります。"
+translation: en.html
+date: 2024-10-20
+ink: true
+image: card.png
+image-alt: "Desenho em tinta de um girassol, com uma gota de óleo alaranjada ao lado."
+image-alt-en: "Ink drawing of a sunflower with an orange drop of oil beside it."
+image-alt-es: "Dibujo en tinta de un girasol, con una gota de aceite anaranjada al lado."
+image-alt-ja: "ひまわりの墨絵。横にオレンジ色の油が一滴。"
+lang: pt
+toc-title: "Neste texto"
+date-format: "D [de] MMMM [de] YYYY"
+---
+
+Provavelmente você já recebeu essa recomendação do tatuador ou de algum amigo que usou após ter riscado a pele. Tem se tornado uma prática bem comum, mas o que a ciência tem a dizer sobre isso?!
+
+O óleo de girassol contém ácidos graxos na sua composição, compostos que não são sintetizados pelos animais, por isso se torna importante a sua participação na alimentação, principalmente a nossa, os seres humanos.
+
+Têm função de compor as membranas biológicas, são precursores de mensageiros dentro da célula e contribuem na imunidade e processos inflamatórios. Porém, isso é em sua ingestão, não quando aplicamos na pele. Como o procedimento de tatuar a pele envolve ferir esse órgão e gerar um processo inflamatório [@serup2017], iremos utilizar estudos sobre esses temas para entender. Desde o início da década de 70, estudos mostram os efeitos dos ácidos graxos na resposta imune e nos processos inflamatórios [@ferreira2012].
+
+![Principais produtos que contêm ácidos graxos, incluindo as frutas secas e óleos.](foto-1.jpg){fig-alt="Salmão, nozes, amêndoas, sementes, cápsulas e um frasco de óleo."}
+
+Apesar desse tempo, existem poucos estudos utilizando eles em processos de cicatrização e quase nenhum em humanos. E as revisões mostram que esses estudos têm metodologias falhas, sem controles da dose, dos componentes presentes no produto testado e no desenho experimental [@ferreira2012; @manhezi2008; @pieper2003].
+
+Sendo assim, os resultados são fracos sobre a eficácia do óleo e dos ácidos graxos. Logo, não existem evidências científicas para a indicação de uso tópico em humanos. Ainda é preciso um estudo randomizado controlado em seres humanos para que se entenda o real efeito nas feridas [@ferreira2012].
+
+![Artigo que fez análise de revisão da utilização de ácidos graxos em feridas.](foto-2.png){fig-alt="Título e autores do artigo Utilização dos ácidos graxos no tratamento de feridas: uma revisão integrativa da literatura nacional."}
+
+Além de que temos estudos que não indicam a melhoria da cicatrização utilizando os ácidos e combinados, o que pode sugerir um baixo potencial desse campo de estudo. A Cochrane diz não ter evidências sobre dietas baseadas nesses compostos para pessoas com eczemas [@bathhextall2012].
+
+![Conclusões dos autores da revisão da Cochrane sobre suplementos alimentares no eczema.](foto-3.png){fig-alt="Conclusão dos autores, em inglês: não há evidência convincente de benefício dos suplementos no eczema."}
+
+**“Conclusões dos autores:**
+
+Não há evidências convincentes dos benefícios dos suplementos alimentares no tratamento do eczema, e eles não podem ser recomendados para o público em geral ou para a prática clínica no momento. Embora alguns possam argumentar que os suplementos, ao menos, não causam mal, doses elevadas de vitamina D podem provocar problemas médicos sérios, e o custo dos suplementos a longo prazo também pode se acumular.”
+
+“Mas então a falta de evidências não indica que não funciona!”. Sim, porém não é legal recomendar produtos sem saber seus efeitos e riscos. Alguns autores dizem não ter contraindicações [@manhezi2008], mas os estudos em humanos são poucos para garantir que seja seguro em uma tatuagem recente.
+
+## Leitura complementar
+
+Baranska, A. *et al.* (2018). [Unveiling skin macrophage dynamics explains both tattoo persistence and strenuous removal](https://doi.org/10.1084/jem.20171608). *Journal of Experimental Medicine* 215(4), 1115–1133.

@@ -1,0 +1,86 @@
+# Blog de dmourasi.github.io/blog. O endereço está em site-url, no link do RSS e em _filters/langs.lua
+#   prévia:  quarto preview blog
+#   capas:   Rscript _R/covers.R   (rodar dentro de blog/, ao criar ou mudar um post)
+project:
+  type: website
+  output-dir: _site
+  execute-dir: project
+  render:
+    - index.qmd
+    - "jurema/*.qmd"
+    - "posts/**/*.qmd"
+  resources:
+    - "/posts/**/plate*.png"
+    - "/posts/**/card.png"
+    - "/posts/**/ink*.webp"
+    - "/assets/card.png"
+    - "/assets/*.js"
+    - "/assets/photo.jpg"
+    - "/assets/mark*.svg"
+    - "/assets/fonts/*.woff2"
+
+lang: en
+
+website:
+  title: "Daniel Moura"
+  site-url: https://dmourasi.github.io/blog
+  description: "Notas de um biólogo sobre ciência, tecnologia e produtividade."
+  favicon: assets/favicon.svg
+  open-graph: true
+  twitter-card: true
+  search: false
+  draft-mode: unlinked
+  navbar:
+    title: false
+    collapse: false
+    left:
+      - text: Daniel Moura
+        href: https://dmourasi.github.io/
+      - text: Blog
+        href: index.qmd
+      - text: Publications
+        href: https://dmourasi.github.io/#/publications
+  page-footer:
+    left: |
+      ::: {.author}
+      [![](/assets/photo.jpg){alt="Daniel Moura"}]{.portrait}
+
+      [**Daniel Moura [M.Sc.]{.degree}** Biologist and Data Scientist]{}
+      :::
+    right:
+      - text: Email
+        href: mailto:dmouraslv@gmail.com
+      - text: GitHub
+        href: https://github.com/dmourasi
+      - text: ORCID
+        href: https://orcid.org/0000-0002-5800-8190
+      - text: RSS
+        href: https://dmourasi.github.io/blog/index.xml
+
+format:
+  html:
+    theme:
+      light: [default, styles/base.scss, styles/light.scss]
+      dark: [default, styles/base.scss, styles/dark.scss]
+    css: [assets/fonts.css, assets/mark.css]
+    filters: [_filters/langs.lua, _filters/charts.lua, _filters/related.lua, _filters/notes.lua, _filters/links.lua]
+    respect-user-color-scheme: true   # claro ou escuro como no aparelho, até o leitor escolher no botão
+    html-math-method: mathml
+    highlight-style: a11y
+    code-copy: true
+    code-overflow: scroll
+    fig-responsive: true
+    include-in-header:
+      - text: |
+          <script>/* idioma: escolha salva; no Brasil, português; depois o do navegador, o do lugar e inglês. O lugar vem do fuso horário do aparelho, e nada é enviado. Se o do lugar for outro, _templates/lang-hint.html o sugere. */(() => { const root = document.documentElement, known = (l) => (/^(pt|en|es|ja)/i.exec(l || "") || [""])[0].toLowerCase(); let saved = new URLSearchParams(location.search).get("lang"); try { saved = saved || localStorage.getItem("lang"); } catch {} const z = Intl.DateTimeFormat().resolvedOptions().timeZone || "", br = /^(Brazil\/|America\/(Sao_Paulo|Recife|Bahia|Fortaleza|Belem|Maceio|Araguaina|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Santarem|Rio_Branco|Porto_Acre|Eirunepe|Noronha)$)/.test(z), own = known(navigator.language); const place = br || /^(Europe\/Lisbon|Atlantic\/(Azores|Madeira|Cape_Verde)|Africa\/(Luanda|Maputo|Bissau|Sao_Tome)$)/.test(z) ? "pt" : /^(Europe\/Madrid|Atlantic\/Canary|Africa\/(Ceuta|Malabo)$|Pacific\/(Easter|Galapagos)|Mexico\/|Chile\/|America\/(Argentina\/.+|Buenos_Aires|Catamarca|Cordoba|Jujuy|Mendoza|Rosario|Bahia_Banderas|Cancun|Chihuahua|Ciudad_Juarez|Hermosillo|Matamoros|Mazatlan|Merida|Mexico_City|Monterrey|Ojinaga|Tijuana|Bogota|Coyhaique|Punta_Arenas|Santiago|Lima|Caracas|Guayaquil|Guatemala|Havana|La_Paz|Santo_Domingo|Tegucigalpa|Asuncion|El_Salvador|Managua|Costa_Rica|Panama|Montevideo|Puerto_Rico)$)/.test(z) ? "es" : /^(Asia\/Tokyo|Japan)$/.test(z) ? "ja" : ""; root.dataset.ui = known(saved) || (br && "pt") || own || place || "en"; root.dataset.likely = known(saved) || place || own; })();</script>
+          <script>/* leitura confortável, se o leitor a escolheu (assets/read.js) */try { if (localStorage.getItem("read") === "easy") document.documentElement.dataset.read = "easy"; } catch {}</script>
+    include-after-body:
+      - text: |
+          <script src="/assets/lang.js" defer></script>
+          <script src="/assets/read.js" defer></script>
+          <script src="/assets/ink.js" defer></script>
+          <script src="/assets/notes.js" defer></script>
+          <script src="/assets/home-art.js" defer></script>
+
+execute:
+  freeze: auto

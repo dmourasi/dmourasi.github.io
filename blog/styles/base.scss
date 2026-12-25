@@ -157,6 +157,7 @@ body.quarto-dark .home-lead .lead-text { border-top-color: var(--rule); }
 .home-lead .blog-name { grid-column: 1 / -1; margin-bottom: 1rem; }
 .home-lead .display { font-size: var(--text-title); }
 .home-lead .summary { margin-top: .3rem; font-size: var(--text-lead); }
+.way-back { margin-top: 1.4rem; } /* 404.qmd */
 .art canvas { display: block; width: 100%; height: 100%; }
 .art-still img, img.art-still { display: block; width: 100%; height: auto; }
 @media (scripting: enabled) {

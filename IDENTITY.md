@@ -83,6 +83,8 @@ Três elementos: linha horizontal (concreto), traço de pincel que nasce dela, p
 
 **Escolhida: Mandacaru.** Os desenhos ficam em `blog/_brand/`; `Rscript _R/brand_page.R`, dentro de `blog/`, gera o favicon e a página de comparação. A marca aparece na aba do navegador; no cabeçalho fica só o nome.
 
+**Tela inicial do celular:** `blog/_brand/mandacaru-app.svg` é a mesma marca com fundo de papel e o chão sangrando até a borda. A planta e o sol cabem no recorte redondo do Android. `node _art/render.mjs icone`, dentro de `blog/`, grava os PNG em `blog/assets/`: 180 px para o iPhone (`apple-touch-icon.png`) e 192 e 512 px para o Android (`site.webmanifest`, que repete a cor `paper`, porque o formato não lê os tokens).
+
 Entregar três variações que difiram na estrutura, não em detalhe:
 
 1. **Broto:** traço único e curvo, ponto na extremidade.
@@ -187,6 +189,7 @@ Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vê
 - **Idioma:** a home, o menu e o rodapé existem em português, inglês, espanhol e japonês. Abre em português para quem está no Brasil (pelo fuso horário do aparelho); para os demais, no idioma do navegador, se for um dos quatro; depois no do lugar; e em inglês nos outros casos. Quando o idioma do lugar é outro, ou um post existe na língua do leitor, uma linha abaixo do menu oferece a troca, escrita nessa língua (`blog/_templates/lang-hint.html`); recusada uma vez, não volta. O lugar vem do fuso horário do aparelho: nenhum dado é enviado. O seletor do menu (botões PT, EN, ES e 日本語; no celular, uma lista) troca e guarda a escolha (`blog/assets/lang.js`). Cada post em português (`index.qmd`) tem as outras versões na mesma pasta (`en.qmd`, `es.qmd`, `ja.qmd`, com as mesmas fotos); `blog/_filters/langs.lua` acha as que existem. O menu é o único seletor; os links sob o título só aparecem para quem está sem JavaScript. No cabeçalho do post em português, `title-xx`, `description-xx` e `image-alt-xx` alimentam a home em cada língua, e `translation` diz aonde o título em inglês leva. O ensaio de Markowetz, em inglês, aponta para o original. Em um post, menu e rodapé seguem o idioma da página.
 - **Japonês:** a fonte vem do aparelho do leitor (Hiragino Mincho, Yu Mincho ou Noto Serif JP); a STIX continua nas letras latinas e nos números. Itálico só no que está em alfabeto latino, títulos menores e linhas mais abertas.
 - **Imagem principal de cada post:** um desenho em tinta sobre o tema, sem texto, igual em todas as línguas. A cena fica em `blog/_art/<post>.js` (900x675) e `node _art/render.mjs <post>`, dentro de `blog/`, grava na pasta do post `ink.webp`, `ink-dark.webp` e `card.png` (compartilhamento). No cabeçalho: `ink: true`, `image: card.png`, `image-alt` e, no post em português, `image-alt-en`, `image-alt-es` e `image-alt-ja`. Aparece acima do título, na lista da home e na abertura do post; no post mais recente, no alto da home, fica ao lado do título (acima, no celular). Um só acento em urucum por cena; o sol só entra quando cabe no assunto. Em tema de crime, desenhar a evidência, nunca a vítima.
+- **Página não encontrada:** `blog/404.qmd`, que o GitHub Pages serve em qualquer endereço inexistente. Um vaqueiro segue um rastro de gado que some antes do horizonte: "O rastro acaba aqui". Diz o que houve em uma frase, leva à lista de textos e troca de idioma como a home. O desenho é `blog/_art/404.js`; o acento é o gibão, sem sol.
 - **Chão:** pincelada fina que seca nas pontas; ondula, menos onde a linha é o zero do gráfico.
 
 Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/assets/home-art.js`. As cores vêm dos tokens do CSS.
@@ -212,6 +215,7 @@ Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/asse
 | 7 | Caatingas e estações (5) | Sistema pronto; dados não verificados fora de produção |
 | 8 | Tipografia e leitura confortável (13) | Nenhum tamanho fora da escala; menu cabe em 360 px nas quatro línguas |
 | 9 | Idioma e modo do leitor (2 e 9) | Sugestão certa para cada par de lugar e navegador, sem empurrar o texto; claro ou escuro como no aparelho até haver escolha manual |
+| 10 | Ícone de celular e página 404 (4 e 9) | Ícone legível em 60 px e no recorte redondo; a 404 funciona em qualquer endereço, nas quatro línguas e sem JavaScript |
 
 Uma etapa por vez, cada uma em seu branch.
 

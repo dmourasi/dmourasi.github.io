@@ -1,0 +1,23 @@
+---
+pagetitle: "404 | Daniel Moura"
+description: "Esta página não existe ou mudou de endereço."
+lang: pt
+page-layout: custom
+body-classes: home
+image: assets/card.png
+---
+
+```{=html}
+<!-- O GitHub Pages serve esta página em qualquer endereço que não existe. Desenho: _art/404.js. Idiomas como na inicial: styles/base.scss e assets/lang.js -->
+<header class="opening home-lead">
+  <div class="wrap lead-text with-figure">
+    <p class="blog-name"><span class="tr" lang="pt">Página não encontrada</span><span class="tr" lang="en">Page not found</span><span class="tr" lang="es">Página no encontrada</span><span class="tr" lang="ja">ページが見つかりません</span></p>
+    <div class="lead-figure"><img class="ink only-light" src="assets/404.webp" width="1200" height="680" alt="Desenho em tinta: um vaqueiro a cavalo diante de um rastro de gado que some antes do horizonte." data-en="Ink drawing of a cowhand on horseback facing a cattle trail that fades out before the horizon." data-es="Dibujo en tinta de un vaquero a caballo ante un rastro de ganado que se pierde antes del horizonte." data-ja="墨絵。馬に乗った牛飼いの前に続く牛の足跡が、地平線の手前で消えている。"><img class="ink only-dark" src="assets/404-dark.webp" width="1200" height="680" alt="Desenho em tinta: um vaqueiro a cavalo diante de um rastro de gado que some antes do horizonte." data-en="Ink drawing of a cowhand on horseback facing a cattle trail that fades out before the horizon." data-es="Dibujo en tinta de un vaquero a caballo ante un rastro de ganado que se pierde antes del horizonte." data-ja="墨絵。馬に乗った牛飼いの前に続く牛の足跡が、地平線の手前で消えている。"></div>
+    <h1 class="no-anchor display"><span class="tr" lang="pt">O rastro acaba aqui</span><span class="tr" lang="en">The trail ends here</span><span class="tr" lang="es">El rastro termina aquí</span><span class="tr" lang="ja">足跡はここで途切れています</span></h1>
+    <div class="lead-more">
+      <p class="summary"><span class="tr" lang="pt">Esta página não existe ou mudou de endereço. Se você veio por um link, ele pode estar errado ou ser antigo.</span><span class="tr" lang="en">This page does not exist or has moved. If a link brought you here, it may be wrong or out of date.</span><span class="tr" lang="es">Esta página no existe o cambió de dirección. Si llegaste por un enlace, puede estar mal o ser antiguo.</span><span class="tr" lang="ja">このページは存在しないか、アドレスが変わりました。リンクから来た場合は、リンクが間違っているか、古くなっている可能性があります。</span></p>
+      <p class="way-back"><a href="index.html"><span class="tr" lang="pt">Ver todos os textos do blog</span><span class="tr" lang="en">See all the posts on the blog</span><span class="tr" lang="es">Ver todos los textos del blog</span><span class="tr" lang="ja">ブログの記事一覧へ</span></a></p>
+    </div>
+  </div>
+</header>
+```

@@ -28,7 +28,7 @@ const when = (item) => { const min = sorted(item, "reading-time"); return each((
 // imagem principal, em dia e noite, com a descrição no idioma escolhido
 const ALTS = (item) => LANGS.slice(1).map((l) => ` data-${l}="${field(item, "image-alt", l)}"`).join("");
 const ink = (item, lazy) => [["light", "ink"], ["dark", "ink-dark"]].map(([mode, file]) => `<img class="ink only-${mode}" src="${dir(item)}${file}.webp" width="1200" height="900" alt="${item["image-alt"]}"${ALTS(item)}${lazy ? ' loading="lazy"' : ""}>`).join("");
-const BLOG = { pt: "Notas de um biólogo sobre ciência, tecnologia e produtividade", en: "A biologist’s notes on science, technology and productivity", es: "Notas de un biólogo sobre ciencia, tecnología y productividad", ja: "科学・技術・生産性をめぐる、ある生物学者のノート" };
+const BLOG = { pt: "Notas de um biólogo, escritas sem pressa, sobre ciência e tecnologia", en: "A biologist’s unhurried notes on science and technology", es: "Notas de un biólogo, escritas sin prisa, sobre ciencia y tecnología", ja: "ある生物学者が急がずに書く、科学と技術のノート" };
 const EARLIER = { pt: "Posts anteriores", en: "Earlier posts", es: "Entradas anteriores", ja: "これまでの記事" };
 const [lead, ...rest] = items;
 %>

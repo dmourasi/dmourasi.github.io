@@ -1,5 +1,6 @@
 // Idioma do menu, da página inicial e do rodapé: português, inglês, espanhol ou japonês. O inicial é decidido no <head> (_quarto.yml).
 // Na página inicial a troca é na hora; em um post, leva à outra versão. Fora da inicial, menu e rodapé seguem o idioma da página.
+// A linha que sugere outro idioma, abaixo do menu, vem de _templates/lang-hint.html.
 // Para ver um idioma da inicial sem salvar: ?lang=es
 (() => {
   const root = document.documentElement, home = document.body.classList.contains("home");
@@ -16,7 +17,7 @@
   const save = (l) => { try { localStorage.setItem("lang", l); } catch {} };
   if (!home) root.dataset.ui = LANGS[root.lang.slice(0, 2)] ? root.lang.slice(0, 2) : "pt";
 
-  // versões deste texto no próprio blog (_filters/langs.lua)
+  // versões deste texto no próprio blog (_filters/langs.lua); os links ficam no HTML para quem está sem JavaScript
   const versions = Object.fromEntries([...document.querySelectorAll(".translation a")].filter((a) => a.origin === location.origin).map((a) => [a.lang, a]));
   for (const l in versions) versions[l].addEventListener("click", () => save(l));
   const offered = Object.keys(LANGS).filter((l) => home || l === root.dataset.ui || versions[l]);
@@ -33,6 +34,7 @@
   const go = (to) => {
     if (!LANGS[to] || to === root.dataset.ui) return;
     save(to);
+    document.querySelector(".lang-hint")?.remove();
     if (!home) { location.href = versions[to].href; return; }
     root.dataset.ui = to;
     apply();
@@ -62,6 +64,9 @@
     }
   }
   apply();
+
+  // sugestão de idioma (_templates/lang-hint.html): na inicial, a troca é na hora
+  if (home) document.querySelector(".lang-hint a")?.addEventListener("click", (e) => { e.preventDefault(); go(root.dataset.likely); });
   // ao voltar pelo navegador, a lista do celular mostra de novo o idioma da página
   addEventListener("pageshow", () => { if (select) select.value = root.dataset.ui; });
 })();

@@ -78,6 +78,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--sun); outline-o
 .lang-list { display: none; }
 html:is([data-ui="pt"], :not([data-ui])) .tr:not([lang="pt"]), html[data-ui="en"] .tr:not([lang="en"]), html[data-ui="es"] .tr:not([lang="es"]), html[data-ui="ja"] .tr:not([lang="ja"]) { display: none; }
 
+/* sugestão de idioma, abaixo do menu (assets/lang.js) */
+.lang-hint { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.4rem; padding: .7rem 0; border-block: 1px solid var(--rule); font-size: var(--text-meta); line-height: var(--line-small); }
+.lang-hint p { margin: 0; } .lang-hint :is(a, button) { min-height: 28px; padding: 0; border: 0; background: none; font: inherit; color: var(--ink); text-decoration: underline 1px; text-underline-offset: .2em; }
+.lang-hint button { color: var(--ink-muted); } .lang-hint :is(a, button):hover { color: var(--sun-text); }
+
 /* japonês: o latim continua em itálico, o japonês fica em pé; linhas mais abertas e corpo menor nos títulos */
 :root:lang(ja) {
   font-synthesis-style: none; line-break: strict;
@@ -278,6 +283,8 @@ figcaption, .figure-caption, .column-margin, .margin-aside, .aside { font-size: 
 #quarto-appendix.default :is(.quarto-appendix-citeas, .quarto-appendix-citeas *, pre, pre code) { font-size: var(--text-note) !important; }
 #quarto-appendix.default .quarto-appendix-citeas { padding: .9rem 1.1rem; }
 
+/* as versões do texto estão no menu; estes links só aparecem para quem está sem JavaScript */
+@media (scripting: enabled) { .opening .translation { display: none; } }
 .opening .translation { margin: .5rem 0 0; font-size: var(--text-meta); } .opening .translation a { display: inline-block; margin-right: 1.1em; color: var(--ink); text-decoration: underline !important; text-underline-offset: .2em; }
 .when .revised { margin-left: 1.2em; }
 

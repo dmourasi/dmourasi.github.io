@@ -51,6 +51,8 @@ Laranja e verde lado a lado são um par crítico para daltônicos. Os tons atuai
 
 Os dois modos seguem os mesmos limites: 4.5:1 para texto normal e 3:1 para forma informativa.
 
+O blog abre claro ou escuro conforme o aparelho do leitor e acompanha se ele mudar. O botão do menu continua lá, e a escolha feita nele vale mais que a do aparelho.
+
 ### Gramática
 
 - **Preto** = dado.
@@ -182,7 +184,7 @@ Feito na etapa 5. O desenho está em `blog/assets/home-art.js` e os números vê
 - **Estação:** a jurema muda com o mês (`CALENDAR`, em `home-art.js`): seca, em flor, na primeira chuva ou com folha cheia. Folhas e flores seguem Azevêdo et al. (2014), tabela 1, em Santa Teresinha (PB), quatro coletas em um lugar. Agosto a novembro (flor) vem do artigo; abril e dezembro, das coletas; janeiro a março e maio a julho são dedução, conferida pelo autor em 22/12/2026. Para ver um mês: `index.html?month=9`.
 - **Cor da jurema:** folhas em `leaf` discreto e flores no urucum do sol, desbotado; tronco e chão em tinta. A flor de verdade é branca, e a página da jurema diz isso. As quatro árvores saem de `blog/_art/jurema.js`, com `node _art/render.mjs jurema`.
 - **Página da jurema:** a legenda, embaixo do chão, no canto direito, é só um link pequeno (12 px) para `blog/jurema/`, que traz a árvore, a tabela de coletas e os tipos de caatinga, com fontes.
-- **Idioma:** a home, o menu e o rodapé existem em português, inglês, espanhol e japonês. Abre em português para quem está no Brasil (pelo fuso horário do aparelho); para os demais, no idioma do navegador, se for um dos quatro, e em inglês nos outros casos. O seletor do menu (botões PT, EN, ES e 日本語; no celular, uma lista) troca e guarda a escolha (`blog/assets/lang.js`). Cada post em português (`index.qmd`) tem as outras versões na mesma pasta (`en.qmd`, `es.qmd`, `ja.qmd`, com as mesmas fotos); `blog/_filters/langs.lua` acha as que existem e cria os links sob o título. No cabeçalho do post em português, `title-xx`, `description-xx` e `image-alt-xx` alimentam a home em cada língua, e `translation` diz aonde o título em inglês leva. O ensaio de Markowetz, em inglês, aponta para o original. Em um post, menu e rodapé seguem o idioma da página.
+- **Idioma:** a home, o menu e o rodapé existem em português, inglês, espanhol e japonês. Abre em português para quem está no Brasil (pelo fuso horário do aparelho); para os demais, no idioma do navegador, se for um dos quatro; depois no do lugar; e em inglês nos outros casos. Quando o idioma do lugar é outro, ou um post existe na língua do leitor, uma linha abaixo do menu oferece a troca, escrita nessa língua (`blog/_templates/lang-hint.html`); recusada uma vez, não volta. O lugar vem do fuso horário do aparelho: nenhum dado é enviado. O seletor do menu (botões PT, EN, ES e 日本語; no celular, uma lista) troca e guarda a escolha (`blog/assets/lang.js`). Cada post em português (`index.qmd`) tem as outras versões na mesma pasta (`en.qmd`, `es.qmd`, `ja.qmd`, com as mesmas fotos); `blog/_filters/langs.lua` acha as que existem. O menu é o único seletor; os links sob o título só aparecem para quem está sem JavaScript. No cabeçalho do post em português, `title-xx`, `description-xx` e `image-alt-xx` alimentam a home em cada língua, e `translation` diz aonde o título em inglês leva. O ensaio de Markowetz, em inglês, aponta para o original. Em um post, menu e rodapé seguem o idioma da página.
 - **Japonês:** a fonte vem do aparelho do leitor (Hiragino Mincho, Yu Mincho ou Noto Serif JP); a STIX continua nas letras latinas e nos números. Itálico só no que está em alfabeto latino, títulos menores e linhas mais abertas.
 - **Imagem principal de cada post:** um desenho em tinta sobre o tema, sem texto, igual em todas as línguas. A cena fica em `blog/_art/<post>.js` (900x675) e `node _art/render.mjs <post>`, dentro de `blog/`, grava na pasta do post `ink.webp`, `ink-dark.webp` e `card.png` (compartilhamento). No cabeçalho: `ink: true`, `image: card.png`, `image-alt` e, no post em português, `image-alt-en`, `image-alt-es` e `image-alt-ja`. Aparece acima do título, na lista da home e na abertura do post; no post mais recente, no alto da home, fica ao lado do título (acima, no celular). Um só acento em urucum por cena; o sol só entra quando cabe no assunto. Em tema de crime, desenhar a evidência, nunca a vítima.
 - **Chão:** pincelada fina que seca nas pontas; ondula, menos onde a linha é o zero do gráfico.
@@ -209,6 +211,7 @@ Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/asse
 | 6 | Data de revisão em texto (6) | "Revised" aparece ao lado da data quando há `date-modified` |
 | 7 | Caatingas e estações (5) | Sistema pronto; dados não verificados fora de produção |
 | 8 | Tipografia e leitura confortável (13) | Nenhum tamanho fora da escala; menu cabe em 360 px nas quatro línguas |
+| 9 | Idioma e modo do leitor (2 e 9) | Sugestão certa para cada par de lugar e navegador, sem empurrar o texto; claro ou escuro como no aparelho até haver escolha manual |
 
 Uma etapa por vez, cada uma em seu branch.
 

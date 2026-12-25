@@ -11,8 +11,10 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-Sou Daniel Moura, formado em Ciências Biológicas e doutorando em Estatística Aplicada. Trabalho como cientista de dados e tenho curiosidade por inteligência artificial.
+Sou Daniel Moura, formado em Ciências Biológicas e doutorando em Estatística Aplicada. Entre uma formação e outra, fiz mestrado em nematologia, na Bélgica, e o doutorado me levou a um período de pesquisa no Japão. Hoje trabalho como cientista de dados, também com ciência forense, e tenho curiosidade por inteligência artificial.
 
-Este blog não tem uma pauta definida. Escrevo sobre as áreas que estudo, como biologia, estatística e ciência forense, e também sobre métodos, hábitos e outras ideias que me parecem render um bom texto.
+Da biologia veio o interesse pelos organismos e pelo ambiente em que vivem. Da estatística, o cuidado com o que os dados permitem ou não afirmar. Boa parte do que escrevo fica entre as duas.
 
-Quando um texto se apoia em pesquisas, as referências vão junto. Correções e sugestões são bem-vindas: [escreva para mim](mailto:dmouraslv@gmail.com).
+Este blog não tem uma pauta definida. Os temas surgem de ideias que vou tendo, e escrevo sobre as que me parecem interessantes. As áreas que estudo aparecem com frequência, mas há espaço também para métodos, hábitos, tecnologia e outros assuntos. Às vezes escrevo para explicar algo que já conheço; às vezes, para entender melhor o que estou aprendendo.
+
+Os textos são para quem tem curiosidade pelo assunto, mesmo sem formação na área. Quando um deles se apoia em pesquisas, as referências vão junto, para quem quiser ir à fonte. Correções, dúvidas e sugestões de tema são bem-vindas: [escreva para mim](mailto:dmouraslv@gmail.com).

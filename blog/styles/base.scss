@@ -248,8 +248,10 @@ blockquote p:last-child:not(:first-child) { font-style: normal; font-size: var(-
 .section-notes { font-size: var(--text-note); line-height: var(--line-small); color: var(--ink-muted); border-top: 1px solid var(--rule); margin: 1.6rem 0 0; padding-top: .8rem; }
 :is(.note, [id^="noteref-"], [id^="citeref-"]) { scroll-margin-top: 5rem; }
 .note:target { color: var(--ink); }
-@media (min-width: 768px) { .section-notes, .on-narrow { display: none !important; } }
-@media (max-width: 767px) { .margin-notes, .on-wide { display: none !important; } }
+@media screen and (min-width: 768px) { .section-notes, .on-narrow { display: none !important; } }
+@media print, (max-width: 767px) { .margin-notes, .on-wide { display: none !important; } }
+// no papel, a grade erra a altura ao mudar de folha e um título sai por cima das referências
+@media print { main.content, main.content section { display: block !important; } }
 .table-responsive, main.content .cell-output-display { overflow-x: auto; }
 /* sem JavaScript o Quarto não abre espaço para o topo fixo */
 @media (scripting: none) { body { padding-top: 0 !important; } #quarto-header { position: static !important; } }

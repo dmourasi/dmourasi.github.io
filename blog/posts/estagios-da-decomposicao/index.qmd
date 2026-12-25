@@ -39,7 +39,7 @@ A decomposição do corpo possui diversas variáveis, sendo as principais a temp
 
 Apesar de não ser um estudo recente, a tafonomia ainda não possui um padrão universal para os estágios de decomposição. Porém iremos abordar um dos padrões mais utilizados por pesquisadores e por CSI, descrito por Payne [@payne1965], que o dividiu em seis etapas utilizando porcos em uma temperatura média de 26,1 °C do solo. (Por questão de qualidade as imagens são do site do [Museu Australiano](http://australianmuseum.net.au/)).
 
-**Fresco** (dia 0) — estágio inicial, basicamente nenhuma característica forte da decomposição é visível [@payne1965]. Aqui é exatamente onde se encontra a dificuldade de dividir o intervalo perimortem com o postmortem. O cheiro ainda é o presente no animal (ou pessoa) quando vivo. Depois de um tempo (minutos ou horas, varia de acordo com a localidade), chegam as primeiras moscas da família Sarcophagidae (muito utilizada na Entomologia Forense).
+**Fresco** (dia 0) — estágio inicial, basicamente nenhuma característica forte da decomposição é visível [@payne1965]. Aqui é exatamente onde se encontra a dificuldade de dividir o intervalo perimortem com o postmortem. O cheiro ainda é o presente no animal (ou pessoa) quando vivo. Depois de um tempo (minutos ou horas, varia de acordo com a localidade), podem chegar as primeiras moscas, como as da família Sarcophagidae (muito utilizada na Entomologia Forense).
 
 ![Estágio fresco.](foto-1.jpg){fig-alt="Leitão morto deitado de lado, com a pele rosada e intacta."}
 

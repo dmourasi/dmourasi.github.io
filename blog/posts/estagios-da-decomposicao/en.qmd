@@ -27,7 +27,7 @@ The decomposition of a body depends on many variables, the main ones being tempe
 
 Although it is not a recent field, taphonomy still has no universal standard for the stages of decomposition. Here we follow one of the standards most used by researchers and CSIs, described by Payne [@payne1965], who defined six stages using pigs at an average soil temperature of 26.1 °C. (For reasons of quality, the images are from the website of the [Australian Museum](http://australianmuseum.net.au/).)
 
-**Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies of the family Sarcophagidae (widely used in forensic entomology) arrive.
+**Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies may arrive, such as those of the family Sarcophagidae (widely used in forensic entomology).
 
 ![Fresh stage.](foto-1.jpg){fig-alt="Dead piglet lying on its side, with pink, intact skin."}
 

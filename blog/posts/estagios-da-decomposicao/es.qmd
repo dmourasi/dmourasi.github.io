@@ -29,7 +29,7 @@ La descomposición del cuerpo depende de diversas variables; las principales son
 
 Aunque no es un estudio reciente, la tafonomía todavía no tiene un patrón universal para las etapas de la descomposición. Aquí abordaremos uno de los patrones más utilizados por investigadores y por CSI, descrito por Payne [@payne1965], que la dividió en seis etapas usando cerdos, con una temperatura media del suelo de 26,1 °C. (Por su calidad, las imágenes son del sitio del [Museo Australiano](http://australianmuseum.net.au/)).
 
-**Fresca** (día 0): etapa inicial, en la que básicamente no se ve ninguna característica fuerte de la descomposición [@payne1965]. Es justo aquí donde está la dificultad de separar el intervalo *peri mortem* del *post mortem*. El olor sigue siendo el que tenía el animal (o la persona) en vida. Después de un tiempo (minutos u horas, según la localidad), llegan las primeras moscas de la familia Sarcophagidae (muy utilizada en la entomología forense).
+**Fresca** (día 0): etapa inicial, en la que básicamente no se ve ninguna característica fuerte de la descomposición [@payne1965]. Es justo aquí donde está la dificultad de separar el intervalo *peri mortem* del *post mortem*. El olor sigue siendo el que tenía el animal (o la persona) en vida. Después de un tiempo (minutos u horas, según la localidad), pueden llegar las primeras moscas, como las de la familia Sarcophagidae (muy utilizada en la entomología forense).
 
 ![Etapa fresca.](foto-1.jpg){fig-alt="Lechón muerto acostado de lado, con la piel rosada e intacta."}
 

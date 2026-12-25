@@ -9,7 +9,7 @@ lang: en
 related: [entomologia-forense, corpo-no-cimento]
 ---
 
-### Taphonomy
+## Taphonomy
 
 Whenever crime scene investigators (CSI) find a body, whether in a homicide or a suicide, it is important to assess how long it has been decomposing. This makes it possible to estimate the postmortem interval, that is, how much time passed between the person's death and the discovery of the body. The science that studies and describes the processes involved in the decomposition of corpses is called taphonomy, from the Greek taphos (burial or grave) and nomos (laws), literally the laws of burial [@james2009]. The leading specialists in taphonomy are generally not CSIs but archeologists, paleontologists and anthropologists.
 
@@ -27,7 +27,7 @@ The decomposition of a body depends on many variables, the main ones being tempe
 
 Although it is not a recent field, taphonomy still has no universal standard for the stages of decomposition. Here we follow one of the standards most used by researchers and CSIs, described by Payne [@payne1965], who defined six stages using pigs at an average soil temperature of 26.1 °C. (For reasons of quality, the images are from the website of the [Australian Museum](http://australianmuseum.net.au/).)
 
-**Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies of the family Sarcophagidae (widely used in forensic entomology) arrive.
+**Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies may arrive, such as those of the family Sarcophagidae (widely used in forensic entomology).
 
 ![Fresh stage.](foto-1.jpg){fig-alt="Dead piglet lying on its side, with pink, intact skin."}
 

@@ -35,7 +35,7 @@ const [lead, ...rest] = items;
 
 ```{=html}
 <header class="opening home-lead has-art">
-  <div class="art" data-art="mountain" role="img" aria-label="Desenho em tinta de uma serra na névoa, com um sol alaranjado atrás, um mandacaru e um pequeno vaqueiro a cavalo." data-en="Ink drawing of a mountain in the mist with an orange sun behind it, a mandacaru cactus and a small rider on horseback." data-es="Dibujo en tinta de una sierra entre la niebla, con un sol anaranjado detrás, un cactus mandacaru y un pequeño vaquero a caballo." data-ja="霧の中の山を描いた墨絵。背後にオレンジ色の太陽、手前にマンダカルー(柱サボテン)と馬に乗った小さなヴァケイロ(牛飼い)。"></div>
+  <div class="art" data-art="mountain" role="img" aria-label="Desenho em tinta de uma serra na névoa, com um sol alaranjado atrás, um mandacaru e um pequeno vaqueiro a cavalo." data-en="Ink drawing of a mountain in the mist with an orange sun behind it, a mandacaru cactus and a small rider on horseback." data-es="Dibujo en tinta de una sierra entre la niebla, con un sol anaranjado detrás, un cactus mandacaru y un pequeño vaquero a caballo." data-ja="霧の中の山を描いた墨絵。背後にオレンジ色の太陽、手前にマンダカル（柱サボテン）と馬に乗った小さなヴァケイロ（牛飼い）。"></div>
   <div class="wrap lead-text<% if (lead.ink) { %> with-figure<% } %>">
     <h1 class="blog-name"><%= each((l) => BLOG[l]) %></h1>
     <% if (lead.ink) { %><div class="lead-figure"><%= ink(lead) %></div><% } %>

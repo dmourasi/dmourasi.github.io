@@ -12,7 +12,11 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-No Nordeste brasileiro, a Caatinga é uma floresta tropical seca, rica em biodiversidade e cultura. É também um dos ambientes menos estudados [@bragagnolo2017] e menos valorizados do Brasil. No imaginário popular, ela costuma aparecer, erroneamente, como um deserto árido. E isso importa: a Caatinga é a casa de milhões de pessoas [@melo2017] e de plantas que não existem em nenhum outro lugar do mundo [@queiroz2017], e é difícil cuidar do que se imagina vazio. A escolha da identidade visual deste blog é uma forma de divulgar a riqueza da Caatinga e de quem vive com ela.
+No Nordeste brasileiro, a Caatinga é uma floresta tropical seca, rica em biodiversidade e cultura. É também um dos ambientes menos estudados [@bragagnolo2017] e menos valorizados do Brasil. No imaginário popular, ela costuma aparecer, erroneamente, como um deserto árido.
+
+Na verdade, ela é a floresta seca mais povoada do mundo: 28,6 milhões de pessoas viviam nela em 2010 [@melo2017]. Dela vêm lenha, frutas, remédios, madeira e pasto para os animais [@albuquerque2017]. Mesmo assim, 63,3% da área já tinha sido modificada pela ação humana até aquele ano [@silvabarbosa2017], e só 1,13% estava em unidades de proteção integral em 2017 [@fonseca2017]. Quem vê a mata seca como terra morta não sente falta quando ela some.
+
+A escolha da identidade visual deste blog é uma forma de divulgar a riqueza da Caatinga e de quem vive com ela.
 
 ## A mata branca
 
@@ -86,11 +90,5 @@ A mata aparece em quase tudo o que veio depois:
 - **Na fé.** A jurema é sagrada no Toré e em cultos afro-brasileiros [@souza2008]. A coroa-de-frade, plantada em vaso, tem fama de proteger dos maus espíritos [@bragagnolo2017].
 - **Na leitura do tempo.** Os profetas da chuva observam as formigas, o ninho do joão-de-barro, o vento e a flor do mandacaru para dizer se o ano será bom. Todo mês de janeiro, eles se reúnem em Quixadá, no Ceará [@marques2025].
 - **Na música e no verso.** O baião de Luiz Gonzaga e os folhetos de cordel contam a vida no sertão [@bragagnolo2017]. Em *O xote das meninas*, de Gonzaga e Zé Dantas, o mandacaru que floresce na seca avisa que a chuva vem.
-
-## Por que ela importa
-
-A Caatinga é a floresta seca mais povoada do mundo: 28,6 milhões de pessoas viviam nela em 2010 [@melo2017]. Dela vêm lenha, frutas, remédios, madeira e pasto para os animais [@albuquerque2017].
-
-Mesmo assim, 63,3% da área já tinha sido modificada pela ação humana até aquele ano [@silvabarbosa2017], e só 1,13% estava em unidades de proteção integral em 2017 [@fonseca2017]. Quem vê a mata seca como terra morta não sente falta quando ela some. Conhecê-la é um começo.
 
 Como biólogo nordestino, tenho um papel em mostrar a relevância desse ambiente.

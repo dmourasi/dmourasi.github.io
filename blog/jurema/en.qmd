@@ -12,7 +12,11 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-In the Northeast of Brazil, the Caatinga is a tropical dry forest, rich in biodiversity and culture. It is also one of the least studied [@bragagnolo2017] and least valued environments in the country. In the popular imagination it often appears, wrongly, as an arid desert. And that matters: the Caatinga is home to millions of people [@melo2017] and to plants found nowhere else in the world [@queiroz2017], and it is hard to care for a place we imagine to be empty. The visual identity of this blog was chosen as a way to share the richness of the Caatinga and of those who live with it.
+In the Northeast of Brazil, the Caatinga is a tropical dry forest, rich in biodiversity and culture. It is also one of the least studied [@bragagnolo2017] and least valued environments in the country. In the popular imagination it often appears, wrongly, as an arid desert.
+
+In fact, it is the most populated dry forest in the world: 28.6 million people lived in it in 2010 [@melo2017]. It gives them firewood, fruit, medicine, timber and fodder for their animals [@albuquerque2017]. Even so, 63.3% of the area had already been modified by human activity by that year [@silvabarbosa2017], and only 1.13% was under strict protection in 2017 [@fonseca2017]. Those who see the dry forest as dead land do not miss it when it disappears.
+
+The visual identity of this blog was chosen as a way to share the richness of the Caatinga and of those who live with it.
 
 ## The white forest
 
@@ -38,7 +42,7 @@ The jurema-preta (*Mimosa tenuiflora*) is a prickly tree of the Brazilian semi-a
 ![](seasons-dark.png){.only-dark fig-alt="The same tree four times: bare in front of an orange sun, with flower spikes in faded orange, under the first rain with pale green young leaves, and in full dark green leaf."}
 :::
 
-From left to right: dry season, in flower, first rain and full leaf. The real flower is white; here it takes the orange of the sun, faded, which is the color of this blog. The drawings follow four field visits to Santa Teresinha, in Paraíba, by Azevêdo et al. [@azevedo2014]. In August 2008, in the dry season, the trees had 30% green leaves; in April, at the end of the rains, 100%. The following August, with 20% of their leaves, they were in flower.
+From left to right: dry season, in flower, first rain and full leaf. The real flower is white; here it takes the orange of the sun, faded, which is the color of this blog. The drawings follow four field visits to Santa Teresinha, in the state of Paraíba, by Azevêdo et al. [@azevedo2014]. In August 2008, in the dry season, the trees had 30% green leaves; in April, at the end of the rains, 100%. The following August, with 20% of their leaves, they were in flower.
 
 The same paper gives August to November as the usual flowering period. The jurema is out of step with its neighbors: Caatinga plants usually grow, flower and fruit in the wet season [@silva2017].
 
@@ -59,7 +63,7 @@ The jurema gets through the dry season with few leaves; the cactus, with stored 
 
 The flowers are larger than in real scale, so that they can be seen in the drawing.
 
-It has plenty of company, and about half of the cacti of the Caatinga exist only there [@queiroz2017]. When pasture runs out, the mandacaru and the xique-xique feed the animals. The low, round friar's crown goes into cakes and biscuits [@bragagnolo2017]. One of its relatives, *Melocactus ernestii*, has the help of a lizard, which pollinates the flowers, eats the fruit and spreads the seeds [@leal2017].
+The mandacaru has plenty of company, and about half of the cacti of the Caatinga exist only there [@queiroz2017]. When pasture runs out, the mandacaru and the xique-xique feed the animals. The low, round friar's crown goes into cakes and biscuits [@bragagnolo2017]. One of its relatives, *Melocactus ernestii*, has the help of a lizard, which pollinates the flowers, eats the fruit and spreads the seeds [@leal2017].
 
 ## When it rains
 
@@ -81,16 +85,10 @@ The culture of the sertão, the dry backlands, was born from the meeting of Indi
 
 The forest shows up in almost everything that came after:
 
-- **In clothing.** Leather jacket, hat and trousers protect the vaqueiro, the cowhand of the sertão, from the thorns [@bragagnolo2017].
+- **In clothing.** A leather jacket, hat and trousers protect the vaqueiro, the cowhand of the sertão, from the thorns [@bragagnolo2017].
 - **In food.** Sun-dried beef, goat, cassava and umbu, a native fruit. The umbu tree is often left standing even where other trees are cut [@albuquerque2017]. Euclides called it the “sacred tree of the sertão” [@cunha1902].
 - **In faith.** The jurema is sacred in the Toré and in Afro-Brazilian religions [@souza2008]. The friar's crown cactus, kept in a pot, is said to protect against evil spirits [@bragagnolo2017].
 - **In reading the weather.** The rain prophets watch the ants, the nest of the ovenbird, the wind and the flower of the mandacaru cactus to tell whether the year will be good. Every January they gather in Quixadá, in the state of Ceará [@marques2025].
 - **In music and verse.** The baião of Luiz Gonzaga and the cordel booklets tell of life in the sertão [@bragagnolo2017]. In *O xote das meninas*, by Gonzaga and Zé Dantas, the mandacaru that blooms in the drought announces that rain is coming.
-
-## Why it matters
-
-The Caatinga is the most populated dry forest in the world: 28.6 million people lived in it in 2010 [@melo2017]. It gives them firewood, fruit, medicine, timber and fodder for their animals [@albuquerque2017].
-
-Even so, 63.3% of the area had already been modified by human activity by that year [@silvabarbosa2017], and only 1.13% was under strict protection in 2017 [@fonseca2017]. Those who see the dry forest as dead land do not miss it when it disappears. Getting to know it is a start.
 
 As a biologist from the Northeast of Brazil, I have a part to play in showing why this environment matters.

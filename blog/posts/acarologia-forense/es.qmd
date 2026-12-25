@@ -41,7 +41,7 @@ En las primeras 72 horas tras la muerte, los parámetros médicos son los más u
 
 Además de todo esto, los ácaros tienen un ciclo de vida y un recambio de generaciones más cortos que los insectos, lo que puede permitir un cálculo aún más preciso del IPM [@perotti2009intro]. Las proporciones entre los sexos pueden ser otra herramienta para el IPM, pues muchas especies son [haplodiploides](http://geneticavirtual.webnode.com.br/genetica-virtual-home/prefacio/determina%C3%A7%C3%A3o%20e%20heran%C3%A7a%20do%20sexo/sistema-haploide-diploide/) en la determinación del sexo y solo las hembras tienen el estadio de foresia; así, la primera generación será enteramente de machos y la proporción variará a lo largo de las generaciones. Estos invertebrados minúsculos también son capaces de habitar ambientes acuáticos artificiales, como piscinas y acuarios, que se pueden usar como rastros en la investigación, pues suelen estar colonizados por una única especie [@perotti2009intro].
 
-![Ácaro del género *Demodex.* Suelen encontrarse en la piel humana.](foto-1.jpg){fig-alt="Ácaro alargado, con patas cortas cerca de la cabeza, sobre la piel, en microscopía electrónica coloreada."}
+![Ácaro del género *Demodex*, que suele encontrarse en la piel humana.](foto-1.jpg){fig-alt="Ácaro alargado, con patas cortas cerca de la cabeza, sobre la piel, en microscopía electrónica coloreada."}
 
 ## Conclusión
 

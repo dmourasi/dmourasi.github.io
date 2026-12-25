@@ -13,7 +13,7 @@ related: [acarologia-forense, entomologia-forense]
 
 Se encontraron restos humanos en una región de Suiza. Este tipo de caso suele ser difícil de investigar por la escasa información de la escena, incluso para estimar el tiempo transcurrido desde la muerte.
 
-Un artículo publicado en enero en *Scientific Reports* por investigadores de la Universidad de Reading, en Inglaterra, y de la Universidad de Neuchâtel, en Suiza, estudió el suelo y otros organismos presentes en ese lugar [@szelecz2018].
+Un artículo publicado en enero de 2018 en *Scientific Reports* por investigadores de la Universidad de Reading, en Inglaterra, y de la Universidad de Neuchâtel, en Suiza, estudió el suelo y otros organismos presentes en ese lugar [@szelecz2018].
 
 En el suelo bajo un cuerpo en descomposición podemos encontrar diversos organismos que se alimentan de ese proceso, como bacterias, hongos, nematodos, ácaros, moscas, escarabajos y muchos otros eucariotas microscópicos. El grupo de especialistas analizó solo microorganismos. Creen que, con solo observar estos componentes biológicos, es posible obtener información que oriente las investigaciones criminales.
 

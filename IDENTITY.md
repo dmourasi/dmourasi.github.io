@@ -4,6 +4,8 @@ Especificação para evoluir o site existente. Não é um redesign: a home atual
 
 ## 1. Conceito
 
+**Propósito:** um lugar de paz e de lentidão, fora do trabalho e da correria do dia a dia (definido pelo autor em 24/12/2026). Entre duas soluções, vale a que deixa a leitura mais calma. Isso decide também a foto (seção 14) e a escrita (seção 15).
+
 **A ilustração é o gráfico.** Recife e a Caatinga dão o conteúdo; a influência japonesa dá o modo de compor.
 
 | Referência | Papel | Como aparece | Evitar |
@@ -216,6 +218,7 @@ Os pincéis estão em `blog/assets/ink.js` e as cenas em `SCENES`, em `blog/asse
 | 8 | Tipografia e leitura confortável (13) | Nenhum tamanho fora da escala; menu cabe em 360 px nas quatro línguas |
 | 9 | Idioma e modo do leitor (2 e 9) | Sugestão certa para cada par de lugar e navegador, sem empurrar o texto; claro ou escuro como no aparelho até haver escolha manual |
 | 10 | Ícone de celular e página 404 (4 e 9) | Ícone legível em 60 px e no recorte redondo; a 404 funciona em qualquer endereço, nas quatro línguas e sem JavaScript |
+| 11 | Fotos e escrita (14 e 15) | Toda foto com autor e licença; nenhum corpo humano em foto; regras aprovadas pelo autor |
 
 Uma etapa por vez, cada uma em seu branch.
 
@@ -277,3 +280,57 @@ Por que uma opção, e não a letra do blog, e por que não uma fonte "para disl
 - Linhas curtas ajudaram estudantes com dislexia ([Schneps et al., 2013](https://doi.org/10.1371/journal.pone.0071161)).
 
 Limites: esses achados vêm dos resumos dos artigos. A Atkinson foi feita para baixa visão, e não encontramos estudo dela com leitores com dislexia. Os valores de espaço são escolha de projeto, não valores testados. **Falta testar com leitores.**
+
+## 14. Fotos
+
+Proposta de 25/12/2026, à espera da aprovação do autor.
+
+**Quando entra.** A foto é a evidência de que o texto fala, e o leitor precisa vê-la. Para abrir, ilustrar ou dar clima, desenho em tinta. Esquema e diagrama são refeitos com as cores do blog. Captura de tela com texto vira texto.
+
+**O que não entra**
+
+- Corpo de pessoa, mesmo fechado em aviso. O texto conta o que a perícia viu.
+- Rosto de suspeito, acusado ou vítima.
+- Foto sem autor ou sem licença conhecida.
+
+Animal morto e ferida só entram fechados em aviso (`details.sensitive`), com uma frase que diz o que a foto mostra.
+
+**Crédito.** Na legenda, em linha própria e nas quatro línguas:
+
+```
+![O que a foto mostra. [Foto: [autor, fonte](endereço), licença]{.credit}](foto-1.jpg){fig-alt="Descrição para quem não vê."}
+```
+
+Ordem de preferência: foto do autor; domínio público; CC BY ou CC BY-SA; figura de artigo em CC BY; foto cujo dono permite uso não comercial com crédito. Dar o crédito é obrigatório, mas não substitui a licença: a [Lei 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm) pede autorização para reproduzir (art. 29), admite a citação para estudo com autor e origem (art. 46, III) e exige o nome do fotógrafo (art. 79, § 1º). Em caso de dúvida, trocar a foto. Isto é leitura da lei, não parecer jurídico.
+
+**Forma.** Na largura do texto, sem moldura, sombra ou canto redondo. Sem filtro, recorte ou cor trocada, nem no modo escuro: a cor pode ser o dado, e a lei veda alterar a foto alheia (art. 79, § 2º). Mínimo de 700 px de largura; o ideal são 1.280. Foto menor que isso não é esticada, é trocada.
+
+## 15. Escrita
+
+Proposta de 25/12/2026, à espera da aprovação do autor. Vale para textos novos; post antigo só muda se o autor pedir.
+
+**Tom.** Uma conversa em voz baixa com alguém curioso que não é da área. Em primeira pessoa quando houver opinião ou lembrança, e com "você" para o leitor.
+
+| Parte | Como |
+|---|---|
+| Título | Diz o assunto. Maiúscula só na primeira palavra e em nome próprio. Sem suspense e sem choque |
+| Resumo | Uma frase com o achado, não com a promessa |
+| Abertura | Uma cena, uma pergunta ou um fato. Não anuncia o que o texto vai fazer |
+| Frase | Uma ideia. Passou de 30 palavras, vira duas |
+| Parágrafo | Um passo do raciocínio. Passou de 100 palavras, dividir |
+| Fim | Volta à cena ou à pergunta, ou diz o que ainda não se sabe. Sem a seção "Conclusão" e sem pedir nada ao leitor |
+
+**Palavras que gritam ou apressam:** cortar "extremamente", "absurda", "incrivelmente", "terrível", "!" e "?!". O fato, dito com calma, pesa mais.
+
+**Dúvida.** Dizer de quem é a afirmação e quanto ela vale: "um estudo com quatro porcos sugere", e não "foi provado".
+
+**Violência.** Contar a investigação, não o sofrimento. Um detalhe só fica se explica a evidência. Vítima sem nome, salvo se ela mesma contou o caso em público. Quando o assunto for pesado, uma frase antes diz o que vem e deixa o leitor escolher.
+
+**Convenções**
+
+- Espécie: nome inteiro na primeira vez, depois abreviado, em itálico. "spp." e "sp." ficam fora do itálico: *Meloidogyne* spp.
+- Sigla: por extenso na primeira vez, com a sigla portuguesa: intervalo pós-morte (IPM).
+- Termo estrangeiro: traduzir; o original vai entre parênteses se ajudar a buscar.
+- "O mesmo" não substitui pronome: "a resposta seria", e não "a resposta da mesma seria".
+
+**Outras línguas.** Traduzir o sentido e o ritmo, não a frase. O espanhol trata o leitor por *tú*; o japonês usa です・ます.

@@ -57,7 +57,15 @@ Os dípteros costumam ser os primeiros a chegar. Moscas das famílias Calliphori
 
 No aspecto geral, as moscas possuem três estágios de larva, depois pupa e adulto. O tamanho e o tempo de desenvolvimento são influenciados pela temperatura [@james2009; @megyesi2005], o que pode variar ao longo do ano e em diferentes regiões. Por isso é importante que existam replicações nas mais diferentes situações, existindo um banco de dados como referencial. O primeiro estágio ou primeiro ínstar é uma larva muito sensível que se alimenta de proteína líquida. Devido ao fato de serem incapazes de penetrar na pele, é muito comum que exista uma grande concentração de larvas em orifícios ou feridas. O segundo ínstar inicia após a primeira muda, onde as larvas são mais largas do que a primeira e capazes de produzir protease, que facilita a penetração da pele. As larvas do último ínstar são extremamente robustas e têm um comportamento voraz, alimentando-se de uma grande quantidade de tecido mais rápido do que os estágios anteriores [@james2009]. Após os estágios da larva, vem a pupa, o inseto para de se alimentar e passa por modificações fisiológicas, se preparando para a fase adulta. Nesta última fase as moscas já possuem maturidade sexual e grande capacidade de dispersão devido à presença de asas.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: besouros na carcaça de uma serpente</summary>
+```
+
 ![Colonização de Besouros Dermestidae em uma carcaça de serpente. [Foto: © KQED/Deep Look]{.credit}](foto-3.jpg){fig-alt="Besouros pretos sobre o esqueleto enrolado de uma serpente."}
+
+```{=html}
+</details>
+```
 
 Quando a colonização de moscas sobre o cadáver começa a diminuir, surge a oportunidade para os besouros, facilmente encontrados em decomposição avançada. A aparição tardia é devida à competição com as moscas nos momentos mais úmidos da decomposição [@santos2014]. Dentro da riqueza existente entre os coleópteros, as famílias Dermestidae e Silphidae são as de maior importância forense. No Brasil, existe a ocorrência das duas famílias, contudo Silphidae são predominantes em ambientes úmidos, o que se torna um registro raro em ambientes secos como a Caatinga [@santos2014].
 
@@ -65,7 +73,15 @@ Quando a colonização de moscas sobre o cadáver começa a diminuir, surge a op
 
 Existem duas formas de calcular o IPM através da entomologia [@james2009; @joseph2011]. A primeira é baseada no desenvolvimento das larvas de moscas, onde é preciso identificar o táxon, determinar o ínstar ou o estágio de pupa e comparar com os dados existentes da localidade (e temperatura). Esta técnica é utilizada para calcular IPM curto, onde a morte foi próxima ao encontro do cadáver e o corpo ainda está nos primeiros estágios da decomposição. A segunda forma de determinar o IPM é para casos em decomposição mais avançada, onde o perito precisa analisar a dinâmica sucessional da colonização, onde o corpo passa a ter a visitação de diversos tipos de insetos. Nesse último método, a entomologia passa a ser mais imprecisa.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: larvas em uma carcaça</summary>
+```
+
 ![Grande concentração de larvas em uma carcaça. [Foto: Daniel Moura]{.credit}](foto-4.jpg){fig-alt="Massa densa de larvas claras cobrindo uma carcaça."}
+
+```{=html}
+</details>
+```
 
 ### Perturbação ou movimentação do corpo
 

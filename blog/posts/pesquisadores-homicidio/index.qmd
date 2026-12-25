@@ -27,7 +27,15 @@ Um artigo publicado em janeiro de 2018 na *Scientific Reports* por pesquisador
 
 No solo de um corpo em decomposição podemos encontrar diversos organismos se alimentando desse processo, como bactérias, fungos, nematoides, ácaros, moscas, besouros e diversos outros eucariotos microscópicos. O grupo de especialistas analisou somente microrganismos. Eles acreditam que só olhando para esses componentes biológicos é possível obter informações que irão conduzir às investigações criminais.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: restos mortais humanos</summary>
+```
+
 ![Restos mortais humanos encontrados na floresta da Suíça. As partes queimadas não estão na imagem. [Foto: [Szelecz et al., 2018](https://doi.org/10.1038/s41598-017-18179-z), CC BY 4.0, figura 1]{.credit}](foto-1.jpg){fig-alt="Ossos encontrados dispostos sobre o contorno de um esqueleto: crânio, costelas, vértebras, bacia e parte de um fêmur."}
+
+```{=html}
+</details>
+```
 
 O corpo foi localizado em uma floresta no interior do país, sua decomposição estava tão avançada que somente ossos, cabelos e pele estavam presentes. Poucos ou quase nenhum dos insetos são encontrados nesse estágio, o que torna difícil para os investigadores determinar quando o indivíduo morreu. Por isso, a equipe passou a analisar o solo e entender como era a comunidade que está vivendo sob o corpo e comparando com a diversidade local.
 

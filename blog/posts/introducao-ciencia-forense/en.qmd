@@ -15,7 +15,15 @@ In 1984 Jennifer Thompson went through a terrible experience: a man broke into h
 
 Several suspects were brought to the police station after tips and were gradually ruled out by Jennifer's visual identification, until she came across a young man named Ronald Cotton. She began to shake and break into a cold sweat, and her heart raced. Based on the victim's visual identification, Ronald was sentenced to life in prison plus 54 years. He never admitted to the crime, however, and after some time in prison he met Bobby Poole there, who was accused of a series of rapes. Incredibly, the two looked very much alike, and Bobby bragged to other inmates about having raped Jennifer Thompson. Cotton was only cleared by DNA analysis, but it cost him more than 10 years of freedom.^[The case is described in [Thompson and Cotton](https://web.archive.org/web/20200322065225/http://nersp.osg.ufl.edu/~malavet/evidence/notes/thompson_cotton.htm).]
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: police portraits of Poole and Cotton</summary>
+```
+
 ![Photo showing the resemblance between Bobby Poole and Ronald Cotton.](foto-1.jpg){fig-alt="Two police portraits side by side, Poole and Cotton, with similar features."}
+
+```{=html}
+</details>
+```
 
 ## The importance of forensic science
 

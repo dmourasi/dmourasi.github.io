@@ -35,7 +35,15 @@ The autopsy found more than 30 marks from a sharp instrument on the skull, which
 
 The suspect was the person who owned the house in 1974. A neighbor confirmed that this same person had laid the sidewalk, and the victim had been living with the suspect that year [@toms2008].
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: the victim's skull</summary>
+```
+
 ![The victim's skull with visible marks, indicated by the arrows, caused by a sharp object.](foto-2.jpg){fig-alt="Side of a skull with arrows pointing to small perforations."}
+
+```{=html}
+</details>
+```
 
 ### Case 2: The child in the concrete-filled trash can
 
@@ -61,7 +69,7 @@ The victim's aunt and uncle admitted that they used to confine the child as puni
 
 The third case was a 33-year-old woman found in a cellar, set in concrete in what looked like a bench [@preuss2006]. The body, four months after death, was located with the help of a sniffer dog. The victim had moved into the house after a stroke and was in the care of her ex-boyfriend and his current wife. The two women were often in conflict, and the wife ended up killing her by suffocation in the bedroom, which the husband had also demanded as a proof of love. The body was wrapped in plastic film and adhesive tape before being set in concrete.
 
-![Concrete block used to hide the victim's body after the murder committed by her ex-boyfriend and his current wife.](foto-5.jpg){fig-alt="Rectangular concrete block against a stone wall."}
+![Concrete block used to hide the victim's body after the murder committed by her ex-boyfriend and his current wife. [Source: [Preuss et al., 2006](https://doi.org/10.1016/j.forsciint.2005.09.010), figure 1]{.credit}](foto-5.jpg){fig-alt="Rectangular concrete block against a stone wall."}
 
 ## Scientific studies of decomposition in concrete
 

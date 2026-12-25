@@ -29,27 +29,75 @@ Although it is not a recent field, taphonomy still has no universal standard for
 
 **Fresh** (day 0): the initial stage, with practically no strong sign of decomposition visible [@payne1965]. This is exactly where it is hard to separate the perimortem interval from the postmortem. The smell is still that of the living animal (or person). After some time (minutes or hours, depending on the location), the first flies may arrive, such as those of the family Sarcophagidae (widely used in forensic entomology).
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: piglet in the fresh stage</summary>
+```
+
 ![Fresh stage. [Photo: R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="Dead piglet lying on its side, with pink, intact skin."}
+
+```{=html}
+</details>
+```
 
 **Bloated** (day 1): named after the main feature of the stage, the swelling of the body as gases released by decomposition bacteria build up. The strong smell of putrefaction begins, along with other groups of flies, ants and some necrophagous beetles.
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: piglet in the bloated stage</summary>
+```
+
 ![Bloated stage. [Photo: R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="The piglet with a swollen abdomen and grayish skin."}
+
+```{=html}
+</details>
+```
 
 **Active decay** (day 3): insect larvae begin to penetrate orifices, skin and other tissues, so gases and body fluids are released into the environment in large quantities, attracting even more animals and speeding up decomposition.
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: piglet in the active decay stage</summary>
+```
+
 ![Active decay stage. [Photo: R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="The piglet covered in flies, with broken, darkened skin."}
+
+```{=html}
+</details>
+```
 
 **Advanced decay** (day 5): in this phase much of the viscera has been eaten by the insects and other organisms present. The bones are gradually exposed, the body loses volume and the strong smell begins to fade, as does the diversity of insects.
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: piglet in the advanced decay stage</summary>
+```
+
 ![Advanced decay stage. [Photo: R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="The piglet, now without volume, with larvae and pupae around it."}
+
+```{=html}
+</details>
+```
 
 **Dry** (day 7): only skin, cartilage and bone are found. Other arthropods and invertebrates, such as centipedes, snails and millipedes, take advantage of the reduced competition to obtain resources [@payne1965].
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: piglet in the dry stage</summary>
+```
+
 ![Dry stage. [Photo: R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="Dry skin, hair and parts of the bones remain."}
+
+```{=html}
+</details>
+```
 
 **Remains**: it is hard to determine when the last phase begins, but the carcass will very probably be in this category within two weeks. The smell is very faint, though it clings to the soil and to nearby stones. All the flesh and skin are gone and only bones and hair are left, and the animals present belong to the environment and are not linked to decomposition [@payne1965].
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: piglet in the remains stage</summary>
+```
+
 ![Remains stage. [Photo: R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="Loose bones among many fly pupae."}
+
+```{=html}
+</details>
+```
 
 ## Common problems
 
@@ -73,7 +121,7 @@ Pigs are widely used in PMI studies because they decompose in a similar way to h
 <details class="sensitive"><summary>Sensitive photo: human bodies under study</summary>
 ```
 
-![Decomposition studies at a body farm.](foto-8.jpg){fig-alt="Decomposing bodies under metal cages on a lawn, with a person in the background."}
+![Decomposition studies at a body farm. [Source: [Telltale Bones, 2016](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/)]{.credit}](foto-8.jpg){fig-alt="Decomposing bodies under metal cages on a lawn, with a person in the background."}
 
 ```{=html}
 </details>

@@ -15,7 +15,15 @@ In an article published in January 2018 in *Scientific Reports*, researchers fro
 
 In the soil under a decomposing body we can find many organisms that live off the process, such as bacteria, fungi, nematodes, mites, flies, beetles and various microscopic eukaryotes. This group of specialists analyzed only microorganisms. They believe that looking at these biological components alone can yield information to guide criminal investigations.
 
+```{=html}
+<details class="sensitive"><summary>Sensitive photo: human remains</summary>
+```
+
 ![Human remains found in the forest in Switzerland. The burned parts are not in the image. [Photo: [Szelecz et al., 2018](https://doi.org/10.1038/s41598-017-18179-z), CC BY 4.0, figure 1]{.credit}](foto-1.jpg){fig-alt="The bones that were found, laid out over the outline of a skeleton: skull, ribs, vertebrae, pelvis and part of a femur."}
+
+```{=html}
+</details>
+```
 
 The body was found in a forest in the interior of the country, so decomposed that only bones, hair and skin were present. Few or almost no insects are found at this stage, which makes it hard for investigators to determine when the person died. The team therefore analyzed the soil to understand the community living under the body and compare it with the local diversity.
 

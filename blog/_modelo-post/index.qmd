@@ -80,7 +80,8 @@ O texto entre [ ] é a legenda; fig-alt descreve a imagem para quem não a vê.
 -->
 
 <!--
-FOTO SENSÍVEL (animal morto, ferida): fica escondida até o leitor clicar. Corpo de pessoa não entra.
+FOTO SENSÍVEL (corpo, animal morto, ferida, retrato de caso policial): fica recolhida até o leitor clicar.
+O texto deve se entender com a foto fechada.
 
 ```{=html}
 <details class="sensitive"><summary>Foto sensível: o que ela mostra</summary>

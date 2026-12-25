@@ -37,7 +37,15 @@ En la autopsia se encontraron en el cráneo más de 30 marcas de un instrumento 
 
 El sospechoso identificado fue la persona dueña de la casa en 1974. Un vecino confirmó que esa misma persona había hecho la acera, y la víctima vivía con el acusado ese mismo año [@toms2008].
 
+```{=html}
+<details class="sensitive"><summary>Foto sensible: cráneo de la víctima</summary>
+```
+
 ![Cráneo de la víctima con marcas visibles, indicadas por las flechas, causadas por un objeto punzocortante.](foto-2.jpg){fig-alt="Lateral de un cráneo con flechas que señalan pequeñas perforaciones."}
+
+```{=html}
+</details>
+```
 
 ### Caso 2: La niña en el tambor de concreto
 
@@ -63,7 +71,7 @@ La tía y el tío de la víctima admitieron que solían encerrar a la niña como
 
 El tercer caso fue el de una mujer de 33 años encontrada en el sótano, dentro de un bloque de cemento que parecía un banco [@preuss2006]. El cuerpo, con cuatro meses de descomposición, fue localizado con la ayuda de un perro rastreador. La víctima se había mudado a la casa después de sufrir un derrame cerebral y quedó al cuidado de su exnovio y de la esposa actual de este. Sin embargo, las dos mujeres tenían conflictos frecuentes, y la esposa acabó matándola por asfixia en el dormitorio, algo que también le exigía su marido como prueba de amor para la relación. El cuerpo fue envuelto en film plástico y cinta adhesiva antes de ser cubierto con cemento.
 
-![Bloque de concreto usado para ocultar el cuerpo de la víctima, tras el asesinato cometido por el exnovio y su esposa actual.](foto-5.jpg){fig-alt="Bloque rectangular de concreto apoyado contra una pared de piedra."}
+![Bloque de concreto usado para ocultar el cuerpo de la víctima, tras el asesinato cometido por el exnovio y su esposa actual. [Fuente: [Preuss et al., 2006](https://doi.org/10.1016/j.forsciint.2005.09.010), figura 1]{.credit}](foto-5.jpg){fig-alt="Bloque rectangular de concreto apoyado contra una pared de piedra."}
 
 ## Estudios científicos sobre la descomposición en concreto
 

@@ -41,27 +41,75 @@ Apesar de não ser um estudo recente, a tafonomia ainda não possui um padrão u
 
 **Fresco** (dia 0) — estágio inicial, basicamente nenhuma característica forte da decomposição é visível [@payne1965]. Aqui é exatamente onde se encontra a dificuldade de dividir o intervalo perimortem com o postmortem. O cheiro ainda é o presente no animal (ou pessoa) quando vivo. Depois de um tempo (minutos ou horas, varia de acordo com a localidade), podem chegar as primeiras moscas, como as da família Sarcophagidae (muito utilizada na Entomologia Forense).
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: leitão no estágio fresco</summary>
+```
+
 ![Estágio fresco. [Foto: R. Major © Australian Museum]{.credit}](foto-1.jpg){fig-alt="Leitão morto deitado de lado, com a pele rosada e intacta."}
+
+```{=html}
+</details>
+```
 
 **Inchado** (dia 1) — o nome é dado pela principal característica do estágio, o inchamento do corpo devido à concentração de gases liberados pela ação de bactérias ligadas à decomposição. O cheiro forte de putrefação começa a estar presente, assim como outros grupos de moscas, formigas e também alguns besouros necrófagos.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: leitão no estágio inchado</summary>
+```
+
 ![Estágio inchado. [Foto: R. Major © Australian Museum]{.credit}](foto-2.jpg){fig-alt="O leitão com o abdome inchado e a pele acinzentada."}
+
+```{=html}
+</details>
+```
 
 **Decomposição ativa** (dia 3) — as larvas de insetos começam a penetrar em orifícios, pele e outros tecidos, assim os gases e fluidos corpóreos são liberados em grande quantidade no ambiente, atraindo ainda mais outros animais e acelerando o processo de decomposição.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: leitão no estágio de decomposição ativa</summary>
+```
+
 ![Estágio de decomposição ativa. [Foto: R. Major © Australian Museum]{.credit}](foto-3.jpg){fig-alt="O leitão coberto de moscas, com a pele rompida e escurecida."}
+
+```{=html}
+</details>
+```
 
 **Decomposição avançada** (dia 5) — Nessa fase, boa parte das vísceras foi devorada pelos insetos e outros organismos presentes. Os ossos são expostos pouco a pouco, o corpo perde volume e o forte cheiro começa a diminuir, assim como a diversidade de insetos.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: leitão no estágio de decomposição avançada</summary>
+```
+
 ![Estágio de decomposição avançada. [Foto: R. Major © Australian Museum]{.credit}](foto-4.jpg){fig-alt="O leitão já sem volume, com larvas e pupas em volta."}
+
+```{=html}
+</details>
+```
 
 **Seco** (dia 7) — Somente pele, cartilagem e osso são encontrados. Outros artrópodes aproveitam a diminuição da competição para obter recursos, como centopeias, caracóis, milipedes, entre outros [@payne1965].
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: leitão no estágio seco</summary>
+```
+
 ![Estágio seco. [Foto: R. Major © Australian Museum]{.credit}](foto-5.jpg){fig-alt="Restam pele seca, pelos e partes dos ossos."}
+
+```{=html}
+</details>
+```
 
 **Restos mortais** — É difícil determinar quando inicia a última fase, porém é bem provável que dentro de duas semanas a carcaça já esteja nessa categoria. O cheiro é bem fraco, porém bastante impregnado no solo e em pedras próximas. Toda a carne e pele já não se encontram presentes, somente ossos e cabelo e os animais presentes são do ambiente, e não ligados ao processo de decomposição [@payne1965].
 
+```{=html}
+<details class="sensitive"><summary>Foto sensível: leitão no estágio de restos</summary>
+```
+
 ![Estágio restos. [Foto: R. Major © Australian Museum]{.credit}](foto-6.jpg){fig-alt="Ossos soltos entre muitas pupas de mosca."}
+
+```{=html}
+</details>
+```
 
 ## Problemas comuns
 
@@ -85,7 +133,7 @@ Os porcos são bastante utilizados para estudos de IPM, devido à sua semelhanç
 <details class="sensitive"><summary>Foto sensível: corpos humanos em estudo</summary>
 ```
 
-![Estudos de decomposição em uma Fazenda de corpos.](foto-8.jpg){fig-alt="Corpos em decomposição sob gaiolas de metal em um gramado, com uma pessoa ao fundo."}
+![Estudos de decomposição em uma Fazenda de corpos. [Fonte: [Telltale Bones, 2016](https://telltalebones.wordpress.com/2016/04/21/beyond-decomposition-the-use-of-body-farms-in-research/)]{.credit}](foto-8.jpg){fig-alt="Corpos em decomposição sob gaiolas de metal em um gramado, com uma pessoa ao fundo."}
 
 ```{=html}
 </details>

@@ -47,7 +47,15 @@ Los dípteros suelen ser los primeros en llegar. Las moscas de las familias Call
 
 En general, las moscas tienen tres estadios de larva, además de pupa y adulto. El tamaño y el tiempo de desarrollo dependen de la temperatura [@james2009; @megyesi2005], que puede variar a lo largo del año y entre regiones. Por eso es importante que haya réplicas en las más diversas situaciones y una base de datos como referencia. El primer estadio, o primer ínstar, es una larva muy sensible que se alimenta de proteína líquida. Como es incapaz de penetrar la piel, es muy común que haya una gran concentración de larvas en orificios o heridas. El segundo ínstar comienza tras la primera muda; las larvas son más anchas que las primeras y capaces de producir proteasa, que facilita la penetración de la piel. Las larvas del último ínstar son extremadamente robustas y voraces, y se alimentan de una gran cantidad de tejido más rápido que en los estadios anteriores [@james2009]. Después de los estadios larvarios viene la pupa: el insecto deja de alimentarse y pasa por modificaciones fisiológicas, preparándose para la fase adulta. En esta última fase, las moscas ya tienen madurez sexual y una gran capacidad de dispersión gracias a las alas.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensible: escarabajos en el cadáver de una serpiente</summary>
+```
+
 ![Colonización de escarabajos Dermestidae en el cadáver de una serpiente. [Foto: © KQED/Deep Look]{.credit}](foto-3.jpg){fig-alt="Escarabajos negros sobre el esqueleto enrollado de una serpiente."}
+
+```{=html}
+</details>
+```
 
 Cuando la colonización de moscas sobre el cadáver empieza a disminuir, surge la oportunidad para los escarabajos, que se encuentran con facilidad en la descomposición avanzada. Su aparición tardía se debe a la competencia con las moscas en los momentos más húmedos de la descomposición [@santos2014]. Dentro de la riqueza de los coleópteros, las familias Dermestidae y Silphidae son las de mayor importancia forense. En Brasil están presentes las dos, pero Silphidae predomina en ambientes húmedos y es un registro raro en ambientes secos como la Caatinga [@santos2014].
 
@@ -55,7 +63,15 @@ Cuando la colonización de moscas sobre el cadáver empieza a disminuir, surge l
 
 Hay dos formas de calcular el IPM mediante la entomología [@james2009; @joseph2011]. La primera se basa en el desarrollo de las larvas de mosca: hay que identificar el taxón, determinar el ínstar o el estadio de pupa y comparar con los datos existentes de la localidad (y la temperatura). Esta técnica se utiliza para calcular un IPM corto, cuando la muerte ocurrió poco antes de encontrar el cadáver y el cuerpo todavía está en las primeras etapas de la descomposición. La segunda forma es para casos de descomposición más avanzada, en los que el perito debe analizar la dinámica de sucesión de la colonización, a medida que distintos tipos de insectos visitan el cuerpo. Con este último método, la entomología se vuelve más imprecisa.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensible: larvas en un cadáver animal</summary>
+```
+
 ![Gran concentración de larvas en un cadáver. [Foto: Daniel Moura]{.credit}](foto-4.jpg){fig-alt="Masa densa de larvas claras que cubre un cadáver animal."}
+
+```{=html}
+</details>
+```
 
 ### Perturbación o movimiento del cuerpo
 

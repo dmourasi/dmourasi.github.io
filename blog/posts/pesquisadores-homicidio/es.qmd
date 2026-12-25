@@ -17,7 +17,15 @@ Un artículo publicado en enero de 2018 en *Scientific Reports* por investigador
 
 En el suelo bajo un cuerpo en descomposición podemos encontrar diversos organismos que se alimentan de ese proceso, como bacterias, hongos, nematodos, ácaros, moscas, escarabajos y muchos otros eucariotas microscópicos. El grupo de especialistas analizó solo microorganismos. Creen que, con solo observar estos componentes biológicos, es posible obtener información que oriente las investigaciones criminales.
 
+```{=html}
+<details class="sensitive"><summary>Foto sensible: restos humanos</summary>
+```
+
 ![Restos humanos encontrados en el bosque de Suiza. Las partes quemadas no aparecen en la imagen. [Foto: [Szelecz et al., 2018](https://doi.org/10.1038/s41598-017-18179-z), CC BY 4.0, figura 1]{.credit}](foto-1.jpg){fig-alt="Huesos encontrados, dispuestos sobre el contorno de un esqueleto: cráneo, costillas, vértebras, pelvis y parte de un fémur."}
+
+```{=html}
+</details>
+```
 
 El cuerpo fue localizado en un bosque del interior del país, y su descomposición estaba tan avanzada que solo quedaban huesos, cabello y piel. En esta etapa se encuentran pocos insectos o casi ninguno, lo que dificulta que los investigadores determinen cuándo murió la persona. Por eso el equipo pasó a analizar el suelo, para entender cómo era la comunidad que vivía bajo el cuerpo y compararla con la diversidad local.
 

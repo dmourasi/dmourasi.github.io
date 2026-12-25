@@ -1,6 +1,6 @@
 ---
 title: "Sobre este blog"
-description: "Quem escreve, do que os textos tratam e de onde vêm os desenhos."
+description: "Quem escreve e sobre o que escreve."
 ink: true
 image: card.png
 image-alt: "Desenho em tinta de uma rede laranja vazia, armada entre um umbuzeiro de copa larga e um mourão."
@@ -11,18 +11,8 @@ template-partials:
   - ../_templates/title-block.html
 ---
 
-Sou Daniel Moura, biólogo e cientista de dados. Estudei Ciências Biológicas na Universidade Federal de Pernambuco e fiz mestrado em nematologia na Universidade de Gante, na Bélgica. Estou terminando o doutorado em Biometria e Estatística Aplicada na Universidade Federal Rural de Pernambuco, que incluiu um período na Universidade de Hokkaido, no Japão.
+Sou Daniel Moura, formado em Ciências Biológicas e doutorando em Estatística Aplicada. Trabalho como cientista de dados e tenho curiosidade por inteligência artificial.
 
-Também trabalho com ciência forense, e por isso ela aparece tanto aqui. O resto vem da curiosidade: um verme que ajudou a entender o desenvolvimento dos animais, um conselho de tatuador que resolvi conferir nos artigos. Escrevo fora do trabalho, no meu tempo.
+Este blog não tem uma pauta definida. Escrevo sobre as áreas que estudo, como biologia, estatística e ciência forense, e também sobre métodos, hábitos e outras ideias que me parecem render um bom texto.
 
-## Assuntos difíceis
-
-Vários textos tratam de morte, decomposição e crime. As fotos sensíveis ficam fechadas, com uma linha que diz o que elas mostram, e você decide se abre.
-
-## Fontes
-
-O que vem de um artigo traz a referência ao lado, para você ir à fonte. Se encontrar um erro, [me escreva](mailto:dmouraslv@gmail.com).
-
-## Os desenhos
-
-Os desenhos partem da paisagem do Nordeste. A árvore do rodapé é uma jurema-preta, que muda com os meses do ano; a [página da Caatinga](../jurema/index.qmd) conta a história dela. A árvore desta página é um umbuzeiro.
+Quando um texto se apoia em pesquisas, as referências vão junto. Correções e sugestões são bem-vindas: [escreva para mim](mailto:dmouraslv@gmail.com).

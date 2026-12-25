@@ -6,7 +6,7 @@ description-en: "The case of Jennifer Thompson shows why a witness's memory is n
 title-es: "Introducción a la ciencia forense"
 description-es: "El caso de Jennifer Thompson muestra por qué la memoria de un testigo no basta."
 title-ja: "法科学入門"
-description-ja: "ジェニファー・トンプソンの事件は、目撃者の記憶だけでは不十分な理由を教えてくれます。"
+description-ja: "ジェニファー・トンプソンの事件は、目撃者の記憶だけでは不十分な理由を示しています。"
 translation: en.html
 date: 2024-10-19
 ink: true

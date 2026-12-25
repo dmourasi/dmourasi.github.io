@@ -24,7 +24,7 @@ const READ = { pt: (n) => n + " min de leitura", en: (n) => n + " min read", es:
 const IN = { pt: { en: "em inglês" }, en: { pt: "in Portuguese", away: "in PLOS Biology" }, es: { pt: "en portugués", en: "en inglés", away: "en PLOS Biology" }, ja: { pt: "ポルトガル語", en: "英語", away: "PLOS Biology掲載" } };
 // língua do texto que o título abre, quando não é a da página
 const opens = (item, l) => { const source = item["title-en"] ? "pt" : "en"; if (item["title-" + l] && l !== "en" || l === source) return l; if (l !== "pt" && item.translation) return away(item) ? "away" : "en"; return source; };
-const when = (item) => { const min = sorted(item, "reading-time"); return each((l) => [day(item, l), min && READ[l](min), opens(item, l) !== l && IN[l][opens(item, l)]].filter(Boolean).join(l === "ja" ? "、" : ", ")); };
+const when = (item) => { const min = sorted(item, "reading-time"); return each((l) => [day(item, l), min && READ[l](min), opens(item, l) !== l && IN[l][opens(item, l)]].filter(Boolean).join(l === "ja" ? "・" : ", ")); };
 // imagem principal, em dia e noite, com a descrição no idioma escolhido
 const ALTS = (item) => LANGS.slice(1).map((l) => ` data-${l}="${field(item, "image-alt", l)}"`).join("");
 const ink = (item, lazy) => [["light", "ink"], ["dark", "ink-dark"]].map(([mode, file]) => `<img class="ink only-${mode}" src="${dir(item)}${file}.webp" width="1200" height="900" alt="${item["image-alt"]}"${ALTS(item)}${lazy ? ' loading="lazy"' : ""}>`).join("");
